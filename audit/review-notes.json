@@ -1,0 +1,41 @@
+{
+  "description_groups": [
+    {
+      "disposition": "editorial_equivalent",
+      "note": "Reviewed against the associated local excerpts: wording/examples, removed section-label boilerplate, list phrasing, typographical correction, or PDF superscript extraction differ. These are explanatory summaries, not normative quotations.",
+      "keys": ["a/0x0752/0x0005", "a/0x0006/0x4001", "c/0x0008", "d/0x010A", "a/0x0200/0x0002", "a/0x0200/0x0009", "a/0x0200/0x000A", "a/0x0403/0x0010", "a/0x0404/0x0000", "a/0x0506/0x0007", "a/0x0506/0x0008", "a/0x0506/0x0009", "a/0x0506/0x000A", "d/0x0140", "d/0x0146", "d/0x0148"]
+    },
+    {
+      "disposition": "incorrect_local_cross_reference",
+      "note": "The ACL summary points at a different section than the local access-control-limits reference. The three Aliro summaries refer to SetAliroReaderConfig at 5.2.10.26, whereas the local PDF places it at 5.2.10.42.",
+      "keys": ["a/0x001F/0x0000", "a/0x0101/0x0080", "a/0x0101/0x0081", "a/0x0101/0x0084"]
+    },
+    {
+      "disposition": "non_1_5_or_changed_behavior",
+      "note": "Use local text when remediating. Groups/GroupKeyMap/GroupTable/MaxGroupsPerFabric introduce Groupcast behavior absent from the local sections. AdminList omits local null handling; Status omits DeletePending despite listing allowed states. EnhancedColorMode differs in its referenced attribute/enum behavior.",
+      "keys": ["c/0x0004", "a/0x003F/0x0000", "a/0x003F/0x0001", "a/0x003F/0x0002", "a/0x0752/0x0007", "a/0x0752/0x0008", "a/0x0300/0x4001"]
+    },
+    {
+      "disposition": "unsupported_additional_claim",
+      "note": "The tooltip adds or broadens claims not established by its local source section. MinLevel/MaxLevel claim mandatory conformance, but local attribute rows are optional (including LT-dependent MinLevel variants), and device constraint cells alone do not change conformance. HardwareFaultAlert/ImageRotation refer to behavior or elements absent from the local attribute paragraph. ICDCounter and GroupKeyManagement wording should be sourced locally rather than assumed equivalent.",
+      "keys": ["c/0x003F", "a/0x0046/0x0004", "a/0x0008/0x0002", "a/0x0008/0x0003", "a/0x005C/0x0006", "a/0x0551/0x0022"]
+    },
+    {
+      "disposition": "missing_formula_table_or_broken_summary",
+      "note": "The summary introduces a relationship/table but omits it, or truncates a numbered procedure into a dangling list item. Color Control's hue/saturation/X/Y equations, Window Covering's Type tables and Level Control's startup table must either be included or avoided by using a complete shorter introductory sentence.",
+      "keys": ["a/0x0008/0x4000", "a/0x0300/0x0000", "a/0x0300/0x0001", "a/0x0300/0x0003", "a/0x0300/0x0004", "a/0x0102/0x0000", "a/0x0201/0x0050", "a/0x0201/0x0051"]
+    }
+  ],
+  "attribute_candidate_notes": {
+    "name_candidates": "All 10 remaining name candidates are PDF artifacts: OTA UpdateStateProgress and Thermostat ACCapacity suffix loss; six Window Covering footnote-number suffixes; narrative attached to Window Covering SafetyStatus and Temperature Control SupportedTemperatureLevels. Their local named attribute headings establish the intended names.",
+    "conformance_artifacts": ["0x0056/0x0005", "0x0102/0x001A"],
+    "conformance_artifact_note": "Temperature Control SupportedTemperatureLevels and Window Covering SafetyStatus picked up following narrative; the actual local rows are TL and O, matching displayed conformance.",
+    "type_artifact": "0x0102/0x001A",
+    "type_label_differences": [
+      {"key": "0x003E/0x0005", "local": "uint8", "displayed": "fabric-idx", "reference": "core§11.18.5"},
+      {"key": "0x0050/0x0001", "local": "enum16", "displayed": "namespace", "reference": "cluster§1.9.6"},
+      {"key": "0x0300/0x4002", "local": "uint8", "displayed": "enum8", "reference": "cluster§3.2.7"}
+    ],
+    "type_label_note": "These are differences from the normative table's type labels. Do not interpret them automatically as incompatible wire encodings; preserve the local type plus optional resolved/model aliases in a corrected schema. The other type candidates comprise 119 lost list element types and 24 unknown inherited/referenced types."
+  }
+}

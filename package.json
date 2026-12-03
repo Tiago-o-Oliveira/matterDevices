@@ -1,0 +1,16 @@
+{
+  "name": "matter-device-library",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "extract": "python3 scripts/extract_devices.py && node scripts/enrich_attributes.mjs"
+  },
+  "devDependencies": {
+    "@matter/model": "^0.18.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}

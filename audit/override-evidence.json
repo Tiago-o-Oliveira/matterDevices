@@ -1,0 +1,677 @@
+[
+  {
+    "pdf": {
+      "id": "0x001F",
+      "cluster": "Access Control",
+      "element": "Attribute",
+      "name": "Extension",
+      "constraint": "",
+      "access": "",
+      "conformance": "ACLExtensionCond",
+      "section": "2.1.6",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "AclExtensionCond",
+        "source": "device"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "CurrentLevel",
+      "constraint": "1 to 254",
+      "access": "",
+      "conformance": "",
+      "section": "4.1.5",
+      "device": "On/Off Light",
+      "device_id": "0x0100"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "M",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MinLevel",
+      "constraint": "1",
+      "access": "",
+      "conformance": "",
+      "section": "4.1.5",
+      "device": "On/Off Light",
+      "device_id": "0x0100"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "Rev >= v7, O",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MaxLevel",
+      "constraint": "254",
+      "access": "",
+      "conformance": "",
+      "section": "4.1.5",
+      "device": "On/Off Light",
+      "device_id": "0x0100"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "Rev >= v7, O",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "CurrentLevel",
+      "constraint": "1 to 254",
+      "access": "",
+      "conformance": "",
+      "section": "4.2.5",
+      "device": "Dimmable Light",
+      "device_id": "0x0101"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "M",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MinLevel",
+      "constraint": "1",
+      "access": "",
+      "conformance": "",
+      "section": "4.2.5",
+      "device": "Dimmable Light",
+      "device_id": "0x0101"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "Rev >= v7, O",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MaxLevel",
+      "constraint": "254",
+      "access": "",
+      "conformance": "",
+      "section": "4.2.5",
+      "device": "Dimmable Light",
+      "device_id": "0x0101"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "Rev >= v7, O",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "CurrentLevel",
+      "constraint": "1 to 254",
+      "access": "",
+      "conformance": "",
+      "section": "4.3.5",
+      "device": "Color Temperature Light",
+      "device_id": "0x010C"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "M",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MinLevel",
+      "constraint": "1",
+      "access": "",
+      "conformance": "",
+      "section": "4.3.5",
+      "device": "Color Temperature Light",
+      "device_id": "0x010C"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "Rev >= v7, O",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MaxLevel",
+      "constraint": "254",
+      "access": "",
+      "conformance": "",
+      "section": "4.3.5",
+      "device": "Color Temperature Light",
+      "device_id": "0x010C"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "Rev >= v7, O",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0300",
+      "cluster": "Color Control",
+      "element": "Attribute",
+      "name": "RemainingTime",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.3.5",
+      "device": "Color Temperature Light",
+      "device_id": "0x010C"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "M",
+        "source": "device"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "CurrentLevel",
+      "constraint": "1 to 254",
+      "access": "",
+      "conformance": "",
+      "section": "4.4.5",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "M",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MinLevel",
+      "constraint": "1",
+      "access": "",
+      "conformance": "",
+      "section": "4.4.5",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "Rev >= v7, O",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MaxLevel",
+      "constraint": "254",
+      "access": "",
+      "conformance": "",
+      "section": "4.4.5",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "Rev >= v7, O",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0300",
+      "cluster": "Color Control",
+      "element": "Attribute",
+      "name": "RemainingTime",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.4.5",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "M",
+        "source": "device"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "CurrentLevel",
+      "constraint": "1 to 254",
+      "access": "",
+      "conformance": "",
+      "section": "5.1.5",
+      "device": "On/Off Plug-in Unit",
+      "device_id": "0x010A"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "M",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MinLevel",
+      "constraint": "1",
+      "access": "",
+      "conformance": "",
+      "section": "5.1.5",
+      "device": "On/Off Plug-in Unit",
+      "device_id": "0x010A"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "Rev >= v7, O",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MaxLevel",
+      "constraint": "254",
+      "access": "",
+      "conformance": "",
+      "section": "5.1.5",
+      "device": "On/Off Plug-in Unit",
+      "device_id": "0x010A"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "Rev >= v7, O",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "CurrentLevel",
+      "constraint": "1 to 254",
+      "access": "",
+      "conformance": "",
+      "section": "5.2.5",
+      "device": "Dimmable Plug-In Unit",
+      "device_id": "0x010B"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "M",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MinLevel",
+      "constraint": "1",
+      "access": "",
+      "conformance": "",
+      "section": "5.2.5",
+      "device": "Dimmable Plug-In Unit",
+      "device_id": "0x010B"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "Rev >= v7, O",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MaxLevel",
+      "constraint": "254",
+      "access": "",
+      "conformance": "",
+      "section": "5.2.5",
+      "device": "Dimmable Plug-In Unit",
+      "device_id": "0x010B"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "Rev >= v7, O",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "CurrentLevel",
+      "constraint": "1 to 254",
+      "access": "",
+      "conformance": "",
+      "section": "5.3.5",
+      "device": "Mounted On/Off Control",
+      "device_id": "0x010F"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "M",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MinLevel",
+      "constraint": "1",
+      "access": "",
+      "conformance": "",
+      "section": "5.3.5",
+      "device": "Mounted On/Off Control",
+      "device_id": "0x010F"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "Rev >= v7, O",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MaxLevel",
+      "constraint": "254",
+      "access": "",
+      "conformance": "",
+      "section": "5.3.5",
+      "device": "Mounted On/Off Control",
+      "device_id": "0x010F"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "Rev >= v7, O",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "CurrentLevel",
+      "constraint": "1 to 254",
+      "access": "",
+      "conformance": "",
+      "section": "5.4.5",
+      "device": "Mounted Dimmable Load Control",
+      "device_id": "0x0110"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "M",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MinLevel",
+      "constraint": "1",
+      "access": "",
+      "conformance": "",
+      "section": "5.4.5",
+      "device": "Mounted Dimmable Load Control",
+      "device_id": "0x0110"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "Rev >= v7, O",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MaxLevel",
+      "constraint": "254",
+      "access": "",
+      "conformance": "",
+      "section": "5.4.5",
+      "device": "Mounted Dimmable Load Control",
+      "device_id": "0x0110"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "Rev >= v7, O",
+        "source": "cluster"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0204",
+      "cluster": "Thermostat User Interface Configuration",
+      "element": "Attribute",
+      "name": "KeypadLockout",
+      "constraint": "",
+      "access": "",
+      "conformance": "O",
+      "section": "7.4.5",
+      "device": "Temperature Sensor",
+      "device_id": "0x0302"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "O",
+        "source": "device"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0051",
+      "cluster": "Laundry Washer Mode",
+      "element": "Attribute",
+      "name": "StartUpMode",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.1.6",
+      "device": "Laundry Washer",
+      "device_id": "0x0073"
+    },
+    "displayed": []
+  },
+  {
+    "pdf": {
+      "id": "0x0204",
+      "cluster": "Thermostat User Interface Configuration",
+      "element": "Attribute",
+      "name": "KeypadLockout",
+      "constraint": "",
+      "access": "",
+      "conformance": "O",
+      "section": "13.3.8",
+      "device": "Room Air Conditioner",
+      "device_id": "0x0072"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "O",
+        "source": "device"
+      }
+    ]
+  },
+  {
+    "pdf": {
+      "id": "0x0049",
+      "cluster": "Oven Mode",
+      "element": "Attribute",
+      "name": "StartUpMode",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.4.5",
+      "device": "Temperature Controlled Cabinet",
+      "device_id": "0x0071"
+    },
+    "displayed": []
+  },
+  {
+    "pdf": {
+      "id": "0x0051",
+      "cluster": "Laundry Washer Mode",
+      "element": "Attribute",
+      "name": "StartUpMode",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.6.6",
+      "device": "Laundry Dryer",
+      "device_id": "0x007C"
+    },
+    "displayed": []
+  },
+  {
+    "pdf": {
+      "id": "0x0060",
+      "cluster": "Operational State",
+      "element": "Attribute",
+      "name": "CountdownTime",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "13.11.7",
+      "device": "Microwave Oven",
+      "device_id": "0x0079"
+    },
+    "displayed": [
+      {
+        "role": "Server",
+        "conformance": "M",
+        "source": "device"
+      }
+    ]
+  }
+]

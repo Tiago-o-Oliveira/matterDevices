@@ -1,0 +1,6688 @@
+[
+  {
+    "id": "0x0003",
+    "name": "Identify",
+    "pdf_tables": [
+      "cluster\u00a71.2.5"
+    ],
+    "source_count": 2,
+    "displayed_count": 2,
+    "candidates": []
+  },
+  {
+    "id": "0x0004",
+    "name": "Groups",
+    "pdf_tables": [
+      "cluster\u00a71.3.6"
+    ],
+    "source_count": 1,
+    "displayed_count": 1,
+    "candidates": []
+  },
+  {
+    "id": "0x0006",
+    "name": "OnOff",
+    "pdf_tables": [
+      "cluster\u00a71.5.6"
+    ],
+    "source_count": 5,
+    "displayed_count": 5,
+    "candidates": []
+  },
+  {
+    "id": "0x0008",
+    "name": "LevelControl",
+    "pdf_tables": [
+      "cluster\u00a71.6.6"
+    ],
+    "source_count": 14,
+    "displayed_count": 14,
+    "candidates": [
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0002",
+          "name": "MinLevel",
+          "type": "uint8",
+          "condition": "Rev >= v7, O",
+          "requirementSource": "cluster",
+          "conformance": "Rev >= v7, O"
+        },
+        "source": {
+          "page": 83,
+          "id": "0x0002",
+          "name": "MinLevel",
+          "type": "uint8",
+          "constraint": "max 254",
+          "fallback": "0",
+          "access": "R V",
+          "conformance": "[!LT]",
+          "confor": "[!LT]",
+          "section": "cluster\u00a71.6.6",
+          "variants": [
+            {
+              "page": 83,
+              "id": "0x0002",
+              "name": "MinLevel",
+              "type": "uint8",
+              "constraint": "1 to 254",
+              "quality": "",
+              "fallback": "1",
+              "access": "R V",
+              "conformance": "[LT]",
+              "confor": "[LT]",
+              "section": "cluster\u00a71.6.6"
+            },
+            {
+              "page": 83,
+              "id": "0x0002",
+              "name": "MinLevel",
+              "type": "uint8",
+              "constraint": "max 254",
+              "quality": "",
+              "fallback": "0",
+              "access": "R V",
+              "conformance": "[!LT]",
+              "confor": "[!LT]",
+              "section": "cluster\u00a71.6.6"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0003",
+          "name": "MaxLevel",
+          "type": "uint8",
+          "condition": "Rev >= v7, O",
+          "requirementSource": "cluster",
+          "conformance": "Rev >= v7, O"
+        },
+        "source": {
+          "page": 83,
+          "id": "0x0003",
+          "name": "MaxLevel",
+          "type": "uint8",
+          "constraint": "MinLevel to 254",
+          "fallback": "254",
+          "access": "R V",
+          "conformance": "O",
+          "confor": "O",
+          "section": "cluster\u00a71.6.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x001F",
+    "name": "AccessControl",
+    "pdf_tables": [
+      "core\u00a79.10.6"
+    ],
+    "source_count": 7,
+    "displayed_count": 8,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "Acl",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 637,
+          "id": "0x0000",
+          "name": "ACL",
+          "type": "list[AccessControlEntryStruct]",
+          "constraint": "desc",
+          "fallback": "desc",
+          "access": "RW A F",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a79.10.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0001",
+          "name": "Extension",
+          "type": "list",
+          "condition": "AclExtensionCond",
+          "requirementSource": "device",
+          "conformance": "AclExtensionCond"
+        },
+        "source": {
+          "page": 637,
+          "id": "0x0001",
+          "name": "Extension",
+          "type": "list[AccessControlExtensionStruct]",
+          "constraint": "desc",
+          "fallback": "desc",
+          "access": "RW A F",
+          "conformance": "EXTS",
+          "confor": "EXTS",
+          "section": "core\u00a79.10.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0005",
+          "name": "CommissioningArl",
+          "type": "list",
+          "condition": "MNGD",
+          "requirementSource": "cluster",
+          "conformance": "MNGD"
+        },
+        "source": {
+          "page": 637,
+          "id": "0x0005",
+          "name": "CommissioningAR L",
+          "type": "list[CommissioningAccessRestrictionEntryStruct]",
+          "constraint": "desc",
+          "quality": "F",
+          "fallback": "[]",
+          "access": "R V",
+          "conformance": "MNGD",
+          "confor": "MNGD",
+          "section": "core\u00a79.10.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0006",
+          "name": "Arl",
+          "type": "list",
+          "condition": "MNGD",
+          "requirementSource": "cluster",
+          "conformance": "MNGD"
+        },
+        "source": {
+          "page": 638,
+          "id": "0x0006",
+          "name": "ARL",
+          "type": "list[AccessRestrictionEntryStruct]",
+          "constraint": "desc",
+          "fallback": "[]",
+          "access": "R V F",
+          "conformance": "MNGD",
+          "confor": "MNGD",
+          "section": "core\u00a79.10.6"
+        }
+      },
+      {
+        "kind": "unmatched_attribute",
+        "attribute": {
+          "id": "0x0007",
+          "name": "AuxiliaryAcl",
+          "type": "list",
+          "condition": "AUX",
+          "requirementSource": "cluster",
+          "conformance": "AUX"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0025",
+    "name": "Actions",
+    "pdf_tables": [
+      "core\u00a79.14.5"
+    ],
+    "source_count": 3,
+    "displayed_count": 3,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "ActionList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 674,
+          "id": "0x0000",
+          "name": "ActionList",
+          "type": "list[ActionStruct]",
+          "constraint": "max 256",
+          "fallback": "empty",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a79.14.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0001",
+          "name": "EndpointLists",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 674,
+          "id": "0x0001",
+          "name": "EndpointLists",
+          "type": "list[EndpointListStruct]",
+          "constraint": "max 256",
+          "fallback": "empty",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a79.14.5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0028",
+    "name": "BasicInformation",
+    "pdf_tables": [
+      "core\u00a711.1.5"
+    ],
+    "source_count": 24,
+    "displayed_count": 24,
+    "candidates": [
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0012",
+          "name": "UniqueId",
+          "type": "string",
+          "condition": "Rev >= v4, O",
+          "requirementSource": "cluster",
+          "conformance": "Rev >= v4, O"
+        },
+        "source": {
+          "page": 781,
+          "id": "0x0012",
+          "name": "UniqueID",
+          "type": "string",
+          "constraint": "max 32",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a711.1.5"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0014",
+          "name": "ProductAppearance",
+          "type": "ProductAppearanceStruct",
+          "condition": "[Rev >= v2]",
+          "requirementSource": "cluster",
+          "conformance": "[Rev >= v2]"
+        },
+        "source": {
+          "page": 781,
+          "id": "0x0014",
+          "name": "ProductAppearance",
+          "type": "ProductAppearanceStruct",
+          "constraint": "all",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "O",
+          "confor": "O",
+          "section": "core\u00a711.1.5"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0015",
+          "name": "SpecificationVersion",
+          "type": "uint32",
+          "condition": "Rev >= v3",
+          "requirementSource": "cluster",
+          "conformance": "Rev >= v3"
+        },
+        "source": {
+          "page": 781,
+          "id": "0x0015",
+          "name": "SpecificationVersion",
+          "type": "uint32",
+          "constraint": "desc",
+          "quality": "F",
+          "fallback": "0",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a711.1.5"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0016",
+          "name": "MaxPathsPerInvoke",
+          "type": "uint16",
+          "condition": "Rev >= v3",
+          "requirementSource": "cluster",
+          "conformance": "Rev >= v3"
+        },
+        "source": {
+          "page": 781,
+          "id": "0x0016",
+          "name": "MaxPathsPerInvoke",
+          "type": "uint16",
+          "constraint": "min 1",
+          "quality": "F",
+          "fallback": "1",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a711.1.5"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0018",
+          "name": "ConfigurationVersion",
+          "type": "uint32",
+          "condition": "Rev >= v6",
+          "requirementSource": "cluster",
+          "conformance": "Rev >= v6"
+        },
+        "source": {
+          "page": 781,
+          "id": "0x0018",
+          "name": "ConfigurationVersion",
+          "type": "uint32",
+          "constraint": "min 1",
+          "quality": "N",
+          "fallback": "1",
+          "access": "R V",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.1.5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0029",
+    "name": "OtaSoftwareUpdateProvider",
+    "pdf_tables": [],
+    "source_count": 0,
+    "displayed_count": 0,
+    "candidates": []
+  },
+  {
+    "id": "0x002A",
+    "name": "OtaSoftwareUpdateRequestor",
+    "pdf_tables": [
+      "core\u00a711.20.7.5"
+    ],
+    "source_count": 4,
+    "displayed_count": 4,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "DefaultOtaProviders",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1015,
+          "id": "0x0000",
+          "name": "DefaultOTAProvide rs",
+          "type": "list[Provid erLocation]",
+          "constraint": "desc",
+          "quality": "N",
+          "fallback": "[]",
+          "access": "RW F VA",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a711.20.7.5"
+        }
+      },
+      {
+        "kind": "name",
+        "attribute": {
+          "id": "0x0003",
+          "name": "UpdateStateProgress",
+          "type": "uint8",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1016,
+          "id": "0x0003",
+          "name": "UpdateStateProgre",
+          "type": "uint8",
+          "constraint": "0 to 100",
+          "quality": "X",
+          "fallback": "null",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a711.20.7.5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x002B",
+    "name": "LocalizationConfiguration",
+    "pdf_tables": [
+      "core\u00a711.3.4"
+    ],
+    "source_count": 2,
+    "displayed_count": 2,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0001",
+          "name": "SupportedLocales",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 797,
+          "id": "0x0001",
+          "name": "SupportedLocales",
+          "type": "list[string]",
+          "constraint": "max 32[max 35]",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a711.3.4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x002C",
+    "name": "TimeFormatLocalization",
+    "pdf_tables": [
+      "core\u00a711.4.6"
+    ],
+    "source_count": 3,
+    "displayed_count": 3,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0002",
+          "name": "SupportedCalendarTypes",
+          "type": "list",
+          "condition": "CALFMT",
+          "requirementSource": "cluster",
+          "conformance": "CALFMT"
+        },
+        "source": {
+          "page": 800,
+          "id": "0x0002",
+          "name": "SupportedCalendarTypes",
+          "type": "list[CalendarTypeEnum]",
+          "constraint": "desc",
+          "quality": "F",
+          "fallback": "N/A",
+          "access": "R V",
+          "conformance": "CALFMT",
+          "confor": "CALFMT",
+          "section": "core\u00a711.4.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x002D",
+    "name": "UnitLocalization",
+    "pdf_tables": [
+      "core\u00a711.5.6"
+    ],
+    "source_count": 2,
+    "displayed_count": 2,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0001",
+          "name": "SupportedTemperatureUnits",
+          "type": "list",
+          "condition": "TEMP",
+          "requirementSource": "cluster",
+          "conformance": "TEMP"
+        },
+        "source": {
+          "page": 802,
+          "id": "0x0001",
+          "name": "SupportedTemperatureUnits",
+          "type": "list[TempUnitEnu m]",
+          "constraint": "2 to 3",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "TEMP",
+          "confor": "TEMP",
+          "section": "core\u00a711.5.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x002E",
+    "name": "PowerSourceConfiguration",
+    "pdf_tables": [
+      "core\u00a711.6.4"
+    ],
+    "source_count": 1,
+    "displayed_count": 1,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "Sources",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 803,
+          "id": "0x0000",
+          "name": "Sources",
+          "type": "list[endpoint-no]",
+          "constraint": "max 6",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a711.6.4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x002F",
+    "name": "PowerSource",
+    "pdf_tables": [
+      "core\u00a711.7.7"
+    ],
+    "source_count": 32,
+    "displayed_count": 32,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x001F",
+          "name": "EndpointList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 817,
+          "id": "0x001F",
+          "name": "EndpointList",
+          "type": "list[endpoint-no]",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a711.7.7"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x000A",
+          "name": "ActiveWiredFaults",
+          "type": "list",
+          "condition": "[WIRED]",
+          "requirementSource": "cluster",
+          "conformance": "[WIRED]"
+        },
+        "source": {
+          "page": 816,
+          "id": "0x000A",
+          "name": "ActiveWir edFaults",
+          "type": "list[WiredFaultEnum]",
+          "constraint": "max 8",
+          "access": "R V",
+          "conformance": "[WIRED]",
+          "confor": "[WIRED]",
+          "section": "core\u00a711.7.7"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0012",
+          "name": "ActiveBatFaults",
+          "type": "list",
+          "condition": "[BAT]",
+          "requirementSource": "cluster",
+          "conformance": "[BAT]"
+        },
+        "source": {
+          "page": 816,
+          "id": "0x0012",
+          "name": "ActiveBatFaults",
+          "type": "list[BatFaultEnum]",
+          "constraint": "max 8",
+          "access": "R V",
+          "conformance": "[BAT]",
+          "confor": "[BAT]",
+          "section": "core\u00a711.7.7"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x001E",
+          "name": "ActiveBatChargeFaults",
+          "type": "list",
+          "condition": "[RECHG]",
+          "requirementSource": "cluster",
+          "conformance": "[RECHG]"
+        },
+        "source": {
+          "page": 817,
+          "id": "0x001E",
+          "name": "ActiveBatCharge Faults",
+          "type": "list[BatCha rgeFaultEnum]",
+          "constraint": "max 16",
+          "access": "R V",
+          "conformance": "[RECHG]",
+          "confor": "[RECHG]",
+          "section": "core\u00a711.7.7"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0030",
+    "name": "GeneralCommissioning",
+    "pdf_tables": [
+      "core\u00a711.10.6"
+    ],
+    "source_count": 13,
+    "displayed_count": 11,
+    "candidates": [
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x000C",
+          "name": "IsCommissioningWithoutPower",
+          "type": "bool",
+          "requirementSource": "cluster",
+          "conformance": "O"
+        },
+        "source": {
+          "page": 858,
+          "id": "0x000C",
+          "name": "IsCommissioningWithoutPower",
+          "type": "bool",
+          "constraint": "all",
+          "fallback": "false",
+          "access": "R V",
+          "conformance": "P, O",
+          "confor": "P, O",
+          "section": "core\u00a711.10.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 858,
+          "id": "0x000A",
+          "name": "RecoveryIdentifier",
+          "type": "octstr",
+          "constraint": "8",
+          "quality": "N",
+          "fallback": "0",
+          "access": "R M",
+          "conformance": "P, NR",
+          "confor": "P, NR",
+          "section": "core\u00a711.10.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 858,
+          "id": "0x000B",
+          "name": "NetworkRecoveryReason",
+          "type": "NetworkRecoveryReasonEnum",
+          "constraint": "all",
+          "quality": "X",
+          "fallback": "null",
+          "access": "R M",
+          "conformance": "P, NR",
+          "confor": "P, NR",
+          "section": "core\u00a711.10.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0031",
+    "name": "NetworkCommissioning",
+    "pdf_tables": [
+      "core\u00a711.9.6"
+    ],
+    "source_count": 11,
+    "displayed_count": 11,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0001",
+          "name": "Networks",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 834,
+          "id": "0x0001",
+          "name": "Networks",
+          "type": "list[NetworkInfoStruct]",
+          "constraint": "max MaxNetworks",
+          "fallback": "empty",
+          "access": "R A",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a711.9.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0008",
+          "name": "SupportedWiFiBands",
+          "type": "list",
+          "condition": "WI",
+          "requirementSource": "cluster",
+          "conformance": "WI"
+        },
+        "source": {
+          "page": 835,
+          "id": "0x0008",
+          "name": "SupportedWiFiBand s",
+          "type": "list[WiFiBa ndEnum]",
+          "constraint": "min 1",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "WI",
+          "confor": "WI",
+          "section": "core\u00a711.9.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0032",
+    "name": "DiagnosticLogs",
+    "pdf_tables": [],
+    "source_count": 0,
+    "displayed_count": 0,
+    "candidates": []
+  },
+  {
+    "id": "0x0033",
+    "name": "GeneralDiagnostics",
+    "pdf_tables": [
+      "core\u00a711.12.6"
+    ],
+    "source_count": 10,
+    "displayed_count": 10,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "NetworkInterfaces",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 880,
+          "id": "0x0000",
+          "name": "NetworkInterfaces",
+          "type": "list[NetworkInterface]",
+          "constraint": "max 8",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a711.12.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0005",
+          "name": "ActiveHardwareFaults",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "O"
+        },
+        "source": {
+          "page": 880,
+          "id": "0x0005",
+          "name": "ActiveHardwareFaults",
+          "type": "list[HardwareFaultEnum]",
+          "constraint": "max 11",
+          "access": "R V",
+          "conformance": "O",
+          "confor": "O",
+          "section": "core\u00a711.12.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0006",
+          "name": "ActiveRadioFaults",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "O"
+        },
+        "source": {
+          "page": 880,
+          "id": "0x0006",
+          "name": "ActiveRadioFaults",
+          "type": "list[RadioFaultEnum]",
+          "constraint": "max 7",
+          "access": "R V",
+          "conformance": "O",
+          "confor": "O",
+          "section": "core\u00a711.12.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0007",
+          "name": "ActiveNetworkFaults",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "O"
+        },
+        "source": {
+          "page": 880,
+          "id": "0x0007",
+          "name": "ActiveNetworkFaults",
+          "type": "list[NetworkFaultEnum]",
+          "constraint": "max 4",
+          "access": "R V",
+          "conformance": "O",
+          "confor": "O",
+          "section": "core\u00a711.12.6"
+        }
+      },
+      {
+        "kind": "unmatched_attribute",
+        "attribute": {
+          "id": "0x000A",
+          "name": "DeviceLoadStatus",
+          "type": "DeviceLoadStruct",
+          "condition": "Rev >= v3",
+          "requirementSource": "cluster",
+          "conformance": "Rev >= v3"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 881,
+          "id": "0x0009",
+          "name": "DoNotUse",
+          "conformance": "X",
+          "confor": "X",
+          "section": "core\u00a711.12.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0034",
+    "name": "SoftwareDiagnostics",
+    "pdf_tables": [
+      "core\u00a711.13.6"
+    ],
+    "source_count": 4,
+    "displayed_count": 4,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "ThreadMetrics",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "O"
+        },
+        "source": {
+          "page": 890,
+          "id": "0x0000",
+          "name": "ThreadMetrics",
+          "type": "list[Thread MetricsStruct]",
+          "constraint": "max 64",
+          "access": "R V",
+          "conformance": "O",
+          "confor": "O",
+          "section": "core\u00a711.13.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0035",
+    "name": "ThreadNetworkDiagnostics",
+    "pdf_tables": [
+      "core\u00a711.14.6"
+    ],
+    "source_count": 65,
+    "displayed_count": 63,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0007",
+          "name": "NeighborTable",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 901,
+          "id": "0x0007",
+          "name": "NeighborTable",
+          "type": "list[NeighborTableStruct]",
+          "constraint": "all",
+          "fallback": "[]",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a711.14.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0008",
+          "name": "RouteTable",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 901,
+          "id": "0x0008",
+          "name": "RouteTabl e",
+          "type": "list[RouteT ableStruct]",
+          "constraint": "all",
+          "fallback": "[]",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a711.14.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x003E",
+          "name": "ActiveNetworkFaultsList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 905,
+          "id": "0x003E",
+          "name": "ActiveNetworkFaultsList",
+          "type": "list[NetworkFaultEnum]",
+          "constraint": "max 4",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a711.14.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 905,
+          "id": "0x003F",
+          "name": "ExtAddress",
+          "type": "uint64",
+          "constraint": "all",
+          "quality": "X",
+          "access": "R V",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.14.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 905,
+          "id": "0x0040",
+          "name": "Rloc16",
+          "type": "uint16",
+          "constraint": "all",
+          "quality": "X",
+          "access": "R V",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.14.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0036",
+    "name": "WiFiNetworkDiagnostics",
+    "pdf_tables": [
+      "core\u00a711.15.6"
+    ],
+    "source_count": 13,
+    "displayed_count": 13,
+    "candidates": []
+  },
+  {
+    "id": "0x0037",
+    "name": "EthernetNetworkDiagnostics",
+    "pdf_tables": [
+      "core\u00a711.16.6"
+    ],
+    "source_count": 9,
+    "displayed_count": 9,
+    "candidates": []
+  },
+  {
+    "id": "0x0038",
+    "name": "TimeSynchronization",
+    "pdf_tables": [
+      "core\u00a711.17.8"
+    ],
+    "source_count": 13,
+    "displayed_count": 13,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0005",
+          "name": "TimeZone",
+          "type": "list",
+          "condition": "TZ",
+          "requirementSource": "cluster",
+          "conformance": "TZ"
+        },
+        "source": {
+          "page": 932,
+          "id": "0x0005",
+          "name": "TimeZone",
+          "type": "list[TimeZoneStruct]",
+          "constraint": "1 to 2",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "TZ",
+          "confor": "TZ",
+          "section": "core\u00a711.17.8"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0006",
+          "name": "DstOffset",
+          "type": "list",
+          "condition": "TZ",
+          "requirementSource": "cluster",
+          "conformance": "TZ"
+        },
+        "source": {
+          "page": 932,
+          "id": "0x0006",
+          "name": "DSTOffset",
+          "type": "list[DSTOffsetStruct]",
+          "quality": "N",
+          "fallback": "[]",
+          "access": "R V",
+          "conformance": "TZ",
+          "confor": "TZ",
+          "section": "core\u00a711.17.8"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0039",
+    "name": "BridgedDeviceBasicInformation",
+    "pdf_tables": [
+      "core\u00a711.1.5",
+      "core\u00a79.13.5"
+    ],
+    "source_count": 24,
+    "displayed_count": 18,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0011",
+          "name": "Reachable",
+          "type": "unknown",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 663,
+          "id": "0x0011",
+          "name": "Reachable",
+          "type": "bool",
+          "constraint": "all",
+          "fallback": "True",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0003",
+          "name": "ProductName",
+          "type": "unknown",
+          "requirementSource": "cluster",
+          "conformance": "O"
+        },
+        "source": {
+          "page": 662,
+          "id": "0x0003",
+          "name": "ProductName",
+          "type": "string",
+          "constraint": "max 32",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "O",
+          "confor": "O",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0005",
+          "name": "NodeLabel",
+          "type": "unknown",
+          "requirementSource": "cluster",
+          "conformance": "O"
+        },
+        "source": {
+          "page": 662,
+          "id": "0x0005",
+          "name": "NodeLabel",
+          "type": "string",
+          "constraint": "max 32",
+          "quality": "N",
+          "fallback": "\"\"",
+          "access": "RW VM",
+          "conformance": "O",
+          "confor": "O",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0007",
+          "name": "HardwareVersion",
+          "type": "unknown",
+          "requirementSource": "cluster",
+          "conformance": "O"
+        },
+        "source": {
+          "page": 663,
+          "id": "0x0007",
+          "name": "HardwareVersion",
+          "type": "uint16",
+          "constraint": "all",
+          "quality": "F",
+          "fallback": "0",
+          "access": "R V",
+          "conformance": "O",
+          "confor": "O",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0008",
+          "name": "HardwareVersionString",
+          "type": "unknown",
+          "requirementSource": "cluster",
+          "conformance": "O"
+        },
+        "source": {
+          "page": 663,
+          "id": "0x0008",
+          "name": "HardwareVersionString",
+          "type": "string",
+          "constraint": "1 to 64",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "O",
+          "confor": "O",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0009",
+          "name": "SoftwareVersion",
+          "type": "unknown",
+          "requirementSource": "cluster",
+          "conformance": "O"
+        },
+        "source": {
+          "page": 663,
+          "id": "0x0009",
+          "name": "SoftwareVersion",
+          "type": "uint32",
+          "constraint": "desc",
+          "quality": "F",
+          "fallback": "0",
+          "access": "R V",
+          "conformance": "O",
+          "confor": "O",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x000A",
+          "name": "SoftwareVersionString",
+          "type": "unknown",
+          "requirementSource": "cluster",
+          "conformance": "O"
+        },
+        "source": {
+          "page": 663,
+          "id": "0x000A",
+          "name": "SoftwareVersionString",
+          "type": "string",
+          "constraint": "1 to 64",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "O",
+          "confor": "O",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x000B",
+          "name": "ManufacturingDate",
+          "type": "unknown",
+          "requirementSource": "cluster",
+          "conformance": "O"
+        },
+        "source": {
+          "page": 663,
+          "id": "0x000B",
+          "name": "ManufacturingDate",
+          "type": "string",
+          "constraint": "8 to 16",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "O",
+          "confor": "O",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x000C",
+          "name": "PartNumber",
+          "type": "unknown",
+          "requirementSource": "cluster",
+          "conformance": "O"
+        },
+        "source": {
+          "page": 663,
+          "id": "0x000C",
+          "name": "PartNumber",
+          "type": "string",
+          "constraint": "max 32",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "O",
+          "confor": "O",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x000D",
+          "name": "ProductUrl",
+          "type": "unknown",
+          "requirementSource": "cluster",
+          "conformance": "O"
+        },
+        "source": {
+          "page": 663,
+          "id": "0x000D",
+          "name": "ProductURL",
+          "type": "string",
+          "constraint": "max 256",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "O",
+          "confor": "O",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x000E",
+          "name": "ProductLabel",
+          "type": "unknown",
+          "requirementSource": "cluster",
+          "conformance": "O"
+        },
+        "source": {
+          "page": 663,
+          "id": "0x000E",
+          "name": "ProductLabel",
+          "type": "string",
+          "constraint": "max 64",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "O",
+          "confor": "O",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x000F",
+          "name": "SerialNumber",
+          "type": "unknown",
+          "requirementSource": "cluster",
+          "conformance": "O"
+        },
+        "source": {
+          "page": 663,
+          "id": "0x000F",
+          "name": "SerialNumber",
+          "type": "string",
+          "constraint": "max 32",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "O",
+          "confor": "O",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0001",
+          "name": "VendorName",
+          "type": "unknown",
+          "condition": "desc",
+          "requirementSource": "cluster",
+          "conformance": "desc"
+        },
+        "source": {
+          "page": 662,
+          "id": "0x0001",
+          "name": "VendorName",
+          "type": "string",
+          "constraint": "max 32",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "desc",
+          "confor": "desc",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0002",
+          "name": "VendorId",
+          "type": "unknown",
+          "condition": "desc",
+          "requirementSource": "cluster",
+          "conformance": "desc"
+        },
+        "source": {
+          "page": 662,
+          "id": "0x0002",
+          "name": "VendorID",
+          "type": "vendor-id",
+          "constraint": "all",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "desc",
+          "confor": "desc",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0004",
+          "name": "ProductId",
+          "type": "unknown",
+          "condition": "desc",
+          "requirementSource": "cluster",
+          "conformance": "desc"
+        },
+        "source": {
+          "page": 662,
+          "id": "0x0004",
+          "name": "ProductID",
+          "type": "uint16",
+          "constraint": "all",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "desc",
+          "confor": "desc",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0012",
+          "name": "UniqueId",
+          "type": "unknown",
+          "condition": "Rev >= v4, O",
+          "requirementSource": "cluster",
+          "conformance": "Rev >= v4, O"
+        },
+        "source": {
+          "page": 663,
+          "id": "0x0012",
+          "name": "UniqueID",
+          "type": "string",
+          "constraint": "max 32",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0012",
+          "name": "UniqueId",
+          "type": "unknown",
+          "condition": "Rev >= v4, O",
+          "requirementSource": "cluster",
+          "conformance": "Rev >= v4, O"
+        },
+        "source": {
+          "page": 663,
+          "id": "0x0012",
+          "name": "UniqueID",
+          "type": "string",
+          "constraint": "max 32",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0014",
+          "name": "ProductAppearance",
+          "type": "unknown",
+          "condition": "[Rev >= v2]",
+          "requirementSource": "cluster",
+          "conformance": "[Rev >= v2]"
+        },
+        "source": {
+          "page": 663,
+          "id": "0x0014",
+          "name": "ProductAppearance",
+          "type": "ProductAppearanceStruct",
+          "constraint": "all",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "O",
+          "confor": "O",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0014",
+          "name": "ProductAppearance",
+          "type": "unknown",
+          "condition": "[Rev >= v2]",
+          "requirementSource": "cluster",
+          "conformance": "[Rev >= v2]"
+        },
+        "source": {
+          "page": 663,
+          "id": "0x0014",
+          "name": "ProductAppearance",
+          "type": "ProductAppearanceStruct",
+          "constraint": "all",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "O",
+          "confor": "O",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0018",
+          "name": "ConfigurationVersion",
+          "type": "unknown",
+          "condition": "[Rev >= v6]",
+          "requirementSource": "cluster",
+          "conformance": "[Rev >= v6]"
+        },
+        "source": {
+          "page": 664,
+          "id": "0x0018",
+          "name": "ConfigurationVersion",
+          "type": "uint32",
+          "constraint": "min 1",
+          "quality": "N",
+          "fallback": "1",
+          "access": "R V",
+          "conformance": "P, O",
+          "confor": "P, O",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0018",
+          "name": "ConfigurationVersion",
+          "type": "unknown",
+          "condition": "[Rev >= v6]",
+          "requirementSource": "cluster",
+          "conformance": "[Rev >= v6]"
+        },
+        "source": {
+          "page": 664,
+          "id": "0x0018",
+          "name": "ConfigurationVersion",
+          "type": "uint32",
+          "constraint": "min 1",
+          "quality": "N",
+          "fallback": "1",
+          "access": "R V",
+          "conformance": "P, O",
+          "confor": "P, O",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 662,
+          "id": "0x0000",
+          "name": "DataModelRevision",
+          "type": "uint16",
+          "constraint": "desc",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "X",
+          "confor": "X",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 663,
+          "id": "0x0006",
+          "name": "Location",
+          "type": "string",
+          "constraint": "2",
+          "quality": "N",
+          "fallback": "\"XX\"",
+          "access": "RW VA",
+          "conformance": "X",
+          "confor": "X",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 663,
+          "id": "0x0010",
+          "name": "LocalConfigDisabled",
+          "type": "bool",
+          "constraint": "all",
+          "quality": "N",
+          "fallback": "False",
+          "access": "RW VM",
+          "conformance": "X",
+          "confor": "X",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 663,
+          "id": "0x0013",
+          "name": "CapabilityMinima",
+          "type": "CapabilityMinimaStruct",
+          "constraint": "all",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "X",
+          "confor": "X",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 663,
+          "id": "0x0015",
+          "name": "SpecificationVersion",
+          "type": "uint32",
+          "constraint": "desc",
+          "quality": "F",
+          "fallback": "0",
+          "access": "R V",
+          "conformance": "X",
+          "confor": "X",
+          "section": "core\u00a79.13.5"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 663,
+          "id": "0x0016",
+          "name": "MaxPathsPerInvoke",
+          "type": "uint16",
+          "constraint": "min 1",
+          "quality": "F",
+          "fallback": "1",
+          "access": "R V",
+          "conformance": "X",
+          "confor": "X",
+          "section": "core\u00a79.13.5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x003B",
+    "name": "Switch",
+    "pdf_tables": [
+      "cluster\u00a71.13.5"
+    ],
+    "source_count": 3,
+    "displayed_count": 3,
+    "candidates": []
+  },
+  {
+    "id": "0x003C",
+    "name": "AdministratorCommissioning",
+    "pdf_tables": [
+      "core\u00a711.19.7"
+    ],
+    "source_count": 3,
+    "displayed_count": 3,
+    "candidates": []
+  },
+  {
+    "id": "0x003E",
+    "name": "OperationalCredentials",
+    "pdf_tables": [
+      "core\u00a711.18.5"
+    ],
+    "source_count": 6,
+    "displayed_count": 6,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "Nocs",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 952,
+          "id": "0x0000",
+          "name": "NOCs",
+          "type": "list[NOCStruct]",
+          "constraint": "max SupportedFabrics",
+          "quality": "C N",
+          "access": "R A F",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a711.18.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0001",
+          "name": "Fabrics",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 952,
+          "id": "0x0001",
+          "name": "Fabrics",
+          "type": "list[FabricDescriptorStruct]",
+          "constraint": "max SupportedFabrics",
+          "quality": "N",
+          "access": "R V F",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a711.18.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0004",
+          "name": "TrustedRootCertificates",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 952,
+          "id": "0x0004",
+          "name": "TrustedRootCertificates",
+          "type": "list[octstr]",
+          "constraint": "max SupportedFabrics[max 400]",
+          "quality": "C N",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a711.18.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0005",
+          "name": "CurrentFabricIndex",
+          "type": "fabric-idx",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 953,
+          "id": "0x0005",
+          "name": "CurrentFabricIndex",
+          "type": "uint8",
+          "fallback": "0",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a711.18.5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x003F",
+    "name": "GroupKeyManagement",
+    "pdf_tables": [
+      "core\u00a711.2.6"
+    ],
+    "source_count": 4,
+    "displayed_count": 4,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "GroupKeyMap",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 792,
+          "id": "0x0000",
+          "name": "GroupKeyMap",
+          "type": "list[GroupKeyMapStruct]",
+          "constraint": "desc",
+          "quality": "N",
+          "fallback": "empty",
+          "access": "RW VM F",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a711.2.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0001",
+          "name": "GroupTable",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 792,
+          "id": "0x0001",
+          "name": "GroupTable",
+          "type": "list[GroupI nfoMapStruct]",
+          "constraint": "desc",
+          "fallback": "empty",
+          "access": "R V F",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a711.2.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0045",
+    "name": "BooleanState",
+    "pdf_tables": [
+      "cluster\u00a71.7.4"
+    ],
+    "source_count": 1,
+    "displayed_count": 1,
+    "candidates": []
+  },
+  {
+    "id": "0x0046",
+    "name": "IcdManagement",
+    "pdf_tables": [
+      "core\u00a79.16.6"
+    ],
+    "source_count": 10,
+    "displayed_count": 10,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0003",
+          "name": "RegisteredClients",
+          "type": "list",
+          "condition": "CIP",
+          "requirementSource": "cluster",
+          "conformance": "CIP"
+        },
+        "source": {
+          "page": 710,
+          "id": "0x0003",
+          "name": "RegisteredClients",
+          "type": "list[MonitoringRegistrationStruct]",
+          "constraint": "desc",
+          "quality": "N",
+          "fallback": "[]",
+          "access": "R A F",
+          "conformance": "CIP",
+          "confor": "CIP",
+          "section": "core\u00a79.16.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0048",
+    "name": "OvenCavityOperationalState",
+    "pdf_tables": [
+      "cluster\u00a71.14.5",
+      "cluster\u00a78.10.4"
+    ],
+    "source_count": 6,
+    "displayed_count": 6,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "PhaseList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 140,
+          "id": "0x0000",
+          "name": "PhaseList",
+          "type": "list[string]",
+          "constraint": "max 32[max 64]",
+          "quality": "X",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a71.14.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0003",
+          "name": "OperationalStateList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 140,
+          "id": "0x0003",
+          "name": "OperationalStateList",
+          "type": "list[OperationalStateStruct]",
+          "constraint": "desc",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a71.14.5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0049",
+    "name": "OvenMode",
+    "pdf_tables": [
+      "cluster\u00a71.10.6",
+      "cluster\u00a78.11.6"
+    ],
+    "source_count": 4,
+    "displayed_count": 0,
+    "candidates": [
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 669,
+          "id": "0x0000",
+          "name": "SupportedModes",
+          "type": "list[ModeOptionStruct]",
+          "constraint": "2 to 255",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a78.11.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 669,
+          "id": "0x0001",
+          "name": "CurrentMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a78.11.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 669,
+          "id": "0x0002",
+          "name": "StartUpMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N X",
+          "fallback": "MS",
+          "access": "RW VO",
+          "conformance": "X",
+          "confor": "X",
+          "section": "cluster\u00a78.11.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 669,
+          "id": "0x0003",
+          "name": "OnMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N X",
+          "access": "RW VO",
+          "conformance": "X",
+          "confor": "X",
+          "section": "cluster\u00a78.11.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x004A",
+    "name": "LaundryDryerControls",
+    "pdf_tables": [
+      "cluster\u00a78.9.5"
+    ],
+    "source_count": 2,
+    "displayed_count": 2,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "SupportedDrynessLevels",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 666,
+          "id": "0x0000",
+          "name": "SupportedDrynessLevels",
+          "type": "list[DrynessLevelEnum]",
+          "constraint": "1 to 4",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a78.9.5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0050",
+    "name": "ModeSelect",
+    "pdf_tables": [
+      "cluster\u00a71.9.6"
+    ],
+    "source_count": 6,
+    "displayed_count": 6,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0001",
+          "name": "StandardNamespace",
+          "type": "namespace",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 104,
+          "id": "0x0001",
+          "name": "StandardNamespace",
+          "type": "enum16",
+          "constraint": "desc",
+          "quality": "F X",
+          "fallback": "null",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a71.9.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0002",
+          "name": "SupportedModes",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 104,
+          "id": "0x0002",
+          "name": "SupportedModes",
+          "type": "list[ModeOptionStruct]",
+          "constraint": "max 255",
+          "quality": "F",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a71.9.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0051",
+    "name": "LaundryWasherMode",
+    "pdf_tables": [
+      "cluster\u00a71.10.6",
+      "cluster\u00a78.5.6"
+    ],
+    "source_count": 4,
+    "displayed_count": 2,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "SupportedModes",
+          "type": "unknown",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 657,
+          "id": "0x0000",
+          "name": "SupportedModes",
+          "type": "list[ModeOptionStruct]",
+          "constraint": "2 to 255",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a78.5.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0001",
+          "name": "CurrentMode",
+          "type": "unknown",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 657,
+          "id": "0x0001",
+          "name": "CurrentMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a78.5.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 657,
+          "id": "0x0002",
+          "name": "StartUpMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N X",
+          "fallback": "MS",
+          "access": "RW VO",
+          "conformance": "X",
+          "confor": "X",
+          "section": "cluster\u00a78.5.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 657,
+          "id": "0x0003",
+          "name": "OnMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N X",
+          "access": "RW VO",
+          "conformance": "X",
+          "confor": "X",
+          "section": "cluster\u00a78.5.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0052",
+    "name": "RefrigeratorAndTemperatureControlledCabinetMode",
+    "pdf_tables": [
+      "cluster\u00a71.10.6",
+      "cluster\u00a78.7.6"
+    ],
+    "source_count": 4,
+    "displayed_count": 2,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "SupportedModes",
+          "type": "unknown",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 662,
+          "id": "0x0000",
+          "name": "SupportedModes",
+          "type": "list[ModeOptionStruct]",
+          "constraint": "2 to 255",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a78.7.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0001",
+          "name": "CurrentMode",
+          "type": "unknown",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 662,
+          "id": "0x0001",
+          "name": "CurrentMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a78.7.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 662,
+          "id": "0x0002",
+          "name": "StartUpMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N X",
+          "fallback": "MS",
+          "access": "RW VO",
+          "conformance": "X",
+          "confor": "X",
+          "section": "cluster\u00a78.7.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 662,
+          "id": "0x0003",
+          "name": "OnMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N X",
+          "access": "RW VO",
+          "conformance": "X",
+          "confor": "X",
+          "section": "cluster\u00a78.7.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0053",
+    "name": "LaundryWasherControls",
+    "pdf_tables": [
+      "cluster\u00a78.6.6"
+    ],
+    "source_count": 4,
+    "displayed_count": 4,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "SpinSpeeds",
+          "type": "list",
+          "condition": "SPIN",
+          "requirementSource": "cluster",
+          "conformance": "SPIN"
+        },
+        "source": {
+          "page": 660,
+          "id": "0x0000",
+          "name": "SpinSpeeds",
+          "type": "list[string]",
+          "constraint": "max 16[max 64]",
+          "access": "R V",
+          "conformance": "SPIN",
+          "confor": "SPIN",
+          "section": "cluster\u00a78.6.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0003",
+          "name": "SupportedRinses",
+          "type": "list",
+          "condition": "RINSE",
+          "requirementSource": "cluster",
+          "conformance": "RINSE"
+        },
+        "source": {
+          "page": 660,
+          "id": "0x0003",
+          "name": "SupportedRinses",
+          "type": "list[NumberOfRinsesEnum]",
+          "constraint": "max 4",
+          "access": "R V",
+          "conformance": "RINSE",
+          "confor": "RINSE",
+          "section": "cluster\u00a78.6.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0054",
+    "name": "RvcRunMode",
+    "pdf_tables": [
+      "cluster\u00a71.10.6",
+      "cluster\u00a77.2.6"
+    ],
+    "source_count": 4,
+    "displayed_count": 0,
+    "candidates": [
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 635,
+          "id": "0x0000",
+          "name": "SupportedModes",
+          "type": "list[ModeOptionStruct]",
+          "constraint": "2 to 255",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a77.2.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 635,
+          "id": "0x0001",
+          "name": "CurrentMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a77.2.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 635,
+          "id": "0x0002",
+          "name": "StartUpMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N X",
+          "fallback": "MS",
+          "access": "RW VO",
+          "conformance": "X",
+          "confor": "X",
+          "section": "cluster\u00a77.2.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 635,
+          "id": "0x0003",
+          "name": "OnMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N X",
+          "access": "RW VO",
+          "conformance": "X",
+          "confor": "X",
+          "section": "cluster\u00a77.2.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0055",
+    "name": "RvcCleanMode",
+    "pdf_tables": [
+      "cluster\u00a71.10.6",
+      "cluster\u00a77.3.6"
+    ],
+    "source_count": 4,
+    "displayed_count": 0,
+    "candidates": [
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 639,
+          "id": "0x0000",
+          "name": "SupportedModes",
+          "type": "list[ModeOptionStruct]",
+          "constraint": "2 to 255",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a77.3.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 639,
+          "id": "0x0001",
+          "name": "CurrentMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a77.3.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 639,
+          "id": "0x0002",
+          "name": "StartUpMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N X",
+          "fallback": "MS",
+          "access": "RW VO",
+          "conformance": "X",
+          "confor": "X",
+          "section": "cluster\u00a77.3.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 639,
+          "id": "0x0003",
+          "name": "OnMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N X",
+          "access": "RW VO",
+          "conformance": "X",
+          "confor": "X",
+          "section": "cluster\u00a77.3.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0056",
+    "name": "TemperatureControl",
+    "pdf_tables": [
+      "cluster\u00a78.2.5"
+    ],
+    "source_count": 6,
+    "displayed_count": 6,
+    "candidates": [
+      {
+        "kind": "name",
+        "attribute": {
+          "id": "0x0005",
+          "name": "SupportedTemperatureLevels",
+          "type": "list",
+          "condition": "TL",
+          "requirementSource": "cluster",
+          "conformance": "TL"
+        },
+        "source": {
+          "page": 650,
+          "id": "0x0005",
+          "name": "SupportedTemperatureLevels See the temperature",
+          "type": "list[string] data",
+          "constraint": "max 32[max 16] type, in the",
+          "quality": "data model,",
+          "fallback": "for encoding",
+          "access": "R V units. The scalar",
+          "conformance": "TL val",
+          "confor": "TL val",
+          "section": "cluster\u00a78.2.5"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0005",
+          "name": "SupportedTemperatureLevels",
+          "type": "list",
+          "condition": "TL",
+          "requirementSource": "cluster",
+          "conformance": "TL"
+        },
+        "source": {
+          "page": 650,
+          "id": "0x0005",
+          "name": "SupportedTemperatureLevels See the temperature",
+          "type": "list[string] data",
+          "constraint": "max 32[max 16] type, in the",
+          "quality": "data model,",
+          "fallback": "for encoding",
+          "access": "R V units. The scalar",
+          "conformance": "TL val",
+          "confor": "TL val",
+          "section": "cluster\u00a78.2.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0005",
+          "name": "SupportedTemperatureLevels",
+          "type": "list",
+          "condition": "TL",
+          "requirementSource": "cluster",
+          "conformance": "TL"
+        },
+        "source": {
+          "page": 650,
+          "id": "0x0005",
+          "name": "SupportedTemperatureLevels See the temperature",
+          "type": "list[string] data",
+          "constraint": "max 32[max 16] type, in the",
+          "quality": "data model,",
+          "fallback": "for encoding",
+          "access": "R V units. The scalar",
+          "conformance": "TL val",
+          "confor": "TL val",
+          "section": "cluster\u00a78.2.5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0057",
+    "name": "RefrigeratorAlarm",
+    "pdf_tables": [
+      "cluster\u00a71.15.6",
+      "cluster\u00a78.8.6"
+    ],
+    "source_count": 4,
+    "displayed_count": 4,
+    "candidates": []
+  },
+  {
+    "id": "0x0059",
+    "name": "DishwasherMode",
+    "pdf_tables": [
+      "cluster\u00a71.10.6",
+      "cluster\u00a78.3.6"
+    ],
+    "source_count": 4,
+    "displayed_count": 2,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "SupportedModes",
+          "type": "unknown",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 653,
+          "id": "0x0000",
+          "name": "SupportedModes",
+          "type": "list[ModeOptionStruct]",
+          "constraint": "2 to 255",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a78.3.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0001",
+          "name": "CurrentMode",
+          "type": "unknown",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 654,
+          "id": "0x0001",
+          "name": "CurrentMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a78.3.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 654,
+          "id": "0x0002",
+          "name": "StartUpMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N X",
+          "fallback": "MS",
+          "access": "RW VO",
+          "conformance": "X",
+          "confor": "X",
+          "section": "cluster\u00a78.3.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 654,
+          "id": "0x0003",
+          "name": "OnMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N X",
+          "access": "RW VO",
+          "conformance": "X",
+          "confor": "X",
+          "section": "cluster\u00a78.3.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x005B",
+    "name": "AirQuality",
+    "pdf_tables": [
+      "cluster\u00a72.9.6"
+    ],
+    "source_count": 1,
+    "displayed_count": 1,
+    "candidates": []
+  },
+  {
+    "id": "0x005C",
+    "name": "SmokeCoAlarm",
+    "pdf_tables": [
+      "cluster\u00a72.11.6"
+    ],
+    "source_count": 13,
+    "displayed_count": 14,
+    "candidates": [
+      {
+        "kind": "unmatched_attribute",
+        "attribute": {
+          "id": "0x000D",
+          "name": "Unmounted",
+          "type": "bool",
+          "condition": "[Rev >= v2]",
+          "requirementSource": "cluster",
+          "conformance": "[Rev >= v2]"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x005D",
+    "name": "DishwasherAlarm",
+    "pdf_tables": [
+      "cluster\u00a71.15.6"
+    ],
+    "source_count": 4,
+    "displayed_count": 4,
+    "candidates": []
+  },
+  {
+    "id": "0x005E",
+    "name": "MicrowaveOvenMode",
+    "pdf_tables": [
+      "cluster\u00a71.10.6",
+      "cluster\u00a78.12.5"
+    ],
+    "source_count": 4,
+    "displayed_count": 0,
+    "candidates": [
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 672,
+          "id": "0x0000",
+          "name": "SupportedModes",
+          "type": "list[ModeOptionStruct]",
+          "constraint": "2 to 255",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a78.12.5"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 672,
+          "id": "0x0001",
+          "name": "CurrentMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a78.12.5"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 672,
+          "id": "0x0002",
+          "name": "StartUpMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N X",
+          "fallback": "MS",
+          "access": "RW VO",
+          "conformance": "X",
+          "confor": "X",
+          "section": "cluster\u00a78.12.5"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 672,
+          "id": "0x0003",
+          "name": "OnMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N X",
+          "access": "RW VO",
+          "conformance": "X",
+          "confor": "X",
+          "section": "cluster\u00a78.12.5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x005F",
+    "name": "MicrowaveOvenControl",
+    "pdf_tables": [
+      "cluster\u00a78.13.5"
+    ],
+    "source_count": 9,
+    "displayed_count": 7,
+    "candidates": [
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 674,
+          "id": "0x0006",
+          "name": "SupportedWatts",
+          "type": "list[uint16]",
+          "constraint": "1 to 10",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "P, WATTS",
+          "confor": "P, WATTS",
+          "section": "cluster\u00a78.13.5"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 674,
+          "id": "0x0007",
+          "name": "SelectedWattIndex",
+          "type": "uint8",
+          "constraint": "desc",
+          "access": "R V",
+          "conformance": "P, WATTS",
+          "confor": "P, WATTS",
+          "section": "cluster\u00a78.13.5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0060",
+    "name": "OperationalState",
+    "pdf_tables": [
+      "cluster\u00a71.14.5"
+    ],
+    "source_count": 6,
+    "displayed_count": 6,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "PhaseList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 140,
+          "id": "0x0000",
+          "name": "PhaseList",
+          "type": "list[string]",
+          "constraint": "max 32[max 64]",
+          "quality": "X",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a71.14.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0003",
+          "name": "OperationalStateList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 140,
+          "id": "0x0003",
+          "name": "OperationalStateList",
+          "type": "list[OperationalStateStruct]",
+          "constraint": "desc",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a71.14.5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0061",
+    "name": "RvcOperationalState",
+    "pdf_tables": [
+      "cluster\u00a71.14.5"
+    ],
+    "source_count": 6,
+    "displayed_count": 6,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "PhaseList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 140,
+          "id": "0x0000",
+          "name": "PhaseList",
+          "type": "list[string]",
+          "constraint": "max 32[max 64]",
+          "quality": "X",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a71.14.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0003",
+          "name": "OperationalStateList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 140,
+          "id": "0x0003",
+          "name": "OperationalStateList",
+          "type": "list[OperationalStateStruct]",
+          "constraint": "desc",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a71.14.5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0062",
+    "name": "ScenesManagement",
+    "pdf_tables": [
+      "cluster\u00a71.4.8"
+    ],
+    "source_count": 3,
+    "displayed_count": 2,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0002",
+          "name": "FabricSceneInfo",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 55,
+          "id": "0x0002",
+          "name": "FabricSceneInfo",
+          "type": "list[SceneInfoStruct]",
+          "constraint": "desc",
+          "access": "R V F",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a71.4.8"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 55,
+          "id": "0x0000",
+          "name": "DoNotUse",
+          "access": "R V",
+          "conformance": "X",
+          "confor": "X",
+          "section": "cluster\u00a71.4.8"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0065",
+    "name": "Groupcast",
+    "pdf_tables": [],
+    "source_count": 0,
+    "displayed_count": 5,
+    "candidates": [
+      {
+        "kind": "unmatched_attribute",
+        "attribute": {
+          "id": "0x0000",
+          "name": "Membership",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        }
+      },
+      {
+        "kind": "unmatched_attribute",
+        "attribute": {
+          "id": "0x0001",
+          "name": "MaxMembershipCount",
+          "type": "uint16",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        }
+      },
+      {
+        "kind": "unmatched_attribute",
+        "attribute": {
+          "id": "0x0002",
+          "name": "MaxMcastAddrCount",
+          "type": "uint16",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        }
+      },
+      {
+        "kind": "unmatched_attribute",
+        "attribute": {
+          "id": "0x0003",
+          "name": "UsedMcastAddrCount",
+          "type": "uint16",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        }
+      },
+      {
+        "kind": "unmatched_attribute",
+        "attribute": {
+          "id": "0x0004",
+          "name": "FabricUnderTest",
+          "type": "fabric-idx",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0071",
+    "name": "HepaFilterMonitoring",
+    "pdf_tables": [
+      "cluster\u00a72.8.6"
+    ],
+    "source_count": 6,
+    "displayed_count": 6,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0005",
+          "name": "ReplacementProductList",
+          "type": "list",
+          "condition": "REP",
+          "requirementSource": "cluster",
+          "conformance": "REP"
+        },
+        "source": {
+          "page": 207,
+          "id": "0x0005",
+          "name": "ReplacementProductList",
+          "type": "list[Replac ementProductStruct]",
+          "constraint": "max 5",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "REP",
+          "confor": "REP",
+          "section": "cluster\u00a72.8.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0072",
+    "name": "ActivatedCarbonFilterMonitoring",
+    "pdf_tables": [
+      "cluster\u00a72.8.6"
+    ],
+    "source_count": 6,
+    "displayed_count": 6,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0005",
+          "name": "ReplacementProductList",
+          "type": "list",
+          "condition": "REP",
+          "requirementSource": "cluster",
+          "conformance": "REP"
+        },
+        "source": {
+          "page": 207,
+          "id": "0x0005",
+          "name": "ReplacementProductList",
+          "type": "list[Replac ementProductStruct]",
+          "constraint": "max 5",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "REP",
+          "confor": "REP",
+          "section": "cluster\u00a72.8.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0080",
+    "name": "BooleanStateConfiguration",
+    "pdf_tables": [
+      "cluster\u00a71.8.6"
+    ],
+    "source_count": 8,
+    "displayed_count": 8,
+    "candidates": []
+  },
+  {
+    "id": "0x0081",
+    "name": "ValveConfigurationAndControl",
+    "pdf_tables": [
+      "cluster\u00a74.6.7"
+    ],
+    "source_count": 11,
+    "displayed_count": 11,
+    "candidates": []
+  },
+  {
+    "id": "0x0090",
+    "name": "ElectricalPowerMeasurement",
+    "pdf_tables": [
+      "cluster\u00a72.13.6"
+    ],
+    "source_count": 19,
+    "displayed_count": 19,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0002",
+          "name": "Accuracy",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 248,
+          "id": "0x0002",
+          "name": "Accuracy",
+          "type": "list[MeasurementAccuracyStruct]",
+          "constraint": "1 to NumberOfMeasurementTypes",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a72.13.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0003",
+          "name": "Ranges",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "O"
+        },
+        "source": {
+          "page": 248,
+          "id": "0x0003",
+          "name": "Ranges",
+          "type": "list[MeasurementRangeStru ct]",
+          "constraint": "0 to NumberOfMeasurementTypes",
+          "quality": "Q",
+          "fallback": "empty",
+          "access": "R V",
+          "conformance": "O",
+          "confor": "O",
+          "section": "cluster\u00a72.13.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x000F",
+          "name": "HarmonicCurrents",
+          "type": "list",
+          "condition": "HARM",
+          "requirementSource": "cluster",
+          "conformance": "HARM"
+        },
+        "source": {
+          "page": 248,
+          "id": "0x000F",
+          "name": "HarmonicCurrents",
+          "type": "list[HarmonicMeasurementStruct ]",
+          "constraint": "max 25",
+          "quality": "Q X",
+          "access": "R V",
+          "conformance": "HARM",
+          "confor": "HARM",
+          "section": "cluster\u00a72.13.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0010",
+          "name": "HarmonicPhases",
+          "type": "list",
+          "condition": "PWRQ",
+          "requirementSource": "cluster",
+          "conformance": "PWRQ"
+        },
+        "source": {
+          "page": 249,
+          "id": "0x0010",
+          "name": "HarmonicPhases",
+          "type": "list[HarmonicMeasurementStruct ]",
+          "constraint": "max 25",
+          "quality": "Q X",
+          "access": "R V",
+          "conformance": "PWRQ",
+          "confor": "PWRQ",
+          "section": "cluster\u00a72.13.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0091",
+    "name": "ElectricalEnergyMeasurement",
+    "pdf_tables": [
+      "cluster\u00a72.12.6"
+    ],
+    "source_count": 6,
+    "displayed_count": 6,
+    "candidates": []
+  },
+  {
+    "id": "0x0094",
+    "name": "WaterHeaterManagement",
+    "pdf_tables": [
+      "cluster\u00a79.5.7"
+    ],
+    "source_count": 6,
+    "displayed_count": 6,
+    "candidates": []
+  },
+  {
+    "id": "0x0095",
+    "name": "CommodityPrice",
+    "pdf_tables": [
+      "cluster\u00a79.9.6"
+    ],
+    "source_count": 4,
+    "displayed_count": 4,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0003",
+          "name": "PriceForecast",
+          "type": "list",
+          "condition": "FORE",
+          "requirementSource": "cluster",
+          "conformance": "FORE"
+        },
+        "source": {
+          "page": 771,
+          "id": "0x0003",
+          "name": "PriceForecast",
+          "type": "list[CommodityPriceStruct]",
+          "constraint": "max 56",
+          "access": "R V",
+          "conformance": "FORE",
+          "confor": "FORE",
+          "section": "cluster\u00a79.9.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0097",
+    "name": "Messages",
+    "pdf_tables": [
+      "cluster\u00a71.16.6"
+    ],
+    "source_count": 2,
+    "displayed_count": 2,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "Messages",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 156,
+          "id": "0x0000",
+          "name": "Messages",
+          "type": "list[MessageStruct]",
+          "constraint": "max 8",
+          "access": "R V F",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a71.16.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0001",
+          "name": "ActiveMessageIds",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 156,
+          "id": "0x0001",
+          "name": "ActiveMes sageIDs",
+          "type": "list[MessageID]",
+          "constraint": "max 8",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a71.16.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0098",
+    "name": "DeviceEnergyManagement",
+    "pdf_tables": [
+      "cluster\u00a79.2.8"
+    ],
+    "source_count": 8,
+    "displayed_count": 8,
+    "candidates": []
+  },
+  {
+    "id": "0x0099",
+    "name": "EnergyEvse",
+    "pdf_tables": [
+      "cluster\u00a79.3.8"
+    ],
+    "source_count": 23,
+    "displayed_count": 23,
+    "candidates": []
+  },
+  {
+    "id": "0x009B",
+    "name": "EnergyPreference",
+    "pdf_tables": [
+      "cluster\u00a79.7.6"
+    ],
+    "source_count": 5,
+    "displayed_count": 5,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "EnergyBalances",
+          "type": "list",
+          "condition": "BALA",
+          "requirementSource": "cluster",
+          "conformance": "BALA"
+        },
+        "source": {
+          "page": 763,
+          "id": "0x0000",
+          "name": "EnergyBalances",
+          "type": "list[BalanceStruct]",
+          "constraint": "2 to 10",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "BALA",
+          "confor": "BALA",
+          "section": "cluster\u00a79.7.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0002",
+          "name": "EnergyPriorities",
+          "type": "list",
+          "condition": "BALA",
+          "requirementSource": "cluster",
+          "conformance": "BALA"
+        },
+        "source": {
+          "page": 763,
+          "id": "0x0002",
+          "name": "EnergyPriorities",
+          "type": "list[EnergyPriorityEnum]",
+          "constraint": "2",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "BALA",
+          "confor": "BALA",
+          "section": "cluster\u00a79.7.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0003",
+          "name": "LowPowerModeSensitivities",
+          "type": "list",
+          "condition": "LPMS",
+          "requirementSource": "cluster",
+          "conformance": "LPMS"
+        },
+        "source": {
+          "page": 763,
+          "id": "0x0003",
+          "name": "LowPowerModeSensitivities",
+          "type": "list[BalanceStruct]",
+          "constraint": "2 to 10",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "LPMS",
+          "confor": "LPMS",
+          "section": "cluster\u00a79.7.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x009C",
+    "name": "PowerTopology",
+    "pdf_tables": [
+      "core\u00a711.8.6"
+    ],
+    "source_count": 2,
+    "displayed_count": 2,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "AvailableEndpoints",
+          "type": "list",
+          "condition": "SET",
+          "requirementSource": "cluster",
+          "conformance": "SET"
+        },
+        "source": {
+          "page": 828,
+          "id": "0x0000",
+          "name": "AvailableEndpoints",
+          "type": "list[endpoint-no]",
+          "constraint": "max 20",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "SET",
+          "confor": "SET",
+          "section": "core\u00a711.8.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0001",
+          "name": "ActiveEndpoints",
+          "type": "list",
+          "condition": "DYPF",
+          "requirementSource": "cluster",
+          "conformance": "DYPF"
+        },
+        "source": {
+          "page": 828,
+          "id": "0x0001",
+          "name": "ActiveEnd points",
+          "type": "list[endpoint-no]",
+          "constraint": "max 20",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "DYPF",
+          "confor": "DYPF",
+          "section": "core\u00a711.8.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x009D",
+    "name": "EnergyEvseMode",
+    "pdf_tables": [
+      "cluster\u00a71.10.6",
+      "cluster\u00a79.4.6"
+    ],
+    "source_count": 4,
+    "displayed_count": 0,
+    "candidates": [
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 749,
+          "id": "0x0000",
+          "name": "SupportedModes",
+          "type": "list[ModeOptionStruct]",
+          "constraint": "2 to 255",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a79.4.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 749,
+          "id": "0x0001",
+          "name": "CurrentMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a79.4.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 749,
+          "id": "0x0002",
+          "name": "StartUpMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N X",
+          "fallback": "MS",
+          "access": "RW VO",
+          "conformance": "X",
+          "confor": "X",
+          "section": "cluster\u00a79.4.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 749,
+          "id": "0x0003",
+          "name": "OnMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N X",
+          "access": "RW VO",
+          "conformance": "X",
+          "confor": "X",
+          "section": "cluster\u00a79.4.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x009E",
+    "name": "WaterHeaterMode",
+    "pdf_tables": [
+      "cluster\u00a71.10.6",
+      "cluster\u00a79.6.6"
+    ],
+    "source_count": 4,
+    "displayed_count": 0,
+    "candidates": [
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 759,
+          "id": "0x0000",
+          "name": "SupportedModes",
+          "type": "list[ModeOptionStruct]",
+          "constraint": "2 to 255",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a79.6.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 759,
+          "id": "0x0001",
+          "name": "CurrentMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a79.6.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 759,
+          "id": "0x0002",
+          "name": "StartUpMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N X",
+          "fallback": "MS",
+          "access": "RW VO",
+          "conformance": "X",
+          "confor": "X",
+          "section": "cluster\u00a79.6.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 759,
+          "id": "0x0003",
+          "name": "OnMode",
+          "type": "uint8",
+          "constraint": "desc",
+          "quality": "N X",
+          "access": "RW VO",
+          "conformance": "X",
+          "confor": "X",
+          "section": "cluster\u00a79.6.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x00A0",
+    "name": "ElectricalGridConditions",
+    "pdf_tables": [
+      "cluster\u00a79.13.6"
+    ],
+    "source_count": 3,
+    "displayed_count": 3,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0002",
+          "name": "ForecastConditions",
+          "type": "list",
+          "condition": "FORE",
+          "requirementSource": "cluster",
+          "conformance": "FORE"
+        },
+        "source": {
+          "page": 814,
+          "id": "0x0002",
+          "name": "ForecastConditions",
+          "type": "list[ElectricalGridConditionsStruct]",
+          "constraint": "max 56",
+          "access": "R V",
+          "conformance": "FORE",
+          "confor": "FORE",
+          "section": "cluster\u00a79.13.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0101",
+    "name": "DoorLock",
+    "pdf_tables": [
+      "cluster\u00a75.2.9"
+    ],
+    "source_count": 46,
+    "displayed_count": 45,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0083",
+          "name": "AliroExpeditedTransactionSupportedProtocolVersions",
+          "type": "list",
+          "condition": "ALIRO",
+          "requirementSource": "cluster",
+          "conformance": "ALIRO"
+        },
+        "source": {
+          "page": 428,
+          "id": "0x0083",
+          "name": "AliroExpeditedTransactionSupportedProtocolVersions",
+          "type": "list[octstr]",
+          "constraint": "max 16[2]",
+          "quality": "F",
+          "access": "R A",
+          "conformance": "ALIRO",
+          "confor": "ALIRO",
+          "section": "cluster\u00a75.2.9"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0085",
+          "name": "AliroSupportedBleuwbProtocolVersions",
+          "type": "list",
+          "condition": "ALBU",
+          "requirementSource": "cluster",
+          "conformance": "ALBU"
+        },
+        "source": {
+          "page": 428,
+          "id": "0x0085",
+          "name": "AliroSupportedBLEUWBP rotocolVersions",
+          "type": "list[octstr]",
+          "constraint": "max 16[2]",
+          "quality": "F",
+          "access": "R A",
+          "conformance": "ALBU",
+          "confor": "ALBU",
+          "section": "cluster\u00a75.2.9"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 427,
+          "id": "0x0034",
+          "name": "SecurityLevel",
+          "fallback": "0",
+          "access": "R V",
+          "conformance": "D",
+          "confor": "D",
+          "section": "cluster\u00a75.2.9"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0102",
+    "name": "WindowCovering",
+    "pdf_tables": [
+      "cluster\u00a75.3.6"
+    ],
+    "source_count": 14,
+    "displayed_count": 14,
+    "candidates": [
+      {
+        "kind": "name",
+        "attribute": {
+          "id": "0x001A",
+          "name": "SafetyStatus",
+          "type": "SafetyStatusBitmap",
+          "requirementSource": "cluster",
+          "conformance": "O"
+        },
+        "source": {
+          "page": 490,
+          "id": "0x001A",
+          "name": "SafetyStatus Nullable positions 1 - The null needed.",
+          "type": "SafetyStatusBitmap value indicates",
+          "constraint": "desc that the current",
+          "quality": "P position",
+          "fallback": "0 is unknown,",
+          "access": "R V e.g. calibration",
+          "conformance": "O is",
+          "confor": "O is",
+          "section": "cluster\u00a75.3.6"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x001A",
+          "name": "SafetyStatus",
+          "type": "SafetyStatusBitmap",
+          "requirementSource": "cluster",
+          "conformance": "O"
+        },
+        "source": {
+          "page": 490,
+          "id": "0x001A",
+          "name": "SafetyStatus Nullable positions 1 - The null needed.",
+          "type": "SafetyStatusBitmap value indicates",
+          "constraint": "desc that the current",
+          "quality": "P position",
+          "fallback": "0 is unknown,",
+          "access": "R V e.g. calibration",
+          "conformance": "O is",
+          "confor": "O is",
+          "section": "cluster\u00a75.3.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x001A",
+          "name": "SafetyStatus",
+          "type": "SafetyStatusBitmap",
+          "requirementSource": "cluster",
+          "conformance": "O"
+        },
+        "source": {
+          "page": 490,
+          "id": "0x001A",
+          "name": "SafetyStatus Nullable positions 1 - The null needed.",
+          "type": "SafetyStatusBitmap value indicates",
+          "constraint": "desc that the current",
+          "quality": "P position",
+          "fallback": "0 is unknown,",
+          "access": "R V e.g. calibration",
+          "conformance": "O is",
+          "confor": "O is",
+          "section": "cluster\u00a75.3.6"
+        }
+      },
+      {
+        "kind": "name",
+        "attribute": {
+          "id": "0x0008",
+          "name": "CurrentPositionLiftPercentage",
+          "type": "percent",
+          "condition": "[LF & PA_LF]",
+          "requirementSource": "cluster",
+          "conformance": "[LF & PA_LF]"
+        },
+        "source": {
+          "page": 489,
+          "id": "0x0008",
+          "name": "CurrentPositionLiftPercentage 1",
+          "type": "percent",
+          "quality": "N P X",
+          "fallback": "null",
+          "access": "R V",
+          "conformance": "[LF & PA_LF]",
+          "confor": "[LF & PA_LF]",
+          "section": "cluster\u00a75.3.6"
+        }
+      },
+      {
+        "kind": "name",
+        "attribute": {
+          "id": "0x0009",
+          "name": "CurrentPositionTiltPercentage",
+          "type": "percent",
+          "condition": "[TL & PA_TL]",
+          "requirementSource": "cluster",
+          "conformance": "[TL & PA_TL]"
+        },
+        "source": {
+          "page": 489,
+          "id": "0x0009",
+          "name": "CurrentPositionTiltPercentage 1",
+          "type": "percent",
+          "constraint": "all",
+          "quality": "N P X",
+          "fallback": "null",
+          "access": "R V",
+          "conformance": "[TL & PA_TL]",
+          "confor": "[TL & PA_TL]",
+          "section": "cluster\u00a75.3.6"
+        }
+      },
+      {
+        "kind": "name",
+        "attribute": {
+          "id": "0x000B",
+          "name": "TargetPositionLiftPercent100ths",
+          "type": "percent100ths",
+          "condition": "LF & PA_LF",
+          "requirementSource": "cluster",
+          "conformance": "LF & PA_LF"
+        },
+        "source": {
+          "page": 489,
+          "id": "0x000B",
+          "name": "TargetPositionLiftPercent100ths 2",
+          "type": "percent100ths",
+          "quality": "P X",
+          "fallback": "null",
+          "access": "R V",
+          "conformance": "LF & PA_LF",
+          "confor": "LF & PA_LF",
+          "section": "cluster\u00a75.3.6"
+        }
+      },
+      {
+        "kind": "name",
+        "attribute": {
+          "id": "0x000C",
+          "name": "TargetPositionTiltPercent100ths",
+          "type": "percent100ths",
+          "condition": "TL & PA_TL",
+          "requirementSource": "cluster",
+          "conformance": "TL & PA_TL"
+        },
+        "source": {
+          "page": 489,
+          "id": "0x000C",
+          "name": "TargetPositionTiltPercent100ths 2",
+          "type": "percent100ths",
+          "quality": "P X",
+          "fallback": "null",
+          "access": "R V",
+          "conformance": "TL & PA_TL",
+          "confor": "TL & PA_TL",
+          "section": "cluster\u00a75.3.6"
+        }
+      },
+      {
+        "kind": "name",
+        "attribute": {
+          "id": "0x000E",
+          "name": "CurrentPositionLiftPercent100ths",
+          "type": "percent100ths",
+          "condition": "LF & PA_LF",
+          "requirementSource": "cluster",
+          "conformance": "LF & PA_LF"
+        },
+        "source": {
+          "page": 489,
+          "id": "0x000E",
+          "name": "CurrentPositionLiftPercent100ths 1",
+          "type": "percent100ths",
+          "constraint": "max 10000",
+          "quality": "N P X",
+          "fallback": "null",
+          "access": "R V",
+          "conformance": "LF & PA_LF",
+          "confor": "LF & PA_LF",
+          "section": "cluster\u00a75.3.6"
+        }
+      },
+      {
+        "kind": "name",
+        "attribute": {
+          "id": "0x000F",
+          "name": "CurrentPositionTiltPercent100ths",
+          "type": "percent100ths",
+          "condition": "TL & PA_TL",
+          "requirementSource": "cluster",
+          "conformance": "TL & PA_TL"
+        },
+        "source": {
+          "page": 490,
+          "id": "0x000F",
+          "name": "CurrentPositionTiltPercent100ths 1",
+          "type": "percent100ths",
+          "constraint": "max 10000",
+          "quality": "N P X",
+          "fallback": "null",
+          "access": "R V",
+          "conformance": "TL & PA_TL",
+          "confor": "TL & PA_TL",
+          "section": "cluster\u00a75.3.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0104",
+    "name": "ClosureControl",
+    "pdf_tables": [
+      "cluster\u00a75.4.7"
+    ],
+    "source_count": 6,
+    "displayed_count": 6,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0002",
+          "name": "CurrentErrorList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 507,
+          "id": "0x0002",
+          "name": "CurrentErrorList",
+          "type": "list[ClosureErrorEnum]",
+          "constraint": "max 10[all]",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a75.4.7"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0105",
+    "name": "ClosureDimension",
+    "pdf_tables": [
+      "cluster\u00a75.5.7"
+    ],
+    "source_count": 12,
+    "displayed_count": 12,
+    "candidates": []
+  },
+  {
+    "id": "0x0150",
+    "name": "ServiceArea",
+    "pdf_tables": [
+      "cluster\u00a71.17.6"
+    ],
+    "source_count": 6,
+    "displayed_count": 6,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "SupportedAreas",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 167,
+          "id": "0x0000",
+          "name": "SupportedAreas",
+          "type": "list[AreaStruct]",
+          "constraint": "max 255",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a71.17.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0002",
+          "name": "SelectedAreas",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 168,
+          "id": "0x0002",
+          "name": "SelectedA reas",
+          "type": "list[uint32]",
+          "constraint": "desc",
+          "fallback": "empty",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a71.17.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0001",
+          "name": "SupportedMaps",
+          "type": "list",
+          "condition": "MAPS",
+          "requirementSource": "cluster",
+          "conformance": "MAPS"
+        },
+        "source": {
+          "page": 168,
+          "id": "0x0001",
+          "name": "SupportedMaps",
+          "type": "list[MapStruct]",
+          "constraint": "max 255",
+          "fallback": "MS",
+          "access": "R V",
+          "conformance": "MAPS",
+          "confor": "MAPS",
+          "section": "cluster\u00a71.17.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0005",
+          "name": "Progress",
+          "type": "list",
+          "condition": "PROG",
+          "requirementSource": "cluster",
+          "conformance": "PROG"
+        },
+        "source": {
+          "page": 168,
+          "id": "0x0005",
+          "name": "Progress",
+          "type": "list[ProgressStruct ]",
+          "constraint": "max 255",
+          "fallback": "empty",
+          "access": "R V",
+          "conformance": "PROG",
+          "confor": "PROG",
+          "section": "cluster\u00a71.17.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0200",
+    "name": "PumpConfigurationAndControl",
+    "pdf_tables": [
+      "cluster\u00a74.2.7"
+    ],
+    "source_count": 24,
+    "displayed_count": 23,
+    "candidates": [
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 324,
+          "id": "0x0022",
+          "name": "AlarmMask",
+          "conformance": "D",
+          "confor": "D",
+          "section": "cluster\u00a74.2.7"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0201",
+    "name": "Thermostat",
+    "pdf_tables": [
+      "cluster\u00a74.3.9"
+    ],
+    "source_count": 60,
+    "displayed_count": 51,
+    "candidates": [
+      {
+        "kind": "name",
+        "attribute": {
+          "id": "0x0041",
+          "name": "AcCapacity",
+          "type": "uint16",
+          "requirementSource": "cluster",
+          "conformance": "O"
+        },
+        "source": {
+          "page": 356,
+          "id": "0x0041",
+          "name": "ACCapac",
+          "type": "uint16",
+          "constraint": "all",
+          "quality": "N",
+          "fallback": "0",
+          "access": "RW VM",
+          "conformance": "O",
+          "confor": "O",
+          "section": "cluster\u00a74.3.9"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x001E",
+          "name": "ThermostatRunningMode",
+          "type": "ThermostatRunningModeEnum",
+          "condition": "TEVT & AUTO, [AUTO]",
+          "requirementSource": "cluster",
+          "conformance": "TEVT & AUTO, [AUTO]"
+        },
+        "source": {
+          "page": 354,
+          "id": "0x001E",
+          "name": "ThermostatRunningMode",
+          "type": "ThermostatRunningModeEnum",
+          "constraint": "desc",
+          "fallback": "0",
+          "access": "R V",
+          "conformance": "[AUTO]",
+          "confor": "[AUTO]",
+          "section": "cluster\u00a74.3.9"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0048",
+          "name": "PresetTypes",
+          "type": "list",
+          "condition": "PRES",
+          "requirementSource": "cluster",
+          "conformance": "PRES"
+        },
+        "source": {
+          "page": 356,
+          "id": "0x0048",
+          "name": "PresetTypes",
+          "type": "list[PresetTypeStruct]",
+          "constraint": "1 to 7",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "PRES",
+          "confor": "PRES",
+          "section": "cluster\u00a74.3.9"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0049",
+          "name": "ScheduleTypes",
+          "type": "list",
+          "condition": "MSCH",
+          "requirementSource": "cluster",
+          "conformance": "MSCH"
+        },
+        "source": {
+          "page": 356,
+          "id": "0x0049",
+          "name": "ScheduleTypes",
+          "type": "list[ScheduleTypeStruct]",
+          "constraint": "1 to 3",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "MSCH",
+          "confor": "MSCH",
+          "section": "cluster\u00a74.3.9"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0050",
+          "name": "Presets",
+          "type": "list",
+          "condition": "PRES",
+          "requirementSource": "cluster",
+          "conformance": "PRES"
+        },
+        "source": {
+          "page": 357,
+          "id": "0x0050",
+          "name": "Presets",
+          "type": "list[PresetStruct]",
+          "constraint": "max NumberOfPresets",
+          "quality": "N T",
+          "access": "RW VM",
+          "conformance": "PRES",
+          "confor": "PRES",
+          "section": "cluster\u00a74.3.9"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0051",
+          "name": "Schedules",
+          "type": "list",
+          "condition": "MSCH",
+          "requirementSource": "cluster",
+          "conformance": "MSCH"
+        },
+        "source": {
+          "page": 357,
+          "id": "0x0051",
+          "name": "Schedules",
+          "type": "list[ScheduleStruct]",
+          "constraint": "max NumberOfSchedules",
+          "quality": "N T",
+          "access": "RW VM",
+          "conformance": "MSCH",
+          "confor": "MSCH",
+          "section": "cluster\u00a74.3.9"
+        }
+      },
+      {
+        "kind": "unmatched_attribute",
+        "attribute": {
+          "id": "0x0053",
+          "name": "MaxThermostatSuggestions",
+          "type": "uint8",
+          "condition": "TSUGGEST",
+          "requirementSource": "cluster",
+          "conformance": "TSUGGEST"
+        }
+      },
+      {
+        "kind": "unmatched_attribute",
+        "attribute": {
+          "id": "0x0054",
+          "name": "ThermostatSuggestions",
+          "type": "list",
+          "condition": "TSUGGEST",
+          "requirementSource": "cluster",
+          "conformance": "TSUGGEST"
+        }
+      },
+      {
+        "kind": "unmatched_attribute",
+        "attribute": {
+          "id": "0x0055",
+          "name": "CurrentThermostatSuggestion",
+          "type": "ThermostatSuggestionStruct",
+          "condition": "TSUGGEST",
+          "requirementSource": "cluster",
+          "conformance": "TSUGGEST"
+        }
+      },
+      {
+        "kind": "unmatched_attribute",
+        "attribute": {
+          "id": "0x0056",
+          "name": "ThermostatSuggestionNotFollowingReason",
+          "type": "ThermostatSuggestionNotFollowingReasonBitmap",
+          "condition": "TSUGGEST",
+          "requirementSource": "cluster",
+          "conformance": "TSUGGEST"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 353,
+          "id": "0x0007",
+          "name": "PICoolingDemand",
+          "type": "uint8",
+          "constraint": "0% to 100%",
+          "quality": "P",
+          "fallback": "-",
+          "access": "R V",
+          "conformance": "[COOL]",
+          "confor": "[COOL]",
+          "section": "cluster\u00a74.3.9"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 353,
+          "id": "0x0008",
+          "name": "PIHeatingDemand",
+          "type": "uint8",
+          "constraint": "0% to 100%",
+          "quality": "P",
+          "fallback": "-",
+          "access": "R V",
+          "conformance": "[HEAT]",
+          "confor": "[HEAT]",
+          "section": "cluster\u00a74.3.9"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 353,
+          "id": "0x0009",
+          "name": "HVACSystemTypeConfiguration",
+          "type": "HVACSystemTypeBitma p",
+          "constraint": "desc",
+          "quality": "N",
+          "fallback": "0",
+          "access": "R[W] VM",
+          "conformance": "D",
+          "confor": "D",
+          "section": "cluster\u00a74.3.9"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 354,
+          "id": "0x0020",
+          "name": "StartOfWe ek",
+          "type": "StartOfWe ekEnum",
+          "constraint": "desc",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "SCH",
+          "confor": "SCH",
+          "section": "cluster\u00a74.3.9"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 354,
+          "id": "0x0021",
+          "name": "NumberOfWee klyTransitions",
+          "type": "uint8",
+          "constraint": "all",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "SCH",
+          "confor": "SCH",
+          "section": "cluster\u00a74.3.9"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 354,
+          "id": "0x0022",
+          "name": "NumberOfDailyTransitions",
+          "type": "uint8",
+          "constraint": "all",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "SCH",
+          "confor": "SCH",
+          "section": "cluster\u00a74.3.9"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 355,
+          "id": "0x0025",
+          "name": "ThermostatProgrammingOperationMode",
+          "type": "ProgrammingOperationModeBitmap",
+          "constraint": "desc",
+          "quality": "P",
+          "fallback": "0",
+          "access": "RW VM",
+          "conformance": "O",
+          "confor": "O",
+          "section": "cluster\u00a74.3.9"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 355,
+          "id": "0x0034",
+          "name": "OccupiedSetback",
+          "type": "UnsignedT emperature",
+          "constraint": "OccupiedSetbackMin to OccupiedSetbackMax",
+          "quality": "N X",
+          "access": "RW VM",
+          "conformance": "SB",
+          "confor": "SB",
+          "section": "cluster\u00a74.3.9"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 355,
+          "id": "0x0035",
+          "name": "OccupiedSetbackMin",
+          "type": "UnsignedT emperature",
+          "constraint": "max OccupiedSetbackMax",
+          "quality": "F X",
+          "access": "R V",
+          "conformance": "SB",
+          "confor": "SB",
+          "section": "cluster\u00a74.3.9"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 355,
+          "id": "0x0036",
+          "name": "OccupiedSetbackMax",
+          "type": "UnsignedT emperature",
+          "constraint": "OccupiedSetbackMin to 25.4\u00b0C",
+          "quality": "F X",
+          "access": "R V",
+          "conformance": "SB",
+          "confor": "SB",
+          "section": "cluster\u00a74.3.9"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 355,
+          "id": "0x0037",
+          "name": "UnoccupiedSetback",
+          "type": "UnsignedT emperature",
+          "constraint": "UnoccupiedSetbackMin to UnoccupiedSetbackMax",
+          "quality": "N X",
+          "access": "RW VM",
+          "conformance": "SB & OCC",
+          "confor": "SB & OCC",
+          "section": "cluster\u00a74.3.9"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 356,
+          "id": "0x0038",
+          "name": "UnoccupiedSetbackMin",
+          "type": "UnsignedT emperature",
+          "constraint": "max UnoccupiedSetbackMax",
+          "quality": "F X",
+          "access": "R V",
+          "conformance": "SB & OCC",
+          "confor": "SB & OCC",
+          "section": "cluster\u00a74.3.9"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 356,
+          "id": "0x0039",
+          "name": "UnoccupiedSetbackMax",
+          "type": "UnsignedT emperature",
+          "constraint": "UnoccupiedSetbackMin to 25.4\u00b0C",
+          "quality": "F X",
+          "access": "R V",
+          "conformance": "SB & OCC",
+          "confor": "SB & OCC",
+          "section": "cluster\u00a74.3.9"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0202",
+    "name": "FanControl",
+    "pdf_tables": [
+      "cluster\u00a74.4.6"
+    ],
+    "source_count": 12,
+    "displayed_count": 12,
+    "candidates": []
+  },
+  {
+    "id": "0x0204",
+    "name": "ThermostatUserInterfaceConfiguration",
+    "pdf_tables": [
+      "cluster\u00a74.5.6"
+    ],
+    "source_count": 3,
+    "displayed_count": 3,
+    "candidates": []
+  },
+  {
+    "id": "0x0300",
+    "name": "ColorControl",
+    "pdf_tables": [
+      "cluster\u00a73.2.7"
+    ],
+    "source_count": 52,
+    "displayed_count": 52,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x4002",
+          "name": "ColorLoopActive",
+          "type": "enum8",
+          "condition": "CL",
+          "requirementSource": "cluster",
+          "conformance": "CL"
+        },
+        "source": {
+          "page": 284,
+          "id": "0x4002",
+          "name": "ColorLoopActiv e",
+          "type": "uint8",
+          "constraint": "max 1",
+          "quality": "N S",
+          "access": "R V",
+          "conformance": "CL",
+          "confor": "CL",
+          "section": "cluster\u00a73.2.7"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0400",
+    "name": "IlluminanceMeasurement",
+    "pdf_tables": [
+      "cluster\u00a72.2.5"
+    ],
+    "source_count": 5,
+    "displayed_count": 5,
+    "candidates": []
+  },
+  {
+    "id": "0x0402",
+    "name": "TemperatureMeasurement",
+    "pdf_tables": [
+      "cluster\u00a72.3.4"
+    ],
+    "source_count": 4,
+    "displayed_count": 4,
+    "candidates": []
+  },
+  {
+    "id": "0x0403",
+    "name": "PressureMeasurement",
+    "pdf_tables": [
+      "cluster\u00a72.4.5"
+    ],
+    "source_count": 9,
+    "displayed_count": 9,
+    "candidates": []
+  },
+  {
+    "id": "0x0404",
+    "name": "FlowMeasurement",
+    "pdf_tables": [
+      "cluster\u00a72.5.4"
+    ],
+    "source_count": 4,
+    "displayed_count": 4,
+    "candidates": []
+  },
+  {
+    "id": "0x0405",
+    "name": "RelativeHumidityMeasurement",
+    "pdf_tables": [
+      "cluster\u00a72.6.4"
+    ],
+    "source_count": 4,
+    "displayed_count": 4,
+    "candidates": []
+  },
+  {
+    "id": "0x0406",
+    "name": "OccupancySensing",
+    "pdf_tables": [
+      "cluster\u00a72.7.6"
+    ],
+    "source_count": 14,
+    "displayed_count": 3,
+    "candidates": [
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 197,
+          "id": "0x0001",
+          "name": "OccupancySensorType",
+          "type": "OccupancySensorTypeEnum",
+          "constraint": "desc",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "M, D",
+          "confor": "M, D",
+          "section": "cluster\u00a72.7.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 197,
+          "id": "0x0002",
+          "name": "OccupancySensorTypeBitmap",
+          "type": "OccupancySensorTypeBit map",
+          "constraint": "0 to 7",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "M, D",
+          "confor": "M, D",
+          "section": "cluster\u00a72.7.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 198,
+          "id": "0x0010",
+          "name": "PIROccupiedToUnoccupiedDelay",
+          "type": "uint16",
+          "constraint": "all",
+          "quality": "N",
+          "fallback": "0",
+          "access": "RW VM",
+          "conformance": "[HoldTime & (PIR | (!PIR & !US & !PHY))], D",
+          "confor": "[HoldTime & (PIR | (!PIR & !US & !PHY))], D",
+          "section": "cluster\u00a72.7.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 198,
+          "id": "0x0011",
+          "name": "PIRUnoccupiedToOccupiedDelay",
+          "type": "uint16",
+          "constraint": "all",
+          "quality": "N",
+          "fallback": "0",
+          "access": "RW VM",
+          "conformance": "(HoldTime & (PIR | (!PIR & !US & !PHY))) & PIRUnoccupiedToOccupiedThreshold, [HoldTime & (PIR | (!PIR & !US & !PHY))], D",
+          "confor": "(HoldTime & (PIR | (!PIR & !US & !PHY))) & PIRUnoccupiedToOccupiedThreshold, [HoldTime & (PIR | (!PIR & !US & !PHY))], D",
+          "section": "cluster\u00a72.7.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 198,
+          "id": "0x0012",
+          "name": "PIRUnoccupiedToOccupiedThreshold",
+          "type": "uint8",
+          "constraint": "1 to 254",
+          "quality": "N",
+          "fallback": "1",
+          "access": "RW VM",
+          "conformance": "(HoldTime & (PIR | (!PIR & !US & !PHY))) & PIRUnoccupiedToOccupiedDelay, [HoldTime & (PIR | (!PIR & !US & !PHY))], D",
+          "confor": "(HoldTime & (PIR | (!PIR & !US & !PHY))) & PIRUnoccupiedToOccupiedDelay, [HoldTime & (PIR | (!PIR & !US & !PHY))], D",
+          "section": "cluster\u00a72.7.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 198,
+          "id": "0x0020",
+          "name": "UltrasonicOccupiedToUnoccupiedDelay",
+          "type": "uint16",
+          "constraint": "all",
+          "quality": "N",
+          "fallback": "0",
+          "access": "RW VM",
+          "conformance": "[HoldTime & US], D",
+          "confor": "[HoldTime & US], D",
+          "section": "cluster\u00a72.7.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 198,
+          "id": "0x0021",
+          "name": "UltrasonicUnoccupiedToOccupiedDelay",
+          "type": "uint16",
+          "constraint": "all",
+          "quality": "N",
+          "fallback": "0",
+          "access": "RW VM",
+          "conformance": "HoldTime & US & UltrasonicUnoccupiedToOccupiedThreshold, [HoldTime & US], D",
+          "confor": "HoldTime & US & UltrasonicUnoccupiedToOccupiedThreshold, [HoldTime & US], D",
+          "section": "cluster\u00a72.7.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 198,
+          "id": "0x0022",
+          "name": "UltrasonicUnoccupiedToOccupiedThreshold",
+          "type": "uint8",
+          "constraint": "1 to 254",
+          "quality": "N",
+          "fallback": "1",
+          "access": "RW VM",
+          "conformance": "HoldTime & US & UltrasonicUnoccupiedToOccupiedDelay, [HoldTime & US], D",
+          "confor": "HoldTime & US & UltrasonicUnoccupiedToOccupiedDelay, [HoldTime & US], D",
+          "section": "cluster\u00a72.7.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 199,
+          "id": "0x0030",
+          "name": "PhysicalContactOccupiedToUnoccupiedDelay",
+          "type": "uint16",
+          "constraint": "all",
+          "quality": "N",
+          "fallback": "0",
+          "access": "RW VM",
+          "conformance": "[HoldTime & PHY], D",
+          "confor": "[HoldTime & PHY], D",
+          "section": "cluster\u00a72.7.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 199,
+          "id": "0x0031",
+          "name": "PhysicalContactUnoccupiedToOccupiedDelay",
+          "type": "uint16",
+          "constraint": "all",
+          "quality": "N",
+          "fallback": "0",
+          "access": "RW VM",
+          "conformance": "HoldTime & PHY & PhysicalContactUnoccupiedToOccupiedThreshold, [HoldTime & PHY], D",
+          "confor": "HoldTime & PHY & PhysicalContactUnoccupiedToOccupiedThreshold, [HoldTime & PHY], D",
+          "section": "cluster\u00a72.7.6"
+        }
+      },
+      {
+        "kind": "not_displayed",
+        "source": {
+          "page": 199,
+          "id": "0x0032",
+          "name": "PhysicalContactUnoccupiedToOccupiedThreshold",
+          "type": "uint8",
+          "constraint": "1 to 254",
+          "quality": "N",
+          "fallback": "1",
+          "access": "RW VM",
+          "conformance": "HoldTime & PHY & PhysicalContactUnoccupiedToOccupiedDelay, [HoldTime & PHY], D",
+          "confor": "HoldTime & PHY & PhysicalContactUnoccupiedToOccupiedDelay, [HoldTime & PHY], D",
+          "section": "cluster\u00a72.7.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x040C",
+    "name": "CarbonMonoxideConcentrationMeasurement",
+    "pdf_tables": [
+      "cluster\u00a72.10.6"
+    ],
+    "source_count": 11,
+    "displayed_count": 11,
+    "candidates": []
+  },
+  {
+    "id": "0x040D",
+    "name": "CarbonDioxideConcentrationMeasurement",
+    "pdf_tables": [
+      "cluster\u00a72.10.6"
+    ],
+    "source_count": 11,
+    "displayed_count": 11,
+    "candidates": []
+  },
+  {
+    "id": "0x0413",
+    "name": "NitrogenDioxideConcentrationMeasurement",
+    "pdf_tables": [
+      "cluster\u00a72.10.6"
+    ],
+    "source_count": 11,
+    "displayed_count": 11,
+    "candidates": []
+  },
+  {
+    "id": "0x0415",
+    "name": "OzoneConcentrationMeasurement",
+    "pdf_tables": [
+      "cluster\u00a72.10.6"
+    ],
+    "source_count": 11,
+    "displayed_count": 11,
+    "candidates": []
+  },
+  {
+    "id": "0x042A",
+    "name": "Pm25ConcentrationMeasurement",
+    "pdf_tables": [
+      "cluster\u00a72.10.6"
+    ],
+    "source_count": 11,
+    "displayed_count": 11,
+    "candidates": []
+  },
+  {
+    "id": "0x042B",
+    "name": "FormaldehydeConcentrationMeasurement",
+    "pdf_tables": [
+      "cluster\u00a72.10.6"
+    ],
+    "source_count": 11,
+    "displayed_count": 11,
+    "candidates": []
+  },
+  {
+    "id": "0x042C",
+    "name": "Pm1ConcentrationMeasurement",
+    "pdf_tables": [
+      "cluster\u00a72.10.6"
+    ],
+    "source_count": 11,
+    "displayed_count": 11,
+    "candidates": []
+  },
+  {
+    "id": "0x042D",
+    "name": "Pm10ConcentrationMeasurement",
+    "pdf_tables": [
+      "cluster\u00a72.10.6"
+    ],
+    "source_count": 11,
+    "displayed_count": 11,
+    "candidates": []
+  },
+  {
+    "id": "0x042E",
+    "name": "TotalVolatileOrganicCompoundsConcentrationMeasurement",
+    "pdf_tables": [
+      "cluster\u00a72.10.6"
+    ],
+    "source_count": 11,
+    "displayed_count": 11,
+    "candidates": []
+  },
+  {
+    "id": "0x042F",
+    "name": "RadonConcentrationMeasurement",
+    "pdf_tables": [
+      "cluster\u00a72.10.6"
+    ],
+    "source_count": 11,
+    "displayed_count": 11,
+    "candidates": []
+  },
+  {
+    "id": "0x0430",
+    "name": "SoilMeasurement",
+    "pdf_tables": [
+      "cluster\u00a72.15.4"
+    ],
+    "source_count": 2,
+    "displayed_count": 2,
+    "candidates": []
+  },
+  {
+    "id": "0x0451",
+    "name": "WiFiNetworkManagement",
+    "pdf_tables": [
+      "cluster\u00a710.2.4"
+    ],
+    "source_count": 2,
+    "displayed_count": 2,
+    "candidates": []
+  },
+  {
+    "id": "0x0452",
+    "name": "ThreadBorderRouterManagement",
+    "pdf_tables": [
+      "cluster\u00a710.3.5"
+    ],
+    "source_count": 6,
+    "displayed_count": 6,
+    "candidates": []
+  },
+  {
+    "id": "0x0453",
+    "name": "ThreadNetworkDirectory",
+    "pdf_tables": [
+      "cluster\u00a710.4.5"
+    ],
+    "source_count": 3,
+    "displayed_count": 3,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0001",
+          "name": "ThreadNetworks",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 826,
+          "id": "0x0001",
+          "name": "ThreadNetworks",
+          "type": "list[Thread NetworkStruct]",
+          "constraint": "max ThreadNetworkTableSize",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a710.4.5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0503",
+    "name": "WakeOnLan",
+    "pdf_tables": [
+      "cluster\u00a71.12.4"
+    ],
+    "source_count": 2,
+    "displayed_count": 2,
+    "candidates": []
+  },
+  {
+    "id": "0x0504",
+    "name": "Channel",
+    "pdf_tables": [
+      "cluster\u00a76.6.6"
+    ],
+    "source_count": 3,
+    "displayed_count": 3,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "ChannelList",
+          "type": "list",
+          "condition": "CL",
+          "requirementSource": "cluster",
+          "conformance": "CL"
+        },
+        "source": {
+          "page": 563,
+          "id": "0x0000",
+          "name": "ChannelList",
+          "type": "list[ChannelInfoStruct]",
+          "fallback": "empty",
+          "access": "R V",
+          "conformance": "CL",
+          "confor": "CL",
+          "section": "cluster\u00a76.6.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0505",
+    "name": "TargetNavigator",
+    "pdf_tables": [
+      "cluster\u00a76.11.5"
+    ],
+    "source_count": 2,
+    "displayed_count": 2,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "TargetList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 611,
+          "id": "0x0000",
+          "name": "TargetList",
+          "type": "list[TargetInfoStruct]",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a76.11.5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0506",
+    "name": "MediaPlayback",
+    "pdf_tables": [
+      "cluster\u00a76.10.6"
+    ],
+    "source_count": 11,
+    "displayed_count": 11,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0008",
+          "name": "AvailableAudioTracks",
+          "type": "list",
+          "condition": "AT",
+          "requirementSource": "cluster",
+          "conformance": "AT"
+        },
+        "source": {
+          "page": 599,
+          "id": "0x0008",
+          "name": "AvailableAudioTracks",
+          "type": "list[TrackStruct]",
+          "constraint": "desc",
+          "quality": "X",
+          "fallback": "null",
+          "access": "R V",
+          "conformance": "AT",
+          "confor": "AT",
+          "section": "cluster\u00a76.10.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x000A",
+          "name": "AvailableTextTracks",
+          "type": "list",
+          "condition": "TT",
+          "requirementSource": "cluster",
+          "conformance": "TT"
+        },
+        "source": {
+          "page": 599,
+          "id": "0x000A",
+          "name": "AvailableTextTracks",
+          "type": "list[TrackStruct]",
+          "constraint": "desc",
+          "quality": "X",
+          "fallback": "null",
+          "access": "R V",
+          "conformance": "TT",
+          "confor": "TT",
+          "section": "cluster\u00a76.10.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0507",
+    "name": "MediaInput",
+    "pdf_tables": [
+      "cluster\u00a76.9.6"
+    ],
+    "source_count": 2,
+    "displayed_count": 2,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "InputList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 590,
+          "id": "0x0000",
+          "name": "InputList",
+          "type": "list[InputIn foStruct]",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a76.9.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0508",
+    "name": "LowPower",
+    "pdf_tables": [],
+    "source_count": 0,
+    "displayed_count": 0,
+    "candidates": []
+  },
+  {
+    "id": "0x0509",
+    "name": "KeypadInput",
+    "pdf_tables": [],
+    "source_count": 0,
+    "displayed_count": 0,
+    "candidates": []
+  },
+  {
+    "id": "0x050A",
+    "name": "ContentLauncher",
+    "pdf_tables": [
+      "cluster\u00a76.7.6"
+    ],
+    "source_count": 2,
+    "displayed_count": 2,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "AcceptHeader",
+          "type": "list",
+          "condition": "UP",
+          "requirementSource": "cluster",
+          "conformance": "UP"
+        },
+        "source": {
+          "page": 579,
+          "id": "0x0000",
+          "name": "AcceptHeader",
+          "type": "list[string]",
+          "constraint": "max 100[max 1024]",
+          "quality": "N",
+          "fallback": "empty",
+          "access": "R V",
+          "conformance": "UP",
+          "confor": "UP",
+          "section": "cluster\u00a76.7.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x050B",
+    "name": "AudioOutput",
+    "pdf_tables": [
+      "cluster\u00a76.5.6"
+    ],
+    "source_count": 2,
+    "displayed_count": 2,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "OutputList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 552,
+          "id": "0x0000",
+          "name": "OutputList",
+          "type": "list[OutputInfoStruct]",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a76.5.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x050C",
+    "name": "ApplicationLauncher",
+    "pdf_tables": [
+      "cluster\u00a76.4.6"
+    ],
+    "source_count": 2,
+    "displayed_count": 2,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "CatalogList",
+          "type": "list",
+          "condition": "AP",
+          "requirementSource": "cluster",
+          "conformance": "AP"
+        },
+        "source": {
+          "page": 547,
+          "id": "0x0000",
+          "name": "CatalogList",
+          "type": "list[uint16]",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "AP",
+          "confor": "AP",
+          "section": "cluster\u00a76.4.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x050D",
+    "name": "ApplicationBasic",
+    "pdf_tables": [
+      "cluster\u00a76.3.5"
+    ],
+    "source_count": 8,
+    "displayed_count": 8,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0007",
+          "name": "AllowedVendorList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 544,
+          "id": "0x0007",
+          "name": "AllowedVendorList",
+          "type": "list[vendor-id]",
+          "quality": "F",
+          "access": "R A",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a76.3.5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x050E",
+    "name": "AccountLogin",
+    "pdf_tables": [],
+    "source_count": 0,
+    "displayed_count": 0,
+    "candidates": []
+  },
+  {
+    "id": "0x0510",
+    "name": "ContentAppObserver",
+    "pdf_tables": [],
+    "source_count": 0,
+    "displayed_count": 0,
+    "candidates": []
+  },
+  {
+    "id": "0x0550",
+    "name": "ZoneManagement",
+    "pdf_tables": [
+      "cluster\u00a72.14.6"
+    ],
+    "source_count": 7,
+    "displayed_count": 7,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0002",
+          "name": "Zones",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 262,
+          "id": "0x0002",
+          "name": "Zones",
+          "type": "list[ZoneInformationStruct]",
+          "constraint": "0 to MaxZones",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a72.14.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0003",
+          "name": "Triggers",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 262,
+          "id": "0x0003",
+          "name": "Triggers",
+          "type": "list[ZoneTr iggerControlStruct]",
+          "constraint": "0 to MaxZones",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a72.14.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0551",
+    "name": "CameraAvStreamManagement",
+    "pdf_tables": [
+      "cluster\u00a711.2.7"
+    ],
+    "source_count": 41,
+    "displayed_count": 41,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x000E",
+          "name": "SupportedStreamUsages",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 850,
+          "id": "0x000E",
+          "name": "SupportedStreamUsages",
+          "type": "list[StreamUsageEn um]",
+          "constraint": "all",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a711.2.7"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0012",
+          "name": "StreamUsagePriorities",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 850,
+          "id": "0x0012",
+          "name": "StreamUsagePri orities",
+          "type": "list[StreamUsageEn um]",
+          "constraint": "all",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a711.2.7"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0005",
+          "name": "RateDistortionTradeOffPoints",
+          "type": "list",
+          "condition": "VDO",
+          "requirementSource": "cluster",
+          "conformance": "VDO"
+        },
+        "source": {
+          "page": 849,
+          "id": "0x0005",
+          "name": "RateDistortionTradeOffPoints",
+          "type": "list[RateDistortionTradeOffPointsStruc t]",
+          "constraint": "all",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "VDO",
+          "confor": "VDO",
+          "section": "cluster\u00a711.2.7"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x000A",
+          "name": "SnapshotCapabilities",
+          "type": "list",
+          "condition": "SNP",
+          "requirementSource": "cluster",
+          "conformance": "SNP"
+        },
+        "source": {
+          "page": 849,
+          "id": "0x000A",
+          "name": "SnapshotCapabilities",
+          "type": "list[SnapshotCapabilitiesStruct]",
+          "constraint": "all",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "SNP",
+          "confor": "SNP",
+          "section": "cluster\u00a711.2.7"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x000F",
+          "name": "AllocatedVideoStreams",
+          "type": "list",
+          "condition": "VDO",
+          "requirementSource": "cluster",
+          "conformance": "VDO"
+        },
+        "source": {
+          "page": 850,
+          "id": "0x000F",
+          "name": "AllocatedVideoStre ams",
+          "type": "list[VideoSt reamStruct]",
+          "constraint": "all",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "VDO",
+          "confor": "VDO",
+          "section": "cluster\u00a711.2.7"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0010",
+          "name": "AllocatedAudioStreams",
+          "type": "list",
+          "condition": "ADO",
+          "requirementSource": "cluster",
+          "conformance": "ADO"
+        },
+        "source": {
+          "page": 850,
+          "id": "0x0010",
+          "name": "AllocatedAudioStream s",
+          "type": "list[AudioS treamStruct]",
+          "constraint": "all",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "ADO",
+          "confor": "ADO",
+          "section": "cluster\u00a711.2.7"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0011",
+          "name": "AllocatedSnapshotStreams",
+          "type": "list",
+          "condition": "SNP",
+          "requirementSource": "cluster",
+          "conformance": "SNP"
+        },
+        "source": {
+          "page": 850,
+          "id": "0x0011",
+          "name": "AllocatedSnapshotStreams",
+          "type": "list[SnapshotStreamStruct]",
+          "constraint": "all",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "SNP",
+          "confor": "SNP",
+          "section": "cluster\u00a711.2.7"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0552",
+    "name": "CameraAvSettingsUserLevelManagement",
+    "pdf_tables": [
+      "cluster\u00a711.3.6"
+    ],
+    "source_count": 10,
+    "displayed_count": 10,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0002",
+          "name": "MptzPresets",
+          "type": "list",
+          "condition": "MPRESETS",
+          "requirementSource": "cluster",
+          "conformance": "MPRESETS"
+        },
+        "source": {
+          "page": 876,
+          "id": "2",
+          "name": "MPTZPresets",
+          "type": "list[MPTZPresetStruct]",
+          "constraint": "max MaxPresets",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "MPRESETS",
+          "confor": "MPRESETS",
+          "section": "cluster\u00a711.3.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0003",
+          "name": "DptzStreams",
+          "type": "list",
+          "condition": "DPTZ",
+          "requirementSource": "cluster",
+          "conformance": "DPTZ"
+        },
+        "source": {
+          "page": 876,
+          "id": "3",
+          "name": "DPTZStrea ms",
+          "type": "list[DPTZSt ruct]",
+          "constraint": "all",
+          "quality": "N",
+          "access": "R V",
+          "conformance": "DPTZ",
+          "confor": "DPTZ",
+          "section": "cluster\u00a711.3.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0553",
+    "name": "WebRtcTransportProvider",
+    "pdf_tables": [
+      "cluster\u00a711.5.6"
+    ],
+    "source_count": 1,
+    "displayed_count": 1,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "CurrentSessions",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 897,
+          "id": "0x0000",
+          "name": "CurrentSessions",
+          "type": "list[WebRT CSessionStruct]",
+          "constraint": "all",
+          "access": "R M S",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a711.5.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0554",
+    "name": "WebRtcTransportRequestor",
+    "pdf_tables": [
+      "cluster\u00a711.6.4"
+    ],
+    "source_count": 1,
+    "displayed_count": 1,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "CurrentSessions",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 910,
+          "id": "0x0000",
+          "name": "CurrentSessions",
+          "type": "list[WebRT CSessionStruct]",
+          "constraint": "all",
+          "access": "R A S",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a711.6.4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0555",
+    "name": "PushAvStreamTransport",
+    "pdf_tables": [
+      "cluster\u00a711.7.8"
+    ],
+    "source_count": 2,
+    "displayed_count": 2,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "SupportedFormats",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 933,
+          "id": "0x0000",
+          "name": "SupportedFormats",
+          "type": "list[SupportedFormatStruct]",
+          "constraint": "min 1",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a711.7.8"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0001",
+          "name": "CurrentConnections",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 933,
+          "id": "0x0001",
+          "name": "CurrentConnections",
+          "type": "list[TransportConfigurationStruct]",
+          "constraint": "desc",
+          "quality": "N",
+          "access": "R V S",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a711.7.8"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0556",
+    "name": "Chime",
+    "pdf_tables": [
+      "cluster\u00a711.8.5"
+    ],
+    "source_count": 3,
+    "displayed_count": 3,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "InstalledChimeSounds",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 945,
+          "id": "0x0000",
+          "name": "InstalledChimeSounds",
+          "type": "list[ChimeSound]",
+          "constraint": "1 to 255",
+          "quality": "F",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a711.8.5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0700",
+    "name": "CommodityTariff",
+    "pdf_tables": [
+      "cluster\u00a79.12.6"
+    ],
+    "source_count": 19,
+    "displayed_count": 19,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0003",
+          "name": "DayEntries",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 791,
+          "id": "0x0003",
+          "name": "DayEntries",
+          "type": "list[DayEntryStruct]",
+          "constraint": "max 672",
+          "quality": "X",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a79.12.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0004",
+          "name": "DayPatterns",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 791,
+          "id": "0x0004",
+          "name": "DayPatterns",
+          "type": "list[DayPatternStruct]",
+          "constraint": "max 28",
+          "quality": "X",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a79.12.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0005",
+          "name": "CalendarPeriods",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 791,
+          "id": "0x0005",
+          "name": "CalendarPeriods",
+          "type": "list[CalendarPeriodStruct]",
+          "constraint": "1 to 4",
+          "quality": "X",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a79.12.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0006",
+          "name": "IndividualDays",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 791,
+          "id": "0x0006",
+          "name": "IndividualDays",
+          "type": "list[DayStr uct]",
+          "constraint": "max 50",
+          "quality": "X",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a79.12.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x000D",
+          "name": "TariffComponents",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 791,
+          "id": "0x000D",
+          "name": "TariffComponents",
+          "type": "list[TariffComponentStruct]",
+          "constraint": "1 to 672",
+          "quality": "X",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a79.12.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x000E",
+          "name": "TariffPeriods",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 791,
+          "id": "0x000E",
+          "name": "TariffPeriods",
+          "type": "list[TariffPeriodStruct]",
+          "constraint": "1 to 672",
+          "quality": "X",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a79.12.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x000F",
+          "name": "CurrentTariffComponents",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 791,
+          "id": "0x000F",
+          "name": "CurrentTariffComponents",
+          "type": "list[TariffComponentStruct]",
+          "constraint": "max 20",
+          "quality": "X",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a79.12.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0010",
+          "name": "NextTariffComponents",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 792,
+          "id": "0x0010",
+          "name": "NextTariffComponents",
+          "type": "list[TariffComponentStruct]",
+          "constraint": "max 20",
+          "quality": "X",
+          "access": "R V",
+          "conformance": "M",
+          "confor": "M",
+          "section": "cluster\u00a79.12.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0750",
+    "name": "EcosystemInformation",
+    "pdf_tables": [
+      "core\u00a79.17.5"
+    ],
+    "source_count": 2,
+    "displayed_count": 2,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0000",
+          "name": "DeviceDirectory",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 725,
+          "id": "0x0000",
+          "name": "DeviceDirectory",
+          "type": "list[EcosystemDeviceStruct]",
+          "quality": "N",
+          "access": "R M F",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a79.17.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0001",
+          "name": "LocationDirectory",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 725,
+          "id": "0x0001",
+          "name": "LocationDirectory",
+          "type": "list[EcosystemLocationStruct]",
+          "quality": "N",
+          "access": "R M F",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a79.17.5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0751",
+    "name": "CommissionerControl",
+    "pdf_tables": [
+      "core\u00a711.26.5"
+    ],
+    "source_count": 1,
+    "displayed_count": 1,
+    "candidates": []
+  },
+  {
+    "id": "0x0752",
+    "name": "JointFabricDatastore",
+    "pdf_tables": [
+      "core\u00a711.24.6"
+    ],
+    "source_count": 14,
+    "displayed_count": 14,
+    "candidates": [
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0000",
+          "name": "AnchorRootCa",
+          "type": "octstr",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1093,
+          "id": "0x00",
+          "name": "AnchorRootCA",
+          "type": "octstr",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0001",
+          "name": "AnchorNodeId",
+          "type": "node-id",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1094,
+          "id": "0x01",
+          "name": "AnchorNodeID",
+          "type": "node-id",
+          "constraint": "all",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0002",
+          "name": "AnchorVendorId",
+          "type": "vendor-id",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1094,
+          "id": "0x02",
+          "name": "AnchorVendorID",
+          "type": "vendor-id",
+          "constraint": "all",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0003",
+          "name": "FriendlyName",
+          "type": "string",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1094,
+          "id": "0x03",
+          "name": "FriendlyName",
+          "type": "string",
+          "constraint": "max 32",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0004",
+          "name": "GroupKeySetList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1094,
+          "id": "0x04",
+          "name": "GroupKeySetList",
+          "type": "list[DatastoreGroupKeySetStruct]",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0004",
+          "name": "GroupKeySetList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1094,
+          "id": "0x04",
+          "name": "GroupKeySetList",
+          "type": "list[DatastoreGroupKeySetStruct]",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0005",
+          "name": "GroupList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1094,
+          "id": "0x05",
+          "name": "GroupList",
+          "type": "list[DatastoreGroupInformationEntryStruct]",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0005",
+          "name": "GroupList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1094,
+          "id": "0x05",
+          "name": "GroupList",
+          "type": "list[DatastoreGroupInformationEntryStruct]",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0006",
+          "name": "NodeList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1094,
+          "id": "0x06",
+          "name": "NodeList",
+          "type": "list[DatastoreNodeInformationEntryStruct]",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0006",
+          "name": "NodeList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1094,
+          "id": "0x06",
+          "name": "NodeList",
+          "type": "list[DatastoreNodeInformationEntryStruct]",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0007",
+          "name": "AdminList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1094,
+          "id": "0x07",
+          "name": "AdminList",
+          "type": "list[DatastoreAdministratorInformationEntryStruct]",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0007",
+          "name": "AdminList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1094,
+          "id": "0x07",
+          "name": "AdminList",
+          "type": "list[DatastoreAdministratorInformationEntryStruct]",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0008",
+          "name": "Status",
+          "type": "DatastoreStatusEntryStruct",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1094,
+          "id": "0x08",
+          "name": "Status",
+          "type": "DatastoreStatusEntryStruct",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0009",
+          "name": "EndpointGroupIdList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1094,
+          "id": "0x09",
+          "name": "EndpointGroupIDLi st",
+          "type": "list[DatastoreEndpointGroupIDEntryStruct]",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0009",
+          "name": "EndpointGroupIdList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1094,
+          "id": "0x09",
+          "name": "EndpointGroupIDLi st",
+          "type": "list[DatastoreEndpointGroupIDEntryStruct]",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x000A",
+          "name": "EndpointBindingList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1095,
+          "id": "0x0A",
+          "name": "EndpointBindingList",
+          "type": "list[DatastoreEndpointBindingEntryStruct]",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x000A",
+          "name": "EndpointBindingList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1095,
+          "id": "0x0A",
+          "name": "EndpointBindingList",
+          "type": "list[DatastoreEndpointBindingEntryStruct]",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x000B",
+          "name": "NodeKeySetList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1095,
+          "id": "0x0B",
+          "name": "NodeKeySetList",
+          "type": "list[DatastoreNodeKeySetEntryStruct]",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x000B",
+          "name": "NodeKeySetList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1095,
+          "id": "0x0B",
+          "name": "NodeKeySetList",
+          "type": "list[DatastoreNodeKeySetEntryStruct]",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x000C",
+          "name": "NodeAclList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1095,
+          "id": "0x0C",
+          "name": "NodeACLList",
+          "type": "list[DatastoreACLEntryStruct]",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x000C",
+          "name": "NodeAclList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1095,
+          "id": "0x0C",
+          "name": "NodeACLList",
+          "type": "list[DatastoreACLEntryStruct]",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x000D",
+          "name": "NodeEndpointList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1095,
+          "id": "0x0D",
+          "name": "NodeEndpointList",
+          "type": "list[DatastoreEndpointEntryStruct]",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x000D",
+          "name": "NodeEndpointList",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1095,
+          "id": "0x0D",
+          "name": "NodeEndpointList",
+          "type": "list[DatastoreEndpointEntryStruct]",
+          "access": "A R",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.24.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0753",
+    "name": "JointFabricAdministrator",
+    "pdf_tables": [
+      "core\u00a711.25.6"
+    ],
+    "source_count": 1,
+    "displayed_count": 1,
+    "candidates": [
+      {
+        "kind": "conformance",
+        "attribute": {
+          "id": "0x0000",
+          "name": "AdministratorFabricIndex",
+          "type": "fabric-idx",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1114,
+          "id": "0x00",
+          "name": "AdministratorFabricIndex",
+          "type": "fabric-idx",
+          "constraint": "1 to 254",
+          "quality": "X",
+          "access": "A",
+          "conformance": "P, M",
+          "confor": "P, M",
+          "section": "core\u00a711.25.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0801",
+    "name": "TlsCertificateManagement",
+    "pdf_tables": [
+      "core\u00a714.4.5"
+    ],
+    "source_count": 4,
+    "displayed_count": 4,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0001",
+          "name": "ProvisionedRootCertificates",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1179,
+          "id": "0x0001",
+          "name": "ProvisionedRootCertificates",
+          "type": "list[TLSCer tStruct]",
+          "constraint": "max MaxRootCertificates",
+          "quality": "N",
+          "access": "R V S",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a714.4.5"
+        }
+      },
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0003",
+          "name": "ProvisionedClientCertificates",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1180,
+          "id": "0x0003",
+          "name": "ProvisionedClientCertificates",
+          "type": "list[TLSClie ntCertificateDetailStruct]",
+          "constraint": "max MaxClientCertificates",
+          "quality": "N",
+          "access": "R V S",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a714.4.5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0802",
+    "name": "TlsClientManagement",
+    "pdf_tables": [
+      "core\u00a714.5.6"
+    ],
+    "source_count": 2,
+    "displayed_count": 2,
+    "candidates": [
+      {
+        "kind": "type",
+        "attribute": {
+          "id": "0x0001",
+          "name": "ProvisionedEndpoints",
+          "type": "list",
+          "requirementSource": "cluster",
+          "conformance": "M"
+        },
+        "source": {
+          "page": 1195,
+          "id": "0x0001",
+          "name": "ProvisionedEndpoints",
+          "type": "list[TLSEnd pointStruct ]",
+          "constraint": "desc",
+          "quality": "N",
+          "access": "R V S",
+          "conformance": "M",
+          "confor": "M",
+          "section": "core\u00a714.5.6"
+        }
+      }
+    ]
+  },
+  {
+    "id": "0x0B06",
+    "name": "MeterIdentification",
+    "pdf_tables": [
+      "cluster\u00a79.10.6"
+    ],
+    "source_count": 5,
+    "displayed_count": 5,
+    "candidates": []
+  }
+]

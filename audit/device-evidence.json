@@ -1,0 +1,7043 @@
+{
+  "sources": [
+    {
+      "file": "Matter-1.5-Device-Library-Specification.pdf",
+      "sha256": "095b14a831ece5f733806c579860ae444a41521fd8f73f1e1d746641a9c0554c"
+    },
+    {
+      "file": "Matter-1.5-Application-Cluster-Specification.pdf",
+      "sha256": "a6ecf7e7cd891f9cf13ef1c51331ad01198f30eb517ff70559799e00a87646ac"
+    },
+    {
+      "file": "Matter-1.5-Core-Specification.pdf",
+      "sha256": "85de971b6f9a5f3e50bb16f3346547980a9d6bf145b483f0bdff01d0f0bec4c5"
+    },
+    {
+      "file": "Matter-1.5-Standard-Namespaces.pdf",
+      "sha256": "6b0f6c1ac96fc420d0d59aa948f026fbc58913d87d904db1e637405f36a4cdfc"
+    }
+  ],
+  "source_devices": [
+    {
+      "section": "2.1",
+      "id": "0x0016",
+      "name": "Root Node"
+    },
+    {
+      "section": "2.2",
+      "id": "0x0011",
+      "name": "Power Source"
+    },
+    {
+      "section": "2.3",
+      "id": "0x0012",
+      "name": "OTA Requestor"
+    },
+    {
+      "section": "2.4",
+      "id": "0x0014",
+      "name": "OTA Provider"
+    },
+    {
+      "section": "2.5",
+      "id": "0x0013",
+      "name": "Bridged Node"
+    },
+    {
+      "section": "2.6",
+      "id": "0x0510",
+      "name": "Electrical Sensor"
+    },
+    {
+      "section": "2.7",
+      "id": "0x050D",
+      "name": "Device Energy Management"
+    },
+    {
+      "section": "2.8",
+      "id": "0x0019",
+      "name": "Secondary Network Interface"
+    },
+    {
+      "section": "2.9",
+      "id": "0x0130",
+      "name": "Joint Fabric Administrator"
+    },
+    {
+      "section": "4.1",
+      "id": "0x0100",
+      "name": "On/Off Light"
+    },
+    {
+      "section": "4.2",
+      "id": "0x0101",
+      "name": "Dimmable Light"
+    },
+    {
+      "section": "4.3",
+      "id": "0x010C",
+      "name": "Color Temperature Light"
+    },
+    {
+      "section": "4.4",
+      "id": "0x010D",
+      "name": "Extended Color Light"
+    },
+    {
+      "section": "5.1",
+      "id": "0x010A",
+      "name": "On/Off Plug-in Unit"
+    },
+    {
+      "section": "5.2",
+      "id": "0x010B",
+      "name": "Dimmable Plug-In Unit"
+    },
+    {
+      "section": "5.3",
+      "id": "0x010F",
+      "name": "Mounted On/Off Control"
+    },
+    {
+      "section": "5.4",
+      "id": "0x0110",
+      "name": "Mounted Dimmable Load Control"
+    },
+    {
+      "section": "5.5",
+      "id": "0x0303",
+      "name": "Pump"
+    },
+    {
+      "section": "5.6",
+      "id": "0x0042",
+      "name": "Water Valve"
+    },
+    {
+      "section": "5.7",
+      "id": "0x0040",
+      "name": "Irrigation System"
+    },
+    {
+      "section": "6.1",
+      "id": "0x0103",
+      "name": "On/Off Light Switch"
+    },
+    {
+      "section": "6.2",
+      "id": "0x0104",
+      "name": "Dimmer Switch"
+    },
+    {
+      "section": "6.3",
+      "id": "0x0105",
+      "name": "Color Dimmer Switch"
+    },
+    {
+      "section": "6.4",
+      "id": "0x0840",
+      "name": "Control Bridge"
+    },
+    {
+      "section": "6.5",
+      "id": "0x0304",
+      "name": "Pump Controller"
+    },
+    {
+      "section": "6.6",
+      "id": "0x000F",
+      "name": "Generic Switch"
+    },
+    {
+      "section": "7.1",
+      "id": "0x0015",
+      "name": "Contact Sensor"
+    },
+    {
+      "section": "7.2",
+      "id": "0x0106",
+      "name": "Light Sensor"
+    },
+    {
+      "section": "7.3",
+      "id": "0x0107",
+      "name": "Occupancy Sensor"
+    },
+    {
+      "section": "7.4",
+      "id": "0x0302",
+      "name": "Temperature Sensor"
+    },
+    {
+      "section": "7.5",
+      "id": "0x0305",
+      "name": "Pressure Sensor"
+    },
+    {
+      "section": "7.6",
+      "id": "0x0306",
+      "name": "Flow Sensor"
+    },
+    {
+      "section": "7.7",
+      "id": "0x0307",
+      "name": "Humidity Sensor"
+    },
+    {
+      "section": "7.8",
+      "id": "0x0850",
+      "name": "On/Off Sensor"
+    },
+    {
+      "section": "7.9",
+      "id": "0x0076",
+      "name": "Smoke CO Alarm"
+    },
+    {
+      "section": "7.10",
+      "id": "0x002C",
+      "name": "Air Quality Sensor"
+    },
+    {
+      "section": "7.11",
+      "id": "0x0041",
+      "name": "Water Freeze Detector"
+    },
+    {
+      "section": "7.12",
+      "id": "0x0043",
+      "name": "Water Leak Detector"
+    },
+    {
+      "section": "7.13",
+      "id": "0x0044",
+      "name": "Rain Sensor"
+    },
+    {
+      "section": "7.14",
+      "id": "0x0045",
+      "name": "Soil Sensor"
+    },
+    {
+      "section": "8.1",
+      "id": "0x000A",
+      "name": "Door Lock"
+    },
+    {
+      "section": "8.2",
+      "id": "0x000B",
+      "name": "Door Lock Controller"
+    },
+    {
+      "section": "8.3",
+      "id": "0x0202",
+      "name": "Window Covering"
+    },
+    {
+      "section": "8.4",
+      "id": "0x0203",
+      "name": "Window Covering Controller"
+    },
+    {
+      "section": "8.5",
+      "id": "0x0230",
+      "name": "Closure"
+    },
+    {
+      "section": "8.6",
+      "id": "0x0231",
+      "name": "Closure Panel"
+    },
+    {
+      "section": "8.7",
+      "id": "0x023E",
+      "name": "Closure Controller"
+    },
+    {
+      "section": "9.1",
+      "id": "0x0301",
+      "name": "Thermostat"
+    },
+    {
+      "section": "9.2",
+      "id": "0x002B",
+      "name": "Fan"
+    },
+    {
+      "section": "9.3",
+      "id": "0x002D",
+      "name": "Air Purifier"
+    },
+    {
+      "section": "9.4",
+      "id": "0x030A",
+      "name": "Thermostat Controller"
+    },
+    {
+      "section": "10.2",
+      "id": "0x0028",
+      "name": "Basic Video Player"
+    },
+    {
+      "section": "10.3",
+      "id": "0x0023",
+      "name": "Casting Video Player"
+    },
+    {
+      "section": "10.4",
+      "id": "0x0022",
+      "name": "Speaker"
+    },
+    {
+      "section": "10.5",
+      "id": "0x0024",
+      "name": "Content App"
+    },
+    {
+      "section": "10.6",
+      "id": "0x0029",
+      "name": "Casting Video Client"
+    },
+    {
+      "section": "10.7",
+      "id": "0x002A",
+      "name": "Video Remote Control"
+    },
+    {
+      "section": "11.1",
+      "id": "0x0027",
+      "name": "Mode Select"
+    },
+    {
+      "section": "11.2",
+      "id": "0x000E",
+      "name": "Aggregator"
+    },
+    {
+      "section": "12.1",
+      "id": "0x0074",
+      "name": "Robotic Vacuum Cleaner"
+    },
+    {
+      "section": "13.1",
+      "id": "0x0073",
+      "name": "Laundry Washer"
+    },
+    {
+      "section": "13.2",
+      "id": "0x0070",
+      "name": "Refrigerator"
+    },
+    {
+      "section": "13.3",
+      "id": "0x0072",
+      "name": "Room Air Conditioner"
+    },
+    {
+      "section": "13.4",
+      "id": "0x0071",
+      "name": "Temperature Controlled Cabinet"
+    },
+    {
+      "section": "13.5",
+      "id": "0x0075",
+      "name": "Dishwasher"
+    },
+    {
+      "section": "13.6",
+      "id": "0x007C",
+      "name": "Laundry Dryer"
+    },
+    {
+      "section": "13.7",
+      "id": "0x0077",
+      "name": "Cook Surface"
+    },
+    {
+      "section": "13.8",
+      "id": "0x0078",
+      "name": "Cooktop"
+    },
+    {
+      "section": "13.9",
+      "id": "0x007B",
+      "name": "Oven"
+    },
+    {
+      "section": "13.10",
+      "id": "0x007A",
+      "name": "Extractor Hood"
+    },
+    {
+      "section": "13.11",
+      "id": "0x0079",
+      "name": "Microwave Oven"
+    },
+    {
+      "section": "14.1",
+      "id": "0x050C",
+      "name": "EVSE"
+    },
+    {
+      "section": "14.2",
+      "id": "0x050F",
+      "name": "Water Heater"
+    },
+    {
+      "section": "14.3",
+      "id": "0x0017",
+      "name": "Solar Power"
+    },
+    {
+      "section": "14.4",
+      "id": "0x0018",
+      "name": "Battery Storage"
+    },
+    {
+      "section": "14.5",
+      "id": "0x0309",
+      "name": "Heat Pump"
+    },
+    {
+      "section": "14.6",
+      "id": "0x0512",
+      "name": "Meter Reference Point"
+    },
+    {
+      "section": "14.7",
+      "id": "0x0513",
+      "name": "Electrical Energy Tariff"
+    },
+    {
+      "section": "14.8",
+      "id": "0x0514",
+      "name": "Electrical Meter"
+    },
+    {
+      "section": "14.9",
+      "id": "0x0511",
+      "name": "Electrical Utility Meter"
+    },
+    {
+      "section": "15.3",
+      "id": "0x0090",
+      "name": "Network Infrastructure Manager"
+    },
+    {
+      "section": "15.4",
+      "id": "0x0091",
+      "name": "Thread Border Router"
+    },
+    {
+      "section": "16.1",
+      "id": "0x0142",
+      "name": "Camera"
+    },
+    {
+      "section": "16.2",
+      "id": "0x0144",
+      "name": "Floodlight Camera"
+    },
+    {
+      "section": "16.3",
+      "id": "0x0143",
+      "name": "Video Doorbell"
+    },
+    {
+      "section": "16.4",
+      "id": "0x0140",
+      "name": "Intercom"
+    },
+    {
+      "section": "16.5",
+      "id": "0x0141",
+      "name": "Audio Doorbell"
+    },
+    {
+      "section": "16.6",
+      "id": "0x0145",
+      "name": "Snapshot Camera"
+    },
+    {
+      "section": "16.7",
+      "id": "0x0146",
+      "name": "Chime"
+    },
+    {
+      "section": "16.8",
+      "id": "0x0147",
+      "name": "Camera Controller"
+    },
+    {
+      "section": "16.9",
+      "id": "0x0148",
+      "name": "Doorbell"
+    }
+  ],
+  "clusters": [
+    {
+      "id": "0x001D",
+      "name": "Descriptor",
+      "role": "Server",
+      "conformance": "M",
+      "section": "1.1.7",
+      "device": "Base Device Type",
+      "device_id": null
+    },
+    {
+      "id": "0x001E",
+      "name": "Binding",
+      "role": "Server",
+      "conformance": "Simple & Client",
+      "section": "1.1.7",
+      "device": "Base Device Type",
+      "device_id": null
+    },
+    {
+      "id": "0x0040",
+      "name": "Fixed Label",
+      "role": "Server",
+      "conformance": "O",
+      "section": "1.1.7",
+      "device": "Base Device Type",
+      "device_id": null
+    },
+    {
+      "id": "0x0041",
+      "name": "User Label",
+      "role": "Server",
+      "conformance": "O",
+      "section": "1.1.7",
+      "device": "Base Device Type",
+      "device_id": null
+    },
+    {
+      "id": "0x001F",
+      "name": "Access Control",
+      "role": "Server",
+      "conformance": "M",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x0028",
+      "name": "Basic Information",
+      "role": "Server",
+      "conformance": "M",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x002B",
+      "name": "Localization Con figuration",
+      "role": "Server",
+      "conformance": "LanguageLocale",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x002C",
+      "name": "Time Format Localization",
+      "role": "Server",
+      "conformance": "TimeLocale",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x002D",
+      "name": "Unit Localization",
+      "role": "Server",
+      "conformance": "UnitLocale",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x002E",
+      "name": "Power Source Configuration",
+      "role": "Server",
+      "conformance": "O, D",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x0030",
+      "name": "General Commis sioning",
+      "role": "Server",
+      "conformance": "M",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x0031",
+      "name": "Network Commissioning",
+      "role": "Server",
+      "conformance": "!CustomNetworkConfig",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x0032",
+      "name": "Diagnostic Logs",
+      "role": "Server",
+      "conformance": "O",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x0033",
+      "name": "General Diagnos tics",
+      "role": "Server",
+      "conformance": "M",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x0034",
+      "name": "Software Diagnostics",
+      "role": "Server",
+      "conformance": "O",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x0035",
+      "name": "Thread Network Diagnostics",
+      "role": "Server",
+      "conformance": "[Thread]",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x0036",
+      "name": "Wi-Fi Network Diagnostics",
+      "role": "Server",
+      "conformance": "[Wi-Fi]",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x0037",
+      "name": "Ethernet Network Diagnostics",
+      "role": "Server",
+      "conformance": "[Ethernet]",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x0038",
+      "name": "Time Synchronization",
+      "role": "Server",
+      "conformance": "TimeSyncCond, TimeSyncWithClientCond, TimeSyncWithNTPCCond, TimeSyncWithTZCond, TLSClientCond, TLSCertificatesCond, O",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x0038",
+      "name": "Time Synchronization",
+      "role": "Client",
+      "conformance": "TimeSyncWithClientCond, O",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x003C",
+      "name": "Administrator Commissioning",
+      "role": "Server",
+      "conformance": "M",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x003E",
+      "name": "Operational Cre dentials",
+      "role": "Server",
+      "conformance": "M",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x003F",
+      "name": "Group Key Man agement",
+      "role": "Server",
+      "conformance": "M",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x0046",
+      "name": "ICD Management",
+      "role": "Server",
+      "conformance": "SIT | LIT",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x0801",
+      "name": "TLS Certificate Management",
+      "role": "Server",
+      "conformance": "TLSCertificatesCond, O",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x0802",
+      "name": "TLS Client Man agement",
+      "role": "Server",
+      "conformance": "TLSClientCond, O",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x002F",
+      "name": "Power Source",
+      "role": "Server",
+      "conformance": "M",
+      "section": "2.2.3",
+      "device": "Power Source",
+      "device_id": "0x0011"
+    },
+    {
+      "id": "0x0029",
+      "name": "OTA Software Update Provider",
+      "role": "Client",
+      "conformance": "M",
+      "section": "2.3.3",
+      "device": "OTA Requestor",
+      "device_id": "0x0012"
+    },
+    {
+      "id": "0x002A",
+      "name": "OTA Software Update Requestor",
+      "role": "Server",
+      "conformance": "M",
+      "section": "2.3.3",
+      "device": "OTA Requestor",
+      "device_id": "0x0012"
+    },
+    {
+      "id": "0x0029",
+      "name": "OTA Software Update Provider",
+      "role": "Server",
+      "conformance": "M",
+      "section": "2.4.3",
+      "device": "OTA Provider",
+      "device_id": "0x0014"
+    },
+    {
+      "id": "0x002A",
+      "name": "OTA Software Update Requestor",
+      "role": "Client",
+      "conformance": "O",
+      "section": "2.4.3",
+      "device": "OTA Provider",
+      "device_id": "0x0014"
+    },
+    {
+      "id": "0x002E",
+      "name": "Power Source Configuration",
+      "role": "Server",
+      "conformance": "BridgedPowerSourceInfo, D",
+      "section": "2.5.5",
+      "device": "Bridged Node",
+      "device_id": "0x0013"
+    },
+    {
+      "id": "0x002F",
+      "name": "Power Source",
+      "role": "Server",
+      "conformance": "BridgedPowerSourceInfo",
+      "section": "2.5.5",
+      "device": "Bridged Node",
+      "device_id": "0x0013"
+    },
+    {
+      "id": "0x0039",
+      "name": "Bridged Device Basic Information",
+      "role": "Server",
+      "conformance": "M",
+      "section": "2.5.5",
+      "device": "Bridged Node",
+      "device_id": "0x0013"
+    },
+    {
+      "id": "0x003C",
+      "name": "Administrator Commissioning",
+      "role": "Server",
+      "conformance": "FabricSynchronizedNode",
+      "section": "2.5.5",
+      "device": "Bridged Node",
+      "device_id": "0x0013"
+    },
+    {
+      "id": "0x0750",
+      "name": "Ecosystem Infor mation",
+      "role": "Server",
+      "conformance": "FabricSynchronizedNode, O",
+      "section": "2.5.5",
+      "device": "Bridged Node",
+      "device_id": "0x0013"
+    },
+    {
+      "id": "0x0090",
+      "name": "Electrical Power Measurement",
+      "role": "Server",
+      "conformance": "O.a+",
+      "section": "2.6.3",
+      "device": "Electrical Sensor",
+      "device_id": "0x0510"
+    },
+    {
+      "id": "0x0091",
+      "name": "Electrical Energy Measurement",
+      "role": "Server",
+      "conformance": "O.a+",
+      "section": "2.6.3",
+      "device": "Electrical Sensor",
+      "device_id": "0x0510"
+    },
+    {
+      "id": "0x009C",
+      "name": "Power Topology",
+      "role": "Server",
+      "conformance": "M",
+      "section": "2.6.3",
+      "device": "Electrical Sensor",
+      "device_id": "0x0510"
+    },
+    {
+      "id": "0x0098",
+      "name": "Device Energy Management",
+      "role": "Server",
+      "conformance": "M",
+      "section": "2.7.4",
+      "device": "Device Energy Management",
+      "device_id": "0x050D"
+    },
+    {
+      "id": "0x009F",
+      "name": "Device Energy Management Mode",
+      "role": "Server",
+      "conformance": "ControllableESA, O",
+      "section": "2.7.4",
+      "device": "Device Energy Management",
+      "device_id": "0x050D"
+    },
+    {
+      "id": "0x00A0",
+      "name": "Electrical Grid Conditions",
+      "role": "Client",
+      "conformance": "O",
+      "section": "2.7.4",
+      "device": "Device Energy Management",
+      "device_id": "0x050D"
+    },
+    {
+      "id": "0x0031",
+      "name": "Network Commissioning",
+      "role": "Server",
+      "conformance": "M",
+      "section": "2.8.3",
+      "device": "Secondary Network Interface",
+      "device_id": "0x0019"
+    },
+    {
+      "id": "0x0035",
+      "name": "Thread Network Diagnostics",
+      "role": "Server",
+      "conformance": "[Thread]",
+      "section": "2.8.3",
+      "device": "Secondary Network Interface",
+      "device_id": "0x0019"
+    },
+    {
+      "id": "0x0036",
+      "name": "Wi-Fi Network Diagnostics",
+      "role": "Server",
+      "conformance": "[Wi-Fi]",
+      "section": "2.8.3",
+      "device": "Secondary Network Interface",
+      "device_id": "0x0019"
+    },
+    {
+      "id": "0x0037",
+      "name": "Ethernet Network Diagnostics",
+      "role": "Server",
+      "conformance": "[Ethernet]",
+      "section": "2.8.3",
+      "device": "Secondary Network Interface",
+      "device_id": "0x0019"
+    },
+    {
+      "id": "0x0752",
+      "name": "Joint Fabric Datastore",
+      "role": "Server",
+      "conformance": "M",
+      "section": "2.9.4",
+      "device": "Joint Fabric Administrator",
+      "device_id": "0x0130"
+    },
+    {
+      "id": "0x0753",
+      "name": "Joint Fabric Administrator",
+      "role": "Server",
+      "conformance": "M",
+      "section": "2.9.4",
+      "device": "Joint Fabric Administrator",
+      "device_id": "0x0130"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "4.1.4",
+      "device": "On/Off Light",
+      "device_id": "0x0100"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Server",
+      "conformance": "M",
+      "section": "4.1.4",
+      "device": "On/Off Light",
+      "device_id": "0x0100"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Server",
+      "conformance": "M",
+      "section": "4.1.4",
+      "device": "On/Off Light",
+      "device_id": "0x0100"
+    },
+    {
+      "id": "0x0008",
+      "name": "Level Control",
+      "role": "Server",
+      "conformance": "O",
+      "section": "4.1.4",
+      "device": "On/Off Light",
+      "device_id": "0x0100"
+    },
+    {
+      "id": "0x0062",
+      "name": "Scenes Manage ment",
+      "role": "Server",
+      "conformance": "M",
+      "section": "4.1.4",
+      "device": "On/Off Light",
+      "device_id": "0x0100"
+    },
+    {
+      "id": "0x0406",
+      "name": "Occupancy Sens ing",
+      "role": "Client",
+      "conformance": "O",
+      "section": "4.1.4",
+      "device": "On/Off Light",
+      "device_id": "0x0100"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "4.2.4",
+      "device": "Dimmable Light",
+      "device_id": "0x0101"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Server",
+      "conformance": "M",
+      "section": "4.2.4",
+      "device": "Dimmable Light",
+      "device_id": "0x0101"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Server",
+      "conformance": "M",
+      "section": "4.2.4",
+      "device": "Dimmable Light",
+      "device_id": "0x0101"
+    },
+    {
+      "id": "0x0008",
+      "name": "Level Control",
+      "role": "Server",
+      "conformance": "M",
+      "section": "4.2.4",
+      "device": "Dimmable Light",
+      "device_id": "0x0101"
+    },
+    {
+      "id": "0x0062",
+      "name": "Scenes Manage ment",
+      "role": "Server",
+      "conformance": "M",
+      "section": "4.2.4",
+      "device": "Dimmable Light",
+      "device_id": "0x0101"
+    },
+    {
+      "id": "0x0406",
+      "name": "Occupancy Sens ing",
+      "role": "Client",
+      "conformance": "O",
+      "section": "4.2.4",
+      "device": "Dimmable Light",
+      "device_id": "0x0101"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "4.3.4",
+      "device": "Color Temperature Light",
+      "device_id": "0x010C"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Server",
+      "conformance": "M",
+      "section": "4.3.4",
+      "device": "Color Temperature Light",
+      "device_id": "0x010C"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Server",
+      "conformance": "M",
+      "section": "4.3.4",
+      "device": "Color Temperature Light",
+      "device_id": "0x010C"
+    },
+    {
+      "id": "0x0008",
+      "name": "Level Control",
+      "role": "Server",
+      "conformance": "M",
+      "section": "4.3.4",
+      "device": "Color Temperature Light",
+      "device_id": "0x010C"
+    },
+    {
+      "id": "0x0062",
+      "name": "Scenes Manage ment",
+      "role": "Server",
+      "conformance": "M",
+      "section": "4.3.4",
+      "device": "Color Temperature Light",
+      "device_id": "0x010C"
+    },
+    {
+      "id": "0x0300",
+      "name": "Color Control",
+      "role": "Server",
+      "conformance": "M",
+      "section": "4.3.4",
+      "device": "Color Temperature Light",
+      "device_id": "0x010C"
+    },
+    {
+      "id": "0x0406",
+      "name": "Occupancy Sens ing",
+      "role": "Client",
+      "conformance": "O",
+      "section": "4.3.4",
+      "device": "Color Temperature Light",
+      "device_id": "0x010C"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "4.4.4",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Server",
+      "conformance": "M",
+      "section": "4.4.4",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Server",
+      "conformance": "M",
+      "section": "4.4.4",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    {
+      "id": "0x0008",
+      "name": "Level Control",
+      "role": "Server",
+      "conformance": "M",
+      "section": "4.4.4",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    {
+      "id": "0x0062",
+      "name": "Scenes Manage ment",
+      "role": "Server",
+      "conformance": "M",
+      "section": "4.4.4",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    {
+      "id": "0x0300",
+      "name": "Color Control",
+      "role": "Server",
+      "conformance": "M",
+      "section": "4.4.4",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    {
+      "id": "0x0406",
+      "name": "Occupancy Sens ing",
+      "role": "Client",
+      "conformance": "O",
+      "section": "4.4.4",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.1.4",
+      "device": "On/Off Plug-in Unit",
+      "device_id": "0x010A"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.1.4",
+      "device": "On/Off Plug-in Unit",
+      "device_id": "0x010A"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.1.4",
+      "device": "On/Off Plug-in Unit",
+      "device_id": "0x010A"
+    },
+    {
+      "id": "0x0008",
+      "name": "Level Control",
+      "role": "Server",
+      "conformance": "O",
+      "section": "5.1.4",
+      "device": "On/Off Plug-in Unit",
+      "device_id": "0x010A"
+    },
+    {
+      "id": "0x0062",
+      "name": "Scenes Manage ment",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.1.4",
+      "device": "On/Off Plug-in Unit",
+      "device_id": "0x010A"
+    },
+    {
+      "id": "0x0406",
+      "name": "Occupancy Sens ing",
+      "role": "Client",
+      "conformance": "O",
+      "section": "5.1.4",
+      "device": "On/Off Plug-in Unit",
+      "device_id": "0x010A"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.2.4",
+      "device": "Dimmable Plug-In Unit",
+      "device_id": "0x010B"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.2.4",
+      "device": "Dimmable Plug-In Unit",
+      "device_id": "0x010B"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.2.4",
+      "device": "Dimmable Plug-In Unit",
+      "device_id": "0x010B"
+    },
+    {
+      "id": "0x0008",
+      "name": "Level Control",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.2.4",
+      "device": "Dimmable Plug-In Unit",
+      "device_id": "0x010B"
+    },
+    {
+      "id": "0x0062",
+      "name": "Scenes Manage ment",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.2.4",
+      "device": "Dimmable Plug-In Unit",
+      "device_id": "0x010B"
+    },
+    {
+      "id": "0x0406",
+      "name": "Occupancy Sens ing",
+      "role": "Client",
+      "conformance": "O",
+      "section": "5.2.4",
+      "device": "Dimmable Plug-In Unit",
+      "device_id": "0x010B"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.3.4",
+      "device": "Mounted On/Off Control",
+      "device_id": "0x010F"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.3.4",
+      "device": "Mounted On/Off Control",
+      "device_id": "0x010F"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.3.4",
+      "device": "Mounted On/Off Control",
+      "device_id": "0x010F"
+    },
+    {
+      "id": "0x0008",
+      "name": "Level Control",
+      "role": "Server",
+      "conformance": "O",
+      "section": "5.3.4",
+      "device": "Mounted On/Off Control",
+      "device_id": "0x010F"
+    },
+    {
+      "id": "0x0062",
+      "name": "Scenes Manage ment",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.3.4",
+      "device": "Mounted On/Off Control",
+      "device_id": "0x010F"
+    },
+    {
+      "id": "0x0406",
+      "name": "Occupancy Sens ing",
+      "role": "Client",
+      "conformance": "O",
+      "section": "5.3.4",
+      "device": "Mounted On/Off Control",
+      "device_id": "0x010F"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.4.4",
+      "device": "Mounted Dimmable Load Control",
+      "device_id": "0x0110"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.4.4",
+      "device": "Mounted Dimmable Load Control",
+      "device_id": "0x0110"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.4.4",
+      "device": "Mounted Dimmable Load Control",
+      "device_id": "0x0110"
+    },
+    {
+      "id": "0x0008",
+      "name": "Level Control",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.4.4",
+      "device": "Mounted Dimmable Load Control",
+      "device_id": "0x0110"
+    },
+    {
+      "id": "0x0062",
+      "name": "Scenes Manage ment",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.4.4",
+      "device": "Mounted Dimmable Load Control",
+      "device_id": "0x0110"
+    },
+    {
+      "id": "0x0406",
+      "name": "Occupancy Sens ing",
+      "role": "Client",
+      "conformance": "O",
+      "section": "5.4.4",
+      "device": "Mounted Dimmable Load Control",
+      "device_id": "0x0110"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.5.4",
+      "device": "Pump",
+      "device_id": "0x0303"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Server",
+      "conformance": "O",
+      "section": "5.5.4",
+      "device": "Pump",
+      "device_id": "0x0303"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.5.4",
+      "device": "Pump",
+      "device_id": "0x0303"
+    },
+    {
+      "id": "0x0008",
+      "name": "Level Control",
+      "role": "Server",
+      "conformance": "O",
+      "section": "5.5.4",
+      "device": "Pump",
+      "device_id": "0x0303"
+    },
+    {
+      "id": "0x0062",
+      "name": "Scenes Manage ment",
+      "role": "Server",
+      "conformance": "O",
+      "section": "5.5.4",
+      "device": "Pump",
+      "device_id": "0x0303"
+    },
+    {
+      "id": "0x0200",
+      "name": "Pump Configura tion and Control",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.5.4",
+      "device": "Pump",
+      "device_id": "0x0303"
+    },
+    {
+      "id": "0x0402",
+      "name": "Temperature Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "5.5.4",
+      "device": "Pump",
+      "device_id": "0x0303"
+    },
+    {
+      "id": "0x0402",
+      "name": "Temperature Measurement",
+      "role": "Client",
+      "conformance": "O",
+      "section": "5.5.4",
+      "device": "Pump",
+      "device_id": "0x0303"
+    },
+    {
+      "id": "0x0403",
+      "name": "Pressure Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "5.5.4",
+      "device": "Pump",
+      "device_id": "0x0303"
+    },
+    {
+      "id": "0x0403",
+      "name": "Pressure Measurement",
+      "role": "Client",
+      "conformance": "O",
+      "section": "5.5.4",
+      "device": "Pump",
+      "device_id": "0x0303"
+    },
+    {
+      "id": "0x0404",
+      "name": "Flow Measure ment",
+      "role": "Server",
+      "conformance": "O",
+      "section": "5.5.4",
+      "device": "Pump",
+      "device_id": "0x0303"
+    },
+    {
+      "id": "0x0404",
+      "name": "Flow Measure ment",
+      "role": "Client",
+      "conformance": "O",
+      "section": "5.5.4",
+      "device": "Pump",
+      "device_id": "0x0303"
+    },
+    {
+      "id": "0x0406",
+      "name": "Occupancy Sens ing",
+      "role": "Client",
+      "conformance": "O",
+      "section": "5.5.4",
+      "device": "Pump",
+      "device_id": "0x0303"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.6.4",
+      "device": "Water Valve",
+      "device_id": "0x0042"
+    },
+    {
+      "id": "0x0081",
+      "name": "Valve Configura tion and Control",
+      "role": "Server",
+      "conformance": "M",
+      "section": "5.6.4",
+      "device": "Water Valve",
+      "device_id": "0x0042"
+    },
+    {
+      "id": "0x0404",
+      "name": "Flow Measure ment",
+      "role": "Server",
+      "conformance": "O",
+      "section": "5.6.4",
+      "device": "Water Valve",
+      "device_id": "0x0042"
+    },
+    {
+      "id": "0x0404",
+      "name": "Flow Measure ment",
+      "role": "Client",
+      "conformance": "O",
+      "section": "5.6.4",
+      "device": "Water Valve",
+      "device_id": "0x0042"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "O",
+      "section": "5.7.6",
+      "device": "Irrigation System",
+      "device_id": "0x0040"
+    },
+    {
+      "id": "0x0060",
+      "name": "Operational State",
+      "role": "Server",
+      "conformance": "O",
+      "section": "5.7.6",
+      "device": "Irrigation System",
+      "device_id": "0x0040"
+    },
+    {
+      "id": "0x0404",
+      "name": "Flow Measure ment",
+      "role": "Server",
+      "conformance": "O",
+      "section": "5.7.6",
+      "device": "Irrigation System",
+      "device_id": "0x0040"
+    },
+    {
+      "id": "0x0404",
+      "name": "Flow Measure ment",
+      "role": "Client",
+      "conformance": "O",
+      "section": "5.7.6",
+      "device": "Irrigation System",
+      "device_id": "0x0040"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "6.1.4",
+      "device": "On/Off Light Switch",
+      "device_id": "0x0103"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Client",
+      "conformance": "M",
+      "section": "6.1.4",
+      "device": "On/Off Light Switch",
+      "device_id": "0x0103"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Client",
+      "conformance": "O",
+      "section": "6.1.4",
+      "device": "On/Off Light Switch",
+      "device_id": "0x0103"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Client",
+      "conformance": "M",
+      "section": "6.1.4",
+      "device": "On/Off Light Switch",
+      "device_id": "0x0103"
+    },
+    {
+      "id": "0x0062",
+      "name": "Scenes Manage ment",
+      "role": "Client",
+      "conformance": "O",
+      "section": "6.1.4",
+      "device": "On/Off Light Switch",
+      "device_id": "0x0103"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "6.2.4",
+      "device": "Dimmer Switch",
+      "device_id": "0x0104"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Client",
+      "conformance": "M",
+      "section": "6.2.4",
+      "device": "Dimmer Switch",
+      "device_id": "0x0104"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Client",
+      "conformance": "O",
+      "section": "6.2.4",
+      "device": "Dimmer Switch",
+      "device_id": "0x0104"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Client",
+      "conformance": "M",
+      "section": "6.2.4",
+      "device": "Dimmer Switch",
+      "device_id": "0x0104"
+    },
+    {
+      "id": "0x0008",
+      "name": "Level Control",
+      "role": "Client",
+      "conformance": "M",
+      "section": "6.2.4",
+      "device": "Dimmer Switch",
+      "device_id": "0x0104"
+    },
+    {
+      "id": "0x0062",
+      "name": "Scenes Manage ment",
+      "role": "Client",
+      "conformance": "O",
+      "section": "6.2.4",
+      "device": "Dimmer Switch",
+      "device_id": "0x0104"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "6.3.4",
+      "device": "Color Dimmer Switch",
+      "device_id": "0x0105"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Client",
+      "conformance": "M",
+      "section": "6.3.4",
+      "device": "Color Dimmer Switch",
+      "device_id": "0x0105"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Client",
+      "conformance": "O",
+      "section": "6.3.4",
+      "device": "Color Dimmer Switch",
+      "device_id": "0x0105"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Client",
+      "conformance": "M",
+      "section": "6.3.4",
+      "device": "Color Dimmer Switch",
+      "device_id": "0x0105"
+    },
+    {
+      "id": "0x0008",
+      "name": "Level Control",
+      "role": "Client",
+      "conformance": "M",
+      "section": "6.3.4",
+      "device": "Color Dimmer Switch",
+      "device_id": "0x0105"
+    },
+    {
+      "id": "0x0062",
+      "name": "Scenes Manage ment",
+      "role": "Client",
+      "conformance": "O",
+      "section": "6.3.4",
+      "device": "Color Dimmer Switch",
+      "device_id": "0x0105"
+    },
+    {
+      "id": "0x0300",
+      "name": "Color Control",
+      "role": "Client",
+      "conformance": "M",
+      "section": "6.3.4",
+      "device": "Color Dimmer Switch",
+      "device_id": "0x0105"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "6.4.4",
+      "device": "Control Bridge",
+      "device_id": "0x0840"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Client",
+      "conformance": "M",
+      "section": "6.4.4",
+      "device": "Control Bridge",
+      "device_id": "0x0840"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Client",
+      "conformance": "M",
+      "section": "6.4.4",
+      "device": "Control Bridge",
+      "device_id": "0x0840"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Client",
+      "conformance": "M",
+      "section": "6.4.4",
+      "device": "Control Bridge",
+      "device_id": "0x0840"
+    },
+    {
+      "id": "0x0008",
+      "name": "Level Control",
+      "role": "Client",
+      "conformance": "M",
+      "section": "6.4.4",
+      "device": "Control Bridge",
+      "device_id": "0x0840"
+    },
+    {
+      "id": "0x0062",
+      "name": "Scenes Manage ment",
+      "role": "Client",
+      "conformance": "M",
+      "section": "6.4.4",
+      "device": "Control Bridge",
+      "device_id": "0x0840"
+    },
+    {
+      "id": "0x0300",
+      "name": "Color Control",
+      "role": "Client",
+      "conformance": "M",
+      "section": "6.4.4",
+      "device": "Control Bridge",
+      "device_id": "0x0840"
+    },
+    {
+      "id": "0x0400",
+      "name": "Illuminance Mea surement",
+      "role": "Client",
+      "conformance": "O",
+      "section": "6.4.4",
+      "device": "Control Bridge",
+      "device_id": "0x0840"
+    },
+    {
+      "id": "0x0406",
+      "name": "Occupancy Sens ing",
+      "role": "Client",
+      "conformance": "O",
+      "section": "6.4.4",
+      "device": "Control Bridge",
+      "device_id": "0x0840"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "6.5.4",
+      "device": "Pump Controller",
+      "device_id": "0x0304"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Client",
+      "conformance": "O",
+      "section": "6.5.4",
+      "device": "Pump Controller",
+      "device_id": "0x0304"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Client",
+      "conformance": "O",
+      "section": "6.5.4",
+      "device": "Pump Controller",
+      "device_id": "0x0304"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Client",
+      "conformance": "M",
+      "section": "6.5.4",
+      "device": "Pump Controller",
+      "device_id": "0x0304"
+    },
+    {
+      "id": "0x0008",
+      "name": "Level Control",
+      "role": "Client",
+      "conformance": "O",
+      "section": "6.5.4",
+      "device": "Pump Controller",
+      "device_id": "0x0304"
+    },
+    {
+      "id": "0x0062",
+      "name": "Scenes Manage ment",
+      "role": "Client",
+      "conformance": "O",
+      "section": "6.5.4",
+      "device": "Pump Controller",
+      "device_id": "0x0304"
+    },
+    {
+      "id": "0x0200",
+      "name": "Pump Configura tion and Control",
+      "role": "Client",
+      "conformance": "M",
+      "section": "6.5.4",
+      "device": "Pump Controller",
+      "device_id": "0x0304"
+    },
+    {
+      "id": "0x0402",
+      "name": "Temperature Measurement",
+      "role": "Client",
+      "conformance": "O",
+      "section": "6.5.4",
+      "device": "Pump Controller",
+      "device_id": "0x0304"
+    },
+    {
+      "id": "0x0403",
+      "name": "Pressure Measurement",
+      "role": "Client",
+      "conformance": "O",
+      "section": "6.5.4",
+      "device": "Pump Controller",
+      "device_id": "0x0304"
+    },
+    {
+      "id": "0x0404",
+      "name": "Flow Measure ment",
+      "role": "Client",
+      "conformance": "O",
+      "section": "6.5.4",
+      "device": "Pump Controller",
+      "device_id": "0x0304"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "6.6.4",
+      "device": "Generic Switch",
+      "device_id": "0x000F"
+    },
+    {
+      "id": "0x003B",
+      "name": "Switch",
+      "role": "Server",
+      "conformance": "M",
+      "section": "6.6.4",
+      "device": "Generic Switch",
+      "device_id": "0x000F"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.1.4",
+      "device": "Contact Sensor",
+      "device_id": "0x0015"
+    },
+    {
+      "id": "0x0045",
+      "name": "Boolean State",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.1.4",
+      "device": "Contact Sensor",
+      "device_id": "0x0015"
+    },
+    {
+      "id": "0x0080",
+      "name": "Boolean State Configuration",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.1.4",
+      "device": "Contact Sensor",
+      "device_id": "0x0015"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.2.4",
+      "device": "Light Sensor",
+      "device_id": "0x0106"
+    },
+    {
+      "id": "0x0400",
+      "name": "Illuminance Mea surement",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.2.4",
+      "device": "Light Sensor",
+      "device_id": "0x0106"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.3.4",
+      "device": "Occupancy Sensor",
+      "device_id": "0x0107"
+    },
+    {
+      "id": "0x0080",
+      "name": "Boolean State Configuration",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.3.4",
+      "device": "Occupancy Sensor",
+      "device_id": "0x0107"
+    },
+    {
+      "id": "0x0406",
+      "name": "Occupancy Sens ing",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.3.4",
+      "device": "Occupancy Sensor",
+      "device_id": "0x0107"
+    },
+    {
+      "id": "0x0402",
+      "name": "Temperature Measurement",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.4.4",
+      "device": "Temperature Sensor",
+      "device_id": "0x0302"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.4.4",
+      "device": "Temperature Sensor",
+      "device_id": "0x0302"
+    },
+    {
+      "id": "0x0204",
+      "name": "Thermostat User Interface Configuration",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.4.4",
+      "device": "Temperature Sensor",
+      "device_id": "0x0302"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.5.4",
+      "device": "Pressure Sensor",
+      "device_id": "0x0305"
+    },
+    {
+      "id": "0x0403",
+      "name": "Pressure Measurement",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.5.4",
+      "device": "Pressure Sensor",
+      "device_id": "0x0305"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.6.4",
+      "device": "Flow Sensor",
+      "device_id": "0x0306"
+    },
+    {
+      "id": "0x0404",
+      "name": "Flow Measure ment",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.6.4",
+      "device": "Flow Sensor",
+      "device_id": "0x0306"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.7.4",
+      "device": "Humidity Sensor",
+      "device_id": "0x0307"
+    },
+    {
+      "id": "0x0405",
+      "name": "Relative Humidity Measurement",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.7.4",
+      "device": "Humidity Sensor",
+      "device_id": "0x0307"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.8.4",
+      "device": "On/Off Sensor",
+      "device_id": "0x0850"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Client",
+      "conformance": "M",
+      "section": "7.8.4",
+      "device": "On/Off Sensor",
+      "device_id": "0x0850"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Client",
+      "conformance": "O",
+      "section": "7.8.4",
+      "device": "On/Off Sensor",
+      "device_id": "0x0850"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Client",
+      "conformance": "M",
+      "section": "7.8.4",
+      "device": "On/Off Sensor",
+      "device_id": "0x0850"
+    },
+    {
+      "id": "0x0008",
+      "name": "Level Control",
+      "role": "Client",
+      "conformance": "O",
+      "section": "7.8.4",
+      "device": "On/Off Sensor",
+      "device_id": "0x0850"
+    },
+    {
+      "id": "0x0062",
+      "name": "Scenes Manage ment",
+      "role": "Client",
+      "conformance": "O",
+      "section": "7.8.4",
+      "device": "On/Off Sensor",
+      "device_id": "0x0850"
+    },
+    {
+      "id": "0x0300",
+      "name": "Color Control",
+      "role": "Client",
+      "conformance": "O",
+      "section": "7.8.4",
+      "device": "On/Off Sensor",
+      "device_id": "0x0850"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.9.5",
+      "device": "Smoke CO Alarm",
+      "device_id": "0x0076"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.9.5",
+      "device": "Smoke CO Alarm",
+      "device_id": "0x0076"
+    },
+    {
+      "id": "0x005C",
+      "name": "Smoke CO Alarm",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.9.5",
+      "device": "Smoke CO Alarm",
+      "device_id": "0x0076"
+    },
+    {
+      "id": "0x0405",
+      "name": "Relative Humidity Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.9.5",
+      "device": "Smoke CO Alarm",
+      "device_id": "0x0076"
+    },
+    {
+      "id": "0x0402",
+      "name": "Temperature Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.9.5",
+      "device": "Smoke CO Alarm",
+      "device_id": "0x0076"
+    },
+    {
+      "id": "0x040C",
+      "name": "Carbon Monoxide Concentration Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.9.5",
+      "device": "Smoke CO Alarm",
+      "device_id": "0x0076"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.10.4",
+      "device": "Air Quality Sensor",
+      "device_id": "0x002C"
+    },
+    {
+      "id": "0x005B",
+      "name": "Air Quality",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.10.4",
+      "device": "Air Quality Sensor",
+      "device_id": "0x002C"
+    },
+    {
+      "id": "0x0402",
+      "name": "Temperature Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.10.4",
+      "device": "Air Quality Sensor",
+      "device_id": "0x002C"
+    },
+    {
+      "id": "0x0405",
+      "name": "Relative Humidity Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.10.4",
+      "device": "Air Quality Sensor",
+      "device_id": "0x002C"
+    },
+    {
+      "id": "0x040C",
+      "name": "Carbon Monoxide Concentration Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.10.4",
+      "device": "Air Quality Sensor",
+      "device_id": "0x002C"
+    },
+    {
+      "id": "0x040D",
+      "name": "Carbon Dioxide Concentration Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.10.4",
+      "device": "Air Quality Sensor",
+      "device_id": "0x002C"
+    },
+    {
+      "id": "0x0413",
+      "name": "Nitrogen Dioxide Concentration Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.10.4",
+      "device": "Air Quality Sensor",
+      "device_id": "0x002C"
+    },
+    {
+      "id": "0x0415",
+      "name": "Ozone Concentra tion Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.10.4",
+      "device": "Air Quality Sensor",
+      "device_id": "0x002C"
+    },
+    {
+      "id": "0x042A",
+      "name": "PM2.5 Concentra tion Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.10.4",
+      "device": "Air Quality Sensor",
+      "device_id": "0x002C"
+    },
+    {
+      "id": "0x042B",
+      "name": "Formaldehyde Concentration Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.10.4",
+      "device": "Air Quality Sensor",
+      "device_id": "0x002C"
+    },
+    {
+      "id": "0x042C",
+      "name": "PM1 Concentra tion Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.10.4",
+      "device": "Air Quality Sensor",
+      "device_id": "0x002C"
+    },
+    {
+      "id": "0x042D",
+      "name": "PM10 Concentra tion Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.10.4",
+      "device": "Air Quality Sensor",
+      "device_id": "0x002C"
+    },
+    {
+      "id": "0x042E",
+      "name": "Total Volatile Organic Compounds Concentration Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.10.4",
+      "device": "Air Quality Sensor",
+      "device_id": "0x002C"
+    },
+    {
+      "id": "0x042F",
+      "name": "Radon Concentra tion Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.10.4",
+      "device": "Air Quality Sensor",
+      "device_id": "0x002C"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.11.4",
+      "device": "Water Freeze Detector",
+      "device_id": "0x0041"
+    },
+    {
+      "id": "0x0045",
+      "name": "Boolean State",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.11.4",
+      "device": "Water Freeze Detector",
+      "device_id": "0x0041"
+    },
+    {
+      "id": "0x0080",
+      "name": "Boolean State Configuration",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.11.4",
+      "device": "Water Freeze Detector",
+      "device_id": "0x0041"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.12.4",
+      "device": "Water Leak Detector",
+      "device_id": "0x0043"
+    },
+    {
+      "id": "0x0045",
+      "name": "Boolean State",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.12.4",
+      "device": "Water Leak Detector",
+      "device_id": "0x0043"
+    },
+    {
+      "id": "0x0080",
+      "name": "Boolean State Configuration",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.12.4",
+      "device": "Water Leak Detector",
+      "device_id": "0x0043"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.13.4",
+      "device": "Rain Sensor",
+      "device_id": "0x0044"
+    },
+    {
+      "id": "0x0045",
+      "name": "Boolean State",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.13.4",
+      "device": "Rain Sensor",
+      "device_id": "0x0044"
+    },
+    {
+      "id": "0x0080",
+      "name": "Boolean State Configuration",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.13.4",
+      "device": "Rain Sensor",
+      "device_id": "0x0044"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.14.4",
+      "device": "Soil Sensor",
+      "device_id": "0x0045"
+    },
+    {
+      "id": "0x0402",
+      "name": "Temperature Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "7.14.4",
+      "device": "Soil Sensor",
+      "device_id": "0x0045"
+    },
+    {
+      "id": "0x0430",
+      "name": "Soil Measurement",
+      "role": "Server",
+      "conformance": "M",
+      "section": "7.14.4",
+      "device": "Soil Sensor",
+      "device_id": "0x0045"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "8.1.5",
+      "device": "Door Lock",
+      "device_id": "0x000A"
+    },
+    {
+      "id": "0x0062",
+      "name": "Scenes Manage ment",
+      "role": "Server",
+      "conformance": "X",
+      "section": "8.1.5",
+      "device": "Door Lock",
+      "device_id": "0x000A"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Server",
+      "conformance": "X",
+      "section": "8.1.5",
+      "device": "Door Lock",
+      "device_id": "0x000A"
+    },
+    {
+      "id": "0x0101",
+      "name": "Door Lock",
+      "role": "Server",
+      "conformance": "M",
+      "section": "8.1.5",
+      "device": "Door Lock",
+      "device_id": "0x000A"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Client",
+      "conformance": "O",
+      "section": "8.2.5",
+      "device": "Door Lock Controller",
+      "device_id": "0x000B"
+    },
+    {
+      "id": "0x0062",
+      "name": "Scenes Manage ment",
+      "role": "Client",
+      "conformance": "O",
+      "section": "8.2.5",
+      "device": "Door Lock Controller",
+      "device_id": "0x000B"
+    },
+    {
+      "id": "0x0101",
+      "name": "Door Lock",
+      "role": "Client",
+      "conformance": "M",
+      "section": "8.2.5",
+      "device": "Door Lock Controller",
+      "device_id": "0x000B"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "8.3.4",
+      "device": "Window Covering",
+      "device_id": "0x0202"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Server",
+      "conformance": "Active, O",
+      "section": "8.3.4",
+      "device": "Window Covering",
+      "device_id": "0x0202"
+    },
+    {
+      "id": "0x0102",
+      "name": "Window Covering",
+      "role": "Server",
+      "conformance": "M",
+      "section": "8.3.4",
+      "device": "Window Covering",
+      "device_id": "0x0202"
+    },
+    {
+      "id": "0x0104",
+      "name": "Closure Control",
+      "role": "Server",
+      "conformance": "X",
+      "section": "8.3.4",
+      "device": "Window Covering",
+      "device_id": "0x0202"
+    },
+    {
+      "id": "0x0105",
+      "name": "Closure Dimension",
+      "role": "Server",
+      "conformance": "X",
+      "section": "8.3.4",
+      "device": "Window Covering",
+      "device_id": "0x0202"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "O",
+      "section": "8.4.4",
+      "device": "Window Covering Controller",
+      "device_id": "0x0203"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Client",
+      "conformance": "O",
+      "section": "8.4.4",
+      "device": "Window Covering Controller",
+      "device_id": "0x0203"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Client",
+      "conformance": "Active, O",
+      "section": "8.4.4",
+      "device": "Window Covering Controller",
+      "device_id": "0x0203"
+    },
+    {
+      "id": "0x0102",
+      "name": "Window Covering",
+      "role": "Client",
+      "conformance": "M",
+      "section": "8.4.4",
+      "device": "Window Covering Controller",
+      "device_id": "0x0203"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "8.5.5",
+      "device": "Closure",
+      "device_id": "0x0230"
+    },
+    {
+      "id": "0x0102",
+      "name": "Window Covering",
+      "role": "Server",
+      "conformance": "X",
+      "section": "8.5.5",
+      "device": "Closure",
+      "device_id": "0x0230"
+    },
+    {
+      "id": "0x0104",
+      "name": "Closure Control",
+      "role": "Server",
+      "conformance": "M",
+      "section": "8.5.5",
+      "device": "Closure",
+      "device_id": "0x0230"
+    },
+    {
+      "id": "0x0105",
+      "name": "Closure Dimension",
+      "role": "Server",
+      "conformance": "X",
+      "section": "8.5.5",
+      "device": "Closure",
+      "device_id": "0x0230"
+    },
+    {
+      "id": "0x0102",
+      "name": "Window Covering",
+      "role": "Server",
+      "conformance": "X",
+      "section": "8.6.3",
+      "device": "Closure Panel",
+      "device_id": "0x0231"
+    },
+    {
+      "id": "0x0104",
+      "name": "Closure Control",
+      "role": "Server",
+      "conformance": "X",
+      "section": "8.6.3",
+      "device": "Closure Panel",
+      "device_id": "0x0231"
+    },
+    {
+      "id": "0x0105",
+      "name": "Closure Dimension",
+      "role": "Server",
+      "conformance": "M",
+      "section": "8.6.3",
+      "device": "Closure Panel",
+      "device_id": "0x0231"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Client",
+      "conformance": "O",
+      "section": "8.7.5",
+      "device": "Closure Controller",
+      "device_id": "0x023E"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Client",
+      "conformance": "O",
+      "section": "8.7.5",
+      "device": "Closure Controller",
+      "device_id": "0x023E"
+    },
+    {
+      "id": "0x0104",
+      "name": "Closure Control",
+      "role": "Client",
+      "conformance": "M",
+      "section": "8.7.5",
+      "device": "Closure Controller",
+      "device_id": "0x023E"
+    },
+    {
+      "id": "0x0105",
+      "name": "Closure Dimension",
+      "role": "Client",
+      "conformance": "O",
+      "section": "8.7.5",
+      "device": "Closure Controller",
+      "device_id": "0x023E"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "9.1.4",
+      "device": "Thermostat",
+      "device_id": "0x0301"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Server",
+      "conformance": "Active",
+      "section": "9.1.4",
+      "device": "Thermostat",
+      "device_id": "0x0301"
+    },
+    {
+      "id": "0x009B",
+      "name": "Energy Preference",
+      "role": "Server",
+      "conformance": "O",
+      "section": "9.1.4",
+      "device": "Thermostat",
+      "device_id": "0x0301"
+    },
+    {
+      "id": "0x0201",
+      "name": "Thermostat",
+      "role": "Server",
+      "conformance": "M",
+      "section": "9.1.4",
+      "device": "Thermostat",
+      "device_id": "0x0301"
+    },
+    {
+      "id": "0x0202",
+      "name": "Fan Control",
+      "role": "Client",
+      "conformance": "O",
+      "section": "9.1.4",
+      "device": "Thermostat",
+      "device_id": "0x0301"
+    },
+    {
+      "id": "0x0204",
+      "name": "Thermostat User Interface Configuration",
+      "role": "Server",
+      "conformance": "O",
+      "section": "9.1.4",
+      "device": "Thermostat",
+      "device_id": "0x0301"
+    },
+    {
+      "id": "0x0402",
+      "name": "Temperature Measurement",
+      "role": "Client",
+      "conformance": "O",
+      "section": "9.1.4",
+      "device": "Thermostat",
+      "device_id": "0x0301"
+    },
+    {
+      "id": "0x0405",
+      "name": "Relative Humidity Measurement",
+      "role": "Client",
+      "conformance": "O",
+      "section": "9.1.4",
+      "device": "Thermostat",
+      "device_id": "0x0301"
+    },
+    {
+      "id": "0x0406",
+      "name": "Occupancy Sens ing",
+      "role": "Client",
+      "conformance": "O",
+      "section": "9.1.4",
+      "device": "Thermostat",
+      "device_id": "0x0301"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "9.2.5",
+      "device": "Fan",
+      "device_id": "0x002B"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Server",
+      "conformance": "M",
+      "section": "9.2.5",
+      "device": "Fan",
+      "device_id": "0x002B"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Server",
+      "conformance": "O",
+      "section": "9.2.5",
+      "device": "Fan",
+      "device_id": "0x002B"
+    },
+    {
+      "id": "0x0202",
+      "name": "Fan Control",
+      "role": "Server",
+      "conformance": "M",
+      "section": "9.2.5",
+      "device": "Fan",
+      "device_id": "0x002B"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "9.3.5",
+      "device": "Air Purifier",
+      "device_id": "0x002D"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Server",
+      "conformance": "O",
+      "section": "9.3.5",
+      "device": "Air Purifier",
+      "device_id": "0x002D"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Server",
+      "conformance": "O",
+      "section": "9.3.5",
+      "device": "Air Purifier",
+      "device_id": "0x002D"
+    },
+    {
+      "id": "0x0071",
+      "name": "HEPA Filter Monitoring",
+      "role": "Server",
+      "conformance": "O",
+      "section": "9.3.5",
+      "device": "Air Purifier",
+      "device_id": "0x002D"
+    },
+    {
+      "id": "0x0072",
+      "name": "Activated Carbon Filter Monitoring",
+      "role": "Server",
+      "conformance": "O",
+      "section": "9.3.5",
+      "device": "Air Purifier",
+      "device_id": "0x002D"
+    },
+    {
+      "id": "0x0202",
+      "name": "Fan Control",
+      "role": "Server",
+      "conformance": "M",
+      "section": "9.3.5",
+      "device": "Air Purifier",
+      "device_id": "0x002D"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Client",
+      "conformance": "O",
+      "section": "9.4.4",
+      "device": "Thermostat Controller",
+      "device_id": "0x030A"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Client",
+      "conformance": "O",
+      "section": "9.4.4",
+      "device": "Thermostat Controller",
+      "device_id": "0x030A"
+    },
+    {
+      "id": "0x0062",
+      "name": "Scenes Manage ment",
+      "role": "Client",
+      "conformance": "O",
+      "section": "9.4.4",
+      "device": "Thermostat Controller",
+      "device_id": "0x030A"
+    },
+    {
+      "id": "0x0201",
+      "name": "Thermostat",
+      "role": "Client",
+      "conformance": "M",
+      "section": "9.4.4",
+      "device": "Thermostat Controller",
+      "device_id": "0x030A"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Server",
+      "conformance": "M",
+      "section": "10.2.4",
+      "device": "Basic Video Player",
+      "device_id": "0x0028"
+    },
+    {
+      "id": "0x0097",
+      "name": "Messages",
+      "role": "Server",
+      "conformance": "O",
+      "section": "10.2.4",
+      "device": "Basic Video Player",
+      "device_id": "0x0028"
+    },
+    {
+      "id": "0x0503",
+      "name": "Wake On LAN",
+      "role": "Server",
+      "conformance": "O",
+      "section": "10.2.4",
+      "device": "Basic Video Player",
+      "device_id": "0x0028"
+    },
+    {
+      "id": "0x0504",
+      "name": "Channel",
+      "role": "Server",
+      "conformance": "O",
+      "section": "10.2.4",
+      "device": "Basic Video Player",
+      "device_id": "0x0028"
+    },
+    {
+      "id": "0x0505",
+      "name": "Target Navigator",
+      "role": "Server",
+      "conformance": "O",
+      "section": "10.2.4",
+      "device": "Basic Video Player",
+      "device_id": "0x0028"
+    },
+    {
+      "id": "0x0506",
+      "name": "Media Playback",
+      "role": "Server",
+      "conformance": "M",
+      "section": "10.2.4",
+      "device": "Basic Video Player",
+      "device_id": "0x0028"
+    },
+    {
+      "id": "0x0507",
+      "name": "Media Input",
+      "role": "Server",
+      "conformance": "PhysicalInputs",
+      "section": "10.2.4",
+      "device": "Basic Video Player",
+      "device_id": "0x0028"
+    },
+    {
+      "id": "0x0508",
+      "name": "Low Power",
+      "role": "Server",
+      "conformance": "O",
+      "section": "10.2.4",
+      "device": "Basic Video Player",
+      "device_id": "0x0028"
+    },
+    {
+      "id": "0x0509",
+      "name": "Keypad Input",
+      "role": "Server",
+      "conformance": "M",
+      "section": "10.2.4",
+      "device": "Basic Video Player",
+      "device_id": "0x0028"
+    },
+    {
+      "id": "0x050B",
+      "name": "Audio Output",
+      "role": "Server",
+      "conformance": "O",
+      "section": "10.2.4",
+      "device": "Basic Video Player",
+      "device_id": "0x0028"
+    },
+    {
+      "id": "0x050F",
+      "name": "Content Control",
+      "role": "Server",
+      "conformance": "P, O",
+      "section": "10.2.4",
+      "device": "Basic Video Player",
+      "device_id": "0x0028"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Server",
+      "conformance": "M",
+      "section": "10.3.4",
+      "device": "Casting Video Player",
+      "device_id": "0x0023"
+    },
+    {
+      "id": "0x0097",
+      "name": "Messages",
+      "role": "Server",
+      "conformance": "O",
+      "section": "10.3.4",
+      "device": "Casting Video Player",
+      "device_id": "0x0023"
+    },
+    {
+      "id": "0x0503",
+      "name": "Wake On LAN",
+      "role": "Server",
+      "conformance": "O",
+      "section": "10.3.4",
+      "device": "Casting Video Player",
+      "device_id": "0x0023"
+    },
+    {
+      "id": "0x0504",
+      "name": "Channel",
+      "role": "Server",
+      "conformance": "O",
+      "section": "10.3.4",
+      "device": "Casting Video Player",
+      "device_id": "0x0023"
+    },
+    {
+      "id": "0x0505",
+      "name": "Target Navigator",
+      "role": "Server",
+      "conformance": "O",
+      "section": "10.3.4",
+      "device": "Casting Video Player",
+      "device_id": "0x0023"
+    },
+    {
+      "id": "0x0506",
+      "name": "Media Playback",
+      "role": "Server",
+      "conformance": "M",
+      "section": "10.3.4",
+      "device": "Casting Video Player",
+      "device_id": "0x0023"
+    },
+    {
+      "id": "0x0507",
+      "name": "Media Input",
+      "role": "Server",
+      "conformance": "PhysicalInputs",
+      "section": "10.3.4",
+      "device": "Casting Video Player",
+      "device_id": "0x0023"
+    },
+    {
+      "id": "0x0508",
+      "name": "Low Power",
+      "role": "Server",
+      "conformance": "O",
+      "section": "10.3.4",
+      "device": "Casting Video Player",
+      "device_id": "0x0023"
+    },
+    {
+      "id": "0x0509",
+      "name": "Keypad Input",
+      "role": "Server",
+      "conformance": "M",
+      "section": "10.3.4",
+      "device": "Casting Video Player",
+      "device_id": "0x0023"
+    },
+    {
+      "id": "0x050A",
+      "name": "Content Launcher",
+      "role": "Server",
+      "conformance": "M",
+      "section": "10.3.4",
+      "device": "Casting Video Player",
+      "device_id": "0x0023"
+    },
+    {
+      "id": "0x050B",
+      "name": "Audio Output",
+      "role": "Server",
+      "conformance": "O",
+      "section": "10.3.4",
+      "device": "Casting Video Player",
+      "device_id": "0x0023"
+    },
+    {
+      "id": "0x050C",
+      "name": "Application Launcher",
+      "role": "Server",
+      "conformance": "ContentAppPlatform",
+      "section": "10.3.4",
+      "device": "Casting Video Player",
+      "device_id": "0x0023"
+    },
+    {
+      "id": "0x050E",
+      "name": "Account Login",
+      "role": "Server",
+      "conformance": "O",
+      "section": "10.3.4",
+      "device": "Casting Video Player",
+      "device_id": "0x0023"
+    },
+    {
+      "id": "0x050F",
+      "name": "Content Control",
+      "role": "Server",
+      "conformance": "P, O",
+      "section": "10.3.4",
+      "device": "Casting Video Player",
+      "device_id": "0x0023"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Server",
+      "conformance": "M",
+      "section": "10.4.4",
+      "device": "Speaker",
+      "device_id": "0x0022"
+    },
+    {
+      "id": "0x0008",
+      "name": "Level Control",
+      "role": "Server",
+      "conformance": "M",
+      "section": "10.4.4",
+      "device": "Speaker",
+      "device_id": "0x0022"
+    },
+    {
+      "id": "0x0504",
+      "name": "Channel",
+      "role": "Server",
+      "conformance": "O",
+      "section": "10.5.4",
+      "device": "Content App",
+      "device_id": "0x0024"
+    },
+    {
+      "id": "0x0505",
+      "name": "Target Navigator",
+      "role": "Server",
+      "conformance": "O",
+      "section": "10.5.4",
+      "device": "Content App",
+      "device_id": "0x0024"
+    },
+    {
+      "id": "0x0506",
+      "name": "Media Playback",
+      "role": "Server",
+      "conformance": "O",
+      "section": "10.5.4",
+      "device": "Content App",
+      "device_id": "0x0024"
+    },
+    {
+      "id": "0x0509",
+      "name": "Keypad Input",
+      "role": "Server",
+      "conformance": "M",
+      "section": "10.5.4",
+      "device": "Content App",
+      "device_id": "0x0024"
+    },
+    {
+      "id": "0x050A",
+      "name": "Content Launcher",
+      "role": "Server",
+      "conformance": "O",
+      "section": "10.5.4",
+      "device": "Content App",
+      "device_id": "0x0024"
+    },
+    {
+      "id": "0x050C",
+      "name": "Application Launcher",
+      "role": "Server",
+      "conformance": "M",
+      "section": "10.5.4",
+      "device": "Content App",
+      "device_id": "0x0024"
+    },
+    {
+      "id": "0x050D",
+      "name": "Application Basic",
+      "role": "Server",
+      "conformance": "M",
+      "section": "10.5.4",
+      "device": "Content App",
+      "device_id": "0x0024"
+    },
+    {
+      "id": "0x050E",
+      "name": "Account Login",
+      "role": "Server",
+      "conformance": "O",
+      "section": "10.5.4",
+      "device": "Content App",
+      "device_id": "0x0024"
+    },
+    {
+      "id": "0x0510",
+      "name": "Content App Observer",
+      "role": "Client",
+      "conformance": "ObserverClient",
+      "section": "10.5.4",
+      "device": "Content App",
+      "device_id": "0x0024"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Client",
+      "conformance": "M",
+      "section": "10.6.4",
+      "device": "Casting Video Client",
+      "device_id": "0x0029"
+    },
+    {
+      "id": "0x0008",
+      "name": "Level Control",
+      "role": "Client",
+      "conformance": "O",
+      "section": "10.6.4",
+      "device": "Casting Video Client",
+      "device_id": "0x0029"
+    },
+    {
+      "id": "0x0097",
+      "name": "Messages",
+      "role": "Client",
+      "conformance": "O",
+      "section": "10.6.4",
+      "device": "Casting Video Client",
+      "device_id": "0x0029"
+    },
+    {
+      "id": "0x0503",
+      "name": "Wake On LAN",
+      "role": "Client",
+      "conformance": "O",
+      "section": "10.6.4",
+      "device": "Casting Video Client",
+      "device_id": "0x0029"
+    },
+    {
+      "id": "0x0504",
+      "name": "Channel",
+      "role": "Client",
+      "conformance": "O",
+      "section": "10.6.4",
+      "device": "Casting Video Client",
+      "device_id": "0x0029"
+    },
+    {
+      "id": "0x0505",
+      "name": "Target Navigator",
+      "role": "Client",
+      "conformance": "O",
+      "section": "10.6.4",
+      "device": "Casting Video Client",
+      "device_id": "0x0029"
+    },
+    {
+      "id": "0x0506",
+      "name": "Media Playback",
+      "role": "Client",
+      "conformance": "O",
+      "section": "10.6.4",
+      "device": "Casting Video Client",
+      "device_id": "0x0029"
+    },
+    {
+      "id": "0x0507",
+      "name": "Media Input",
+      "role": "Client",
+      "conformance": "O",
+      "section": "10.6.4",
+      "device": "Casting Video Client",
+      "device_id": "0x0029"
+    },
+    {
+      "id": "0x0508",
+      "name": "Low Power",
+      "role": "Client",
+      "conformance": "O",
+      "section": "10.6.4",
+      "device": "Casting Video Client",
+      "device_id": "0x0029"
+    },
+    {
+      "id": "0x0509",
+      "name": "Keypad Input",
+      "role": "Client",
+      "conformance": "M",
+      "section": "10.6.4",
+      "device": "Casting Video Client",
+      "device_id": "0x0029"
+    },
+    {
+      "id": "0x050A",
+      "name": "Content Launcher",
+      "role": "Client",
+      "conformance": "M",
+      "section": "10.6.4",
+      "device": "Casting Video Client",
+      "device_id": "0x0029"
+    },
+    {
+      "id": "0x050B",
+      "name": "Audio Output",
+      "role": "Client",
+      "conformance": "O",
+      "section": "10.6.4",
+      "device": "Casting Video Client",
+      "device_id": "0x0029"
+    },
+    {
+      "id": "0x050C",
+      "name": "Application Launcher",
+      "role": "Client",
+      "conformance": "O",
+      "section": "10.6.4",
+      "device": "Casting Video Client",
+      "device_id": "0x0029"
+    },
+    {
+      "id": "0x050D",
+      "name": "Application Basic",
+      "role": "Client",
+      "conformance": "M",
+      "section": "10.6.4",
+      "device": "Casting Video Client",
+      "device_id": "0x0029"
+    },
+    {
+      "id": "0x050E",
+      "name": "Account Login",
+      "role": "Client",
+      "conformance": "O",
+      "section": "10.6.4",
+      "device": "Casting Video Client",
+      "device_id": "0x0029"
+    },
+    {
+      "id": "0x050F",
+      "name": "Content Control",
+      "role": "Client",
+      "conformance": "P, O",
+      "section": "10.6.4",
+      "device": "Casting Video Client",
+      "device_id": "0x0029"
+    },
+    {
+      "id": "0x0510",
+      "name": "Content App Observer",
+      "role": "Server",
+      "conformance": "O",
+      "section": "10.6.4",
+      "device": "Casting Video Client",
+      "device_id": "0x0029"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Client",
+      "conformance": "M",
+      "section": "10.7.4",
+      "device": "Video Remote Control",
+      "device_id": "0x002A"
+    },
+    {
+      "id": "0x0008",
+      "name": "Level Control",
+      "role": "Client",
+      "conformance": "O",
+      "section": "10.7.4",
+      "device": "Video Remote Control",
+      "device_id": "0x002A"
+    },
+    {
+      "id": "0x0503",
+      "name": "Wake On LAN",
+      "role": "Client",
+      "conformance": "O",
+      "section": "10.7.4",
+      "device": "Video Remote Control",
+      "device_id": "0x002A"
+    },
+    {
+      "id": "0x0504",
+      "name": "Channel",
+      "role": "Client",
+      "conformance": "O",
+      "section": "10.7.4",
+      "device": "Video Remote Control",
+      "device_id": "0x002A"
+    },
+    {
+      "id": "0x0505",
+      "name": "Target Navigator",
+      "role": "Client",
+      "conformance": "O",
+      "section": "10.7.4",
+      "device": "Video Remote Control",
+      "device_id": "0x002A"
+    },
+    {
+      "id": "0x0506",
+      "name": "Media Playback",
+      "role": "Client",
+      "conformance": "M",
+      "section": "10.7.4",
+      "device": "Video Remote Control",
+      "device_id": "0x002A"
+    },
+    {
+      "id": "0x0507",
+      "name": "Media Input",
+      "role": "Client",
+      "conformance": "O",
+      "section": "10.7.4",
+      "device": "Video Remote Control",
+      "device_id": "0x002A"
+    },
+    {
+      "id": "0x0508",
+      "name": "Low Power",
+      "role": "Client",
+      "conformance": "O",
+      "section": "10.7.4",
+      "device": "Video Remote Control",
+      "device_id": "0x002A"
+    },
+    {
+      "id": "0x0509",
+      "name": "Keypad Input",
+      "role": "Client",
+      "conformance": "M",
+      "section": "10.7.4",
+      "device": "Video Remote Control",
+      "device_id": "0x002A"
+    },
+    {
+      "id": "0x050A",
+      "name": "Content Launcher",
+      "role": "Client",
+      "conformance": "O",
+      "section": "10.7.4",
+      "device": "Video Remote Control",
+      "device_id": "0x002A"
+    },
+    {
+      "id": "0x050B",
+      "name": "Audio Output",
+      "role": "Client",
+      "conformance": "O",
+      "section": "10.7.4",
+      "device": "Video Remote Control",
+      "device_id": "0x002A"
+    },
+    {
+      "id": "0x050C",
+      "name": "Application Launcher",
+      "role": "Client",
+      "conformance": "O",
+      "section": "10.7.4",
+      "device": "Video Remote Control",
+      "device_id": "0x002A"
+    },
+    {
+      "id": "0x050E",
+      "name": "Account Login",
+      "role": "Client",
+      "conformance": "O",
+      "section": "10.7.4",
+      "device": "Video Remote Control",
+      "device_id": "0x002A"
+    },
+    {
+      "id": "0x050F",
+      "name": "Content Control",
+      "role": "Client",
+      "conformance": "P, O",
+      "section": "10.7.4",
+      "device": "Video Remote Control",
+      "device_id": "0x002A"
+    },
+    {
+      "id": "0x0050",
+      "name": "Mode Select",
+      "role": "Server",
+      "conformance": "M",
+      "section": "11.1.4",
+      "device": "Mode Select",
+      "device_id": "0x0027"
+    },
+    {
+      "id": "0x0025",
+      "name": "Actions",
+      "role": "Server",
+      "conformance": "O",
+      "section": "11.2.4",
+      "device": "Aggregator",
+      "device_id": "0x000E"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "O",
+      "section": "11.2.4",
+      "device": "Aggregator",
+      "device_id": "0x000E"
+    },
+    {
+      "id": "0x0751",
+      "name": "Commissioner Control",
+      "role": "Server",
+      "conformance": "FabricSynchronization",
+      "section": "11.2.4",
+      "device": "Aggregator",
+      "device_id": "0x000E"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "12.1.4",
+      "device": "Robotic Vacuum Cleaner",
+      "device_id": "0x0074"
+    },
+    {
+      "id": "0x0054",
+      "name": "RVC Run Mode",
+      "role": "Server",
+      "conformance": "M",
+      "section": "12.1.4",
+      "device": "Robotic Vacuum Cleaner",
+      "device_id": "0x0074"
+    },
+    {
+      "id": "0x0055",
+      "name": "RVC Clean Mode",
+      "role": "Server",
+      "conformance": "O",
+      "section": "12.1.4",
+      "device": "Robotic Vacuum Cleaner",
+      "device_id": "0x0074"
+    },
+    {
+      "id": "0x0061",
+      "name": "RVC Operational State",
+      "role": "Server",
+      "conformance": "M",
+      "section": "12.1.4",
+      "device": "Robotic Vacuum Cleaner",
+      "device_id": "0x0074"
+    },
+    {
+      "id": "0x0150",
+      "name": "Service Area",
+      "role": "Server",
+      "conformance": "O",
+      "section": "12.1.4",
+      "device": "Robotic Vacuum Cleaner",
+      "device_id": "0x0074"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.1.4",
+      "device": "Laundry Washer",
+      "device_id": "0x0073"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.1.4",
+      "device": "Laundry Washer",
+      "device_id": "0x0073"
+    },
+    {
+      "id": "0x0051",
+      "name": "Laundry Washer Mode",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.1.4",
+      "device": "Laundry Washer",
+      "device_id": "0x0073"
+    },
+    {
+      "id": "0x0053",
+      "name": "Laundry Washer Controls",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.1.4",
+      "device": "Laundry Washer",
+      "device_id": "0x0073"
+    },
+    {
+      "id": "0x0056",
+      "name": "Temperature Control",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.1.4",
+      "device": "Laundry Washer",
+      "device_id": "0x0073"
+    },
+    {
+      "id": "0x0060",
+      "name": "Operational State",
+      "role": "Server",
+      "conformance": "M",
+      "section": "13.1.4",
+      "device": "Laundry Washer",
+      "device_id": "0x0073"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.2.7",
+      "device": "Refrigerator",
+      "device_id": "0x0070"
+    },
+    {
+      "id": "0x0052",
+      "name": "Refrigerator And Temperature Controlled Cabinet Mode",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.2.7",
+      "device": "Refrigerator",
+      "device_id": "0x0070"
+    },
+    {
+      "id": "0x0057",
+      "name": "Refrigerator Alarm",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.2.7",
+      "device": "Refrigerator",
+      "device_id": "0x0070"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "13.3.6",
+      "device": "Room Air Conditioner",
+      "device_id": "0x0072"
+    },
+    {
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.3.6",
+      "device": "Room Air Conditioner",
+      "device_id": "0x0072"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Server",
+      "conformance": "M",
+      "section": "13.3.6",
+      "device": "Room Air Conditioner",
+      "device_id": "0x0072"
+    },
+    {
+      "id": "0x0062",
+      "name": "Scenes Management",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.3.6",
+      "device": "Room Air Conditioner",
+      "device_id": "0x0072"
+    },
+    {
+      "id": "0x0071",
+      "name": "HEPA Filter Monitoring",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.3.6",
+      "device": "Room Air Conditioner",
+      "device_id": "0x0072"
+    },
+    {
+      "id": "0x0072",
+      "name": "Activated Carbon Filter Monitoring",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.3.6",
+      "device": "Room Air Conditioner",
+      "device_id": "0x0072"
+    },
+    {
+      "id": "0x0201",
+      "name": "Thermostat",
+      "role": "Server",
+      "conformance": "M",
+      "section": "13.3.6",
+      "device": "Room Air Conditioner",
+      "device_id": "0x0072"
+    },
+    {
+      "id": "0x0202",
+      "name": "Fan Control",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.3.6",
+      "device": "Room Air Conditioner",
+      "device_id": "0x0072"
+    },
+    {
+      "id": "0x0204",
+      "name": "Thermostat User Inter face Configuration",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.3.6",
+      "device": "Room Air Conditioner",
+      "device_id": "0x0072"
+    },
+    {
+      "id": "0x0402",
+      "name": "Temperature Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.3.6",
+      "device": "Room Air Conditioner",
+      "device_id": "0x0072"
+    },
+    {
+      "id": "0x0405",
+      "name": "Relative Humidity Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.3.6",
+      "device": "Room Air Conditioner",
+      "device_id": "0x0072"
+    },
+    {
+      "id": "0x0056",
+      "name": "Temperature Control",
+      "role": "Server",
+      "conformance": "M",
+      "section": "13.4.4",
+      "device": "Temperature Controlled Cabinet",
+      "device_id": "0x0071"
+    },
+    {
+      "id": "0x0402",
+      "name": "Temperature Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.4.4",
+      "device": "Temperature Controlled Cabinet",
+      "device_id": "0x0071"
+    },
+    {
+      "id": "0x0052",
+      "name": "Refrigerator And Temperature Controlled Cabinet Mode",
+      "role": "Server",
+      "conformance": "[Cooler]",
+      "section": "13.4.4",
+      "device": "Temperature Controlled Cabinet",
+      "device_id": "0x0071"
+    },
+    {
+      "id": "0x0049",
+      "name": "Oven Mode",
+      "role": "Server",
+      "conformance": "[Heater]",
+      "section": "13.4.4",
+      "device": "Temperature Controlled Cabinet",
+      "device_id": "0x0071"
+    },
+    {
+      "id": "0x0048",
+      "name": "Oven Cavity Operational State",
+      "role": "Server",
+      "conformance": "[Heater]",
+      "section": "13.4.4",
+      "device": "Temperature Controlled Cabinet",
+      "device_id": "0x0071"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.5.4",
+      "device": "Dishwasher",
+      "device_id": "0x0075"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.5.4",
+      "device": "Dishwasher",
+      "device_id": "0x0075"
+    },
+    {
+      "id": "0x0056",
+      "name": "Temperature Control",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.5.4",
+      "device": "Dishwasher",
+      "device_id": "0x0075"
+    },
+    {
+      "id": "0x0059",
+      "name": "Dishwasher Mode",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.5.4",
+      "device": "Dishwasher",
+      "device_id": "0x0075"
+    },
+    {
+      "id": "0x005D",
+      "name": "Dishwasher Alarm",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.5.4",
+      "device": "Dishwasher",
+      "device_id": "0x0075"
+    },
+    {
+      "id": "0x0060",
+      "name": "Operational State",
+      "role": "Server",
+      "conformance": "M",
+      "section": "13.5.4",
+      "device": "Dishwasher",
+      "device_id": "0x0075"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.6.4",
+      "device": "Laundry Dryer",
+      "device_id": "0x007C"
+    },
+    {
+      "id": "0x0051",
+      "name": "Laundry Washer Mode",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.6.4",
+      "device": "Laundry Dryer",
+      "device_id": "0x007C"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.6.4",
+      "device": "Laundry Dryer",
+      "device_id": "0x007C"
+    },
+    {
+      "id": "0x004A",
+      "name": "Laundry Dryer Controls",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.6.4",
+      "device": "Laundry Dryer",
+      "device_id": "0x007C"
+    },
+    {
+      "id": "0x0056",
+      "name": "Temperature Control",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.6.4",
+      "device": "Laundry Dryer",
+      "device_id": "0x007C"
+    },
+    {
+      "id": "0x0060",
+      "name": "Operational State",
+      "role": "Server",
+      "conformance": "M",
+      "section": "13.6.4",
+      "device": "Laundry Dryer",
+      "device_id": "0x007C"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.7.4",
+      "device": "Cook Surface",
+      "device_id": "0x0077"
+    },
+    {
+      "id": "0x0056",
+      "name": "Temperature Control",
+      "role": "Server",
+      "conformance": "O.a+",
+      "section": "13.7.4",
+      "device": "Cook Surface",
+      "device_id": "0x0077"
+    },
+    {
+      "id": "0x0402",
+      "name": "Temperature Measurement",
+      "role": "Server",
+      "conformance": "O.a+",
+      "section": "13.7.4",
+      "device": "Cook Surface",
+      "device_id": "0x0077"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.8.5",
+      "device": "Cooktop",
+      "device_id": "0x0078"
+    },
+    {
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Server",
+      "conformance": "M",
+      "section": "13.8.5",
+      "device": "Cooktop",
+      "device_id": "0x0078"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.9.7",
+      "device": "Oven",
+      "device_id": "0x007B"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.10.5",
+      "device": "Extractor Hood",
+      "device_id": "0x007A"
+    },
+    {
+      "id": "0x0071",
+      "name": "HEPA Filter Monitoring",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.10.5",
+      "device": "Extractor Hood",
+      "device_id": "0x007A"
+    },
+    {
+      "id": "0x0072",
+      "name": "Activated Carbon Filter Monitoring",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.10.5",
+      "device": "Extractor Hood",
+      "device_id": "0x007A"
+    },
+    {
+      "id": "0x0202",
+      "name": "Fan Control",
+      "role": "Server",
+      "conformance": "M",
+      "section": "13.10.5",
+      "device": "Extractor Hood",
+      "device_id": "0x007A"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.11.6",
+      "device": "Microwave Oven",
+      "device_id": "0x0079"
+    },
+    {
+      "id": "0x0060",
+      "name": "Operational State",
+      "role": "Server",
+      "conformance": "M",
+      "section": "13.11.6",
+      "device": "Microwave Oven",
+      "device_id": "0x0079"
+    },
+    {
+      "id": "0x0202",
+      "name": "Fan Control",
+      "role": "Server",
+      "conformance": "O",
+      "section": "13.11.6",
+      "device": "Microwave Oven",
+      "device_id": "0x0079"
+    },
+    {
+      "id": "0x005E",
+      "name": "Microwave Oven Mode",
+      "role": "Server",
+      "conformance": "M",
+      "section": "13.11.6",
+      "device": "Microwave Oven",
+      "device_id": "0x0079"
+    },
+    {
+      "id": "0x005F",
+      "name": "Microwave Oven Con trol",
+      "role": "Server",
+      "conformance": "M",
+      "section": "13.11.6",
+      "device": "Microwave Oven",
+      "device_id": "0x0079"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "O",
+      "section": "14.1.5",
+      "device": "EVSE",
+      "device_id": "0x050C"
+    },
+    {
+      "id": "0x0099",
+      "name": "Energy EVSE",
+      "role": "Server",
+      "conformance": "M",
+      "section": "14.1.5",
+      "device": "EVSE",
+      "device_id": "0x050C"
+    },
+    {
+      "id": "0x009D",
+      "name": "Energy EVSE Mode",
+      "role": "Server",
+      "conformance": "M",
+      "section": "14.1.5",
+      "device": "EVSE",
+      "device_id": "0x050C"
+    },
+    {
+      "id": "0x0402",
+      "name": "Temperature Measurement",
+      "role": "Server",
+      "conformance": "O",
+      "section": "14.1.5",
+      "device": "EVSE",
+      "device_id": "0x050C"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "O",
+      "section": "14.2.5",
+      "device": "Water Heater",
+      "device_id": "0x050F"
+    },
+    {
+      "id": "0x0094",
+      "name": "Water Heater Manage ment",
+      "role": "Server",
+      "conformance": "M",
+      "section": "14.2.5",
+      "device": "Water Heater",
+      "device_id": "0x050F"
+    },
+    {
+      "id": "0x009E",
+      "name": "Water Heater Mode",
+      "role": "Server",
+      "conformance": "M",
+      "section": "14.2.5",
+      "device": "Water Heater",
+      "device_id": "0x050F"
+    },
+    {
+      "id": "0x0201",
+      "name": "Thermostat",
+      "role": "Server",
+      "conformance": "M",
+      "section": "14.2.5",
+      "device": "Water Heater",
+      "device_id": "0x050F"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "O",
+      "section": "14.3.5",
+      "device": "Solar Power",
+      "device_id": "0x0017"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "O",
+      "section": "14.4.5",
+      "device": "Battery Storage",
+      "device_id": "0x0018"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "O",
+      "section": "14.5.5",
+      "device": "Heat Pump",
+      "device_id": "0x0309"
+    },
+    {
+      "id": "0x0201",
+      "name": "Thermostat",
+      "role": "Client",
+      "conformance": "O",
+      "section": "14.5.5",
+      "device": "Heat Pump",
+      "device_id": "0x0309"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "14.6.5",
+      "device": "Meter Reference Point",
+      "device_id": "0x0512"
+    },
+    {
+      "id": "0x0095",
+      "name": "Commodity Price",
+      "role": "Server",
+      "conformance": "[ActiveTariff].a+",
+      "section": "14.7.4",
+      "device": "Electrical Energy Tariff",
+      "device_id": "0x0513"
+    },
+    {
+      "id": "0x00A0",
+      "name": "Electrical Grid Conditions",
+      "role": "Server",
+      "conformance": "O",
+      "section": "14.7.4",
+      "device": "Electrical Energy Tariff",
+      "device_id": "0x0513"
+    },
+    {
+      "id": "0x0700",
+      "name": "Commodity Tariff",
+      "role": "Server",
+      "conformance": "O.a+",
+      "section": "14.7.4",
+      "device": "Electrical Energy Tariff",
+      "device_id": "0x0513"
+    },
+    {
+      "id": "0x0B07",
+      "name": "Commodity Metering",
+      "role": "Server",
+      "conformance": "P, M",
+      "section": "14.8.4",
+      "device": "Electrical Meter",
+      "device_id": "0x0514"
+    },
+    {
+      "id": "0x0090",
+      "name": "Electrical Power Measurement",
+      "role": "Server",
+      "conformance": "M",
+      "section": "14.8.4",
+      "device": "Electrical Meter",
+      "device_id": "0x0514"
+    },
+    {
+      "id": "0x0091",
+      "name": "Electrical Energy Measurement",
+      "role": "Server",
+      "conformance": "M",
+      "section": "14.8.4",
+      "device": "Electrical Meter",
+      "device_id": "0x0514"
+    },
+    {
+      "id": "0x0B06",
+      "name": "Meter Identifica tion",
+      "role": "Server",
+      "conformance": "M",
+      "section": "14.9.5",
+      "device": "Electrical Utility Meter",
+      "device_id": "0x0511"
+    },
+    {
+      "id": "0x0035",
+      "name": "Thread Network Diagnostics",
+      "role": "Server",
+      "conformance": "M",
+      "section": "15.3.4",
+      "device": "Network Infrastructure Manager",
+      "device_id": "0x0090"
+    },
+    {
+      "id": "0x0451",
+      "name": "Wi-Fi Network Management",
+      "role": "Server",
+      "conformance": "M",
+      "section": "15.3.4",
+      "device": "Network Infrastructure Manager",
+      "device_id": "0x0090"
+    },
+    {
+      "id": "0x0452",
+      "name": "Thread Border Router Management",
+      "role": "Server",
+      "conformance": "M",
+      "section": "15.3.4",
+      "device": "Network Infrastructure Manager",
+      "device_id": "0x0090"
+    },
+    {
+      "id": "0x0453",
+      "name": "Thread Network Directory",
+      "role": "Server",
+      "conformance": "M",
+      "section": "15.3.4",
+      "device": "Network Infrastructure Manager",
+      "device_id": "0x0090"
+    },
+    {
+      "id": "0x0035",
+      "name": "Thread Network Diagnostics",
+      "role": "Server",
+      "conformance": "M",
+      "section": "15.4.5",
+      "device": "Thread Border Router",
+      "device_id": "0x0091"
+    },
+    {
+      "id": "0x0452",
+      "name": "Thread Border Router Management",
+      "role": "Server",
+      "conformance": "M",
+      "section": "15.4.5",
+      "device": "Thread Border Router",
+      "device_id": "0x0091"
+    },
+    {
+      "id": "0x0453",
+      "name": "Thread Network Directory",
+      "role": "Server",
+      "conformance": "O",
+      "section": "15.4.5",
+      "device": "Thread Border Router",
+      "device_id": "0x0091"
+    },
+    {
+      "id": "0x0551",
+      "name": "Camera AV Stream Management",
+      "role": "Server",
+      "conformance": "M",
+      "section": "16.1.6",
+      "device": "Camera",
+      "device_id": "0x0142"
+    },
+    {
+      "id": "0x0553",
+      "name": "WebRTC Transport Provider",
+      "role": "Server",
+      "conformance": "M",
+      "section": "16.1.6",
+      "device": "Camera",
+      "device_id": "0x0142"
+    },
+    {
+      "id": "0x0554",
+      "name": "WebRTC Transport Requestor",
+      "role": "Client",
+      "conformance": "M",
+      "section": "16.1.6",
+      "device": "Camera",
+      "device_id": "0x0142"
+    },
+    {
+      "id": "0x0553",
+      "name": "WebRTC Transport Provider",
+      "role": "Client",
+      "conformance": "O",
+      "section": "16.1.6",
+      "device": "Camera",
+      "device_id": "0x0142"
+    },
+    {
+      "id": "0x0554",
+      "name": "WebRTC Transport Requestor",
+      "role": "Server",
+      "conformance": "O",
+      "section": "16.1.6",
+      "device": "Camera",
+      "device_id": "0x0142"
+    },
+    {
+      "id": "0x0555",
+      "name": "Push AV Stream Transport",
+      "role": "Server",
+      "conformance": "O",
+      "section": "16.1.6",
+      "device": "Camera",
+      "device_id": "0x0142"
+    },
+    {
+      "id": "0x0552",
+      "name": "Camera AV Set tings User Level Management",
+      "role": "Server",
+      "conformance": "O",
+      "section": "16.1.6",
+      "device": "Camera",
+      "device_id": "0x0142"
+    },
+    {
+      "id": "0x0550",
+      "name": "Zone Management",
+      "role": "Server",
+      "conformance": "O",
+      "section": "16.1.6",
+      "device": "Camera",
+      "device_id": "0x0142"
+    },
+    {
+      "id": "0x0406",
+      "name": "Occupancy Sens ing",
+      "role": "Server",
+      "conformance": "O",
+      "section": "16.1.6",
+      "device": "Camera",
+      "device_id": "0x0142"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "O",
+      "section": "16.1.6",
+      "device": "Camera",
+      "device_id": "0x0142"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "O",
+      "section": "16.4.5",
+      "device": "Intercom",
+      "device_id": "0x0140"
+    },
+    {
+      "id": "0x0551",
+      "name": "Camera AV Stream Management",
+      "role": "Server",
+      "conformance": "M",
+      "section": "16.4.5",
+      "device": "Intercom",
+      "device_id": "0x0140"
+    },
+    {
+      "id": "0x0552",
+      "name": "Camera AV Set tings User Level Management",
+      "role": "Server",
+      "conformance": "O",
+      "section": "16.4.5",
+      "device": "Intercom",
+      "device_id": "0x0140"
+    },
+    {
+      "id": "0x0553",
+      "name": "WebRTC Transport Provider",
+      "role": "Server",
+      "conformance": "M",
+      "section": "16.4.5",
+      "device": "Intercom",
+      "device_id": "0x0140"
+    },
+    {
+      "id": "0x0553",
+      "name": "WebRTC Transport Provider",
+      "role": "Client",
+      "conformance": "M",
+      "section": "16.4.5",
+      "device": "Intercom",
+      "device_id": "0x0140"
+    },
+    {
+      "id": "0x0554",
+      "name": "WebRTC Transport Requestor",
+      "role": "Server",
+      "conformance": "M",
+      "section": "16.4.5",
+      "device": "Intercom",
+      "device_id": "0x0140"
+    },
+    {
+      "id": "0x0554",
+      "name": "WebRTC Transport Requestor",
+      "role": "Client",
+      "conformance": "M",
+      "section": "16.4.5",
+      "device": "Intercom",
+      "device_id": "0x0140"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "16.5.4",
+      "device": "Audio Doorbell",
+      "device_id": "0x0141"
+    },
+    {
+      "id": "0x003B",
+      "name": "Switch",
+      "role": "Server",
+      "conformance": "M",
+      "section": "16.5.4",
+      "device": "Audio Doorbell",
+      "device_id": "0x0141"
+    },
+    {
+      "id": "0x0551",
+      "name": "Camera AV Stream Management",
+      "role": "Server",
+      "conformance": "M",
+      "section": "16.5.4",
+      "device": "Audio Doorbell",
+      "device_id": "0x0141"
+    },
+    {
+      "id": "0x0553",
+      "name": "WebRTC Transport Provider",
+      "role": "Server",
+      "conformance": "M",
+      "section": "16.5.4",
+      "device": "Audio Doorbell",
+      "device_id": "0x0141"
+    },
+    {
+      "id": "0x0553",
+      "name": "WebRTC Transport Provider",
+      "role": "Client",
+      "conformance": "O",
+      "section": "16.5.4",
+      "device": "Audio Doorbell",
+      "device_id": "0x0141"
+    },
+    {
+      "id": "0x0554",
+      "name": "WebRTC Transport Requestor",
+      "role": "Server",
+      "conformance": "O",
+      "section": "16.5.4",
+      "device": "Audio Doorbell",
+      "device_id": "0x0141"
+    },
+    {
+      "id": "0x0554",
+      "name": "WebRTC Transport Requestor",
+      "role": "Client",
+      "conformance": "M",
+      "section": "16.5.4",
+      "device": "Audio Doorbell",
+      "device_id": "0x0141"
+    },
+    {
+      "id": "0x0555",
+      "name": "Push AV Stream Transport",
+      "role": "Server",
+      "conformance": "O",
+      "section": "16.5.4",
+      "device": "Audio Doorbell",
+      "device_id": "0x0141"
+    },
+    {
+      "id": "0x0556",
+      "name": "Chime",
+      "role": "Client",
+      "conformance": "M",
+      "section": "16.5.4",
+      "device": "Audio Doorbell",
+      "device_id": "0x0141"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "O",
+      "section": "16.6.6",
+      "device": "Snapshot Camera",
+      "device_id": "0x0145"
+    },
+    {
+      "id": "0x0406",
+      "name": "Occupancy Sens ing",
+      "role": "Server",
+      "conformance": "O",
+      "section": "16.6.6",
+      "device": "Snapshot Camera",
+      "device_id": "0x0145"
+    },
+    {
+      "id": "0x0550",
+      "name": "Zone Management",
+      "role": "Server",
+      "conformance": "O",
+      "section": "16.6.6",
+      "device": "Snapshot Camera",
+      "device_id": "0x0145"
+    },
+    {
+      "id": "0x0551",
+      "name": "Camera AV Stream Management",
+      "role": "Server",
+      "conformance": "M",
+      "section": "16.6.6",
+      "device": "Snapshot Camera",
+      "device_id": "0x0145"
+    },
+    {
+      "id": "0x0552",
+      "name": "Camera AV Set tings User Level Management",
+      "role": "Server",
+      "conformance": "O",
+      "section": "16.6.6",
+      "device": "Snapshot Camera",
+      "device_id": "0x0145"
+    },
+    {
+      "id": "0x0556",
+      "name": "Chime",
+      "role": "Server",
+      "conformance": "M",
+      "section": "16.7.4",
+      "device": "Chime",
+      "device_id": "0x0146"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "O",
+      "section": "16.7.4",
+      "device": "Chime",
+      "device_id": "0x0146"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Client",
+      "conformance": "O",
+      "section": "16.8.3",
+      "device": "Camera Controller",
+      "device_id": "0x0147"
+    },
+    {
+      "id": "0x002F",
+      "name": "Power Source",
+      "role": "Client",
+      "conformance": "O",
+      "section": "16.8.3",
+      "device": "Camera Controller",
+      "device_id": "0x0147"
+    },
+    {
+      "id": "0x0406",
+      "name": "Occupancy Sens ing",
+      "role": "Client",
+      "conformance": "O",
+      "section": "16.8.3",
+      "device": "Camera Controller",
+      "device_id": "0x0147"
+    },
+    {
+      "id": "0x0550",
+      "name": "Zone Management",
+      "role": "Client",
+      "conformance": "O",
+      "section": "16.8.3",
+      "device": "Camera Controller",
+      "device_id": "0x0147"
+    },
+    {
+      "id": "0x0551",
+      "name": "Camera AV Stream Management",
+      "role": "Client",
+      "conformance": "O",
+      "section": "16.8.3",
+      "device": "Camera Controller",
+      "device_id": "0x0147"
+    },
+    {
+      "id": "0x0552",
+      "name": "Camera AV Set tings User Level Management",
+      "role": "Client",
+      "conformance": "O",
+      "section": "16.8.3",
+      "device": "Camera Controller",
+      "device_id": "0x0147"
+    },
+    {
+      "id": "0x0553",
+      "name": "WebRTC Transport Provider",
+      "role": "Client",
+      "conformance": "M",
+      "section": "16.8.3",
+      "device": "Camera Controller",
+      "device_id": "0x0147"
+    },
+    {
+      "id": "0x0554",
+      "name": "WebRTC Transport Requestor",
+      "role": "Server",
+      "conformance": "M",
+      "section": "16.8.3",
+      "device": "Camera Controller",
+      "device_id": "0x0147"
+    },
+    {
+      "id": "0x0555",
+      "name": "Push AV Stream Transport",
+      "role": "Client",
+      "conformance": "O",
+      "section": "16.8.3",
+      "device": "Camera Controller",
+      "device_id": "0x0147"
+    },
+    {
+      "id": "0x0801",
+      "name": "TLS Certificate Management",
+      "role": "Client",
+      "conformance": "O",
+      "section": "16.8.3",
+      "device": "Camera Controller",
+      "device_id": "0x0147"
+    },
+    {
+      "id": "0x0802",
+      "name": "TLS Client Man agement",
+      "role": "Client",
+      "conformance": "O",
+      "section": "16.8.3",
+      "device": "Camera Controller",
+      "device_id": "0x0147"
+    },
+    {
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "16.9.2.1",
+      "device": "Doorbell",
+      "device_id": "0x0148"
+    },
+    {
+      "id": "0x003B",
+      "name": "Switch",
+      "role": "Server",
+      "conformance": "M",
+      "section": "16.9.2.1",
+      "device": "Doorbell",
+      "device_id": "0x0148"
+    },
+    {
+      "id": "0x0556",
+      "name": "Chime",
+      "role": "Client",
+      "conformance": "M",
+      "section": "16.9.2.1",
+      "device": "Doorbell",
+      "device_id": "0x0148"
+    }
+  ],
+  "elements": [
+    {
+      "id": "0x001D",
+      "cluster": "Descriptor",
+      "element": "Feature",
+      "name": "TagList",
+      "constraint": "",
+      "access": "",
+      "conformance": "Duplicate",
+      "section": "1.1.8",
+      "device": "Base Device Type",
+      "device_id": null
+    },
+    {
+      "id": "0x001F",
+      "cluster": "Access Control",
+      "element": "Feature",
+      "name": "MNGD",
+      "constraint": "desc",
+      "access": "",
+      "conformance": "[ManagedAclAllowed]",
+      "section": "2.1.6",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x001F",
+      "cluster": "Access Control",
+      "element": "Attribute",
+      "name": "Extension",
+      "constraint": "",
+      "access": "",
+      "conformance": "ACLExtensionCond",
+      "section": "2.1.6",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x0038",
+      "cluster": "Time Synchronization",
+      "element": "Feature",
+      "name": "TimeSyncClient",
+      "constraint": "",
+      "access": "",
+      "conformance": "TimeSyncWithClientCond, [TLSCertificatesCond | TLSClientCond].a+, O",
+      "section": "2.1.6",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x0038",
+      "cluster": "Time Synchronization",
+      "element": "Feature",
+      "name": "NTPClient",
+      "constraint": "",
+      "access": "",
+      "conformance": "TimeSyncWithNTPCCond, [TLSCertificatesCond | TLSClientCond].a+, O",
+      "section": "2.1.6",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x0038",
+      "cluster": "Time Synchronization",
+      "element": "Feature",
+      "name": "TimeZone",
+      "constraint": "",
+      "access": "",
+      "conformance": "TimeSyncWithTZCond, O",
+      "section": "2.1.6",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x0046",
+      "cluster": "ICD Manage Featur ment",
+      "element": "e",
+      "name": "LongIdleTimeSupport",
+      "constraint": "",
+      "access": "",
+      "conformance": "LIT",
+      "section": "2.1.6",
+      "device": "Root Node",
+      "device_id": "0x0016"
+    },
+    {
+      "id": "0x0098",
+      "cluster": "Device Energy Management",
+      "element": "Feature",
+      "name": "PowerAdjustment",
+      "constraint": "",
+      "access": "",
+      "conformance": "[ControllableESA].a+",
+      "section": "2.7.5",
+      "device": "Device Energy Management",
+      "device_id": "0x050D"
+    },
+    {
+      "id": "0x0098",
+      "cluster": "Device Energy Management",
+      "element": "Feature",
+      "name": "StartTimeAdjustment",
+      "constraint": "",
+      "access": "",
+      "conformance": "[ControllableESA].a+",
+      "section": "2.7.5",
+      "device": "Device Energy Management",
+      "device_id": "0x050D"
+    },
+    {
+      "id": "0x0098",
+      "cluster": "Device Energy Management",
+      "element": "Feature",
+      "name": "Pausable",
+      "constraint": "",
+      "access": "",
+      "conformance": "[ControllableESA].a+",
+      "section": "2.7.5",
+      "device": "Device Energy Management",
+      "device_id": "0x050D"
+    },
+    {
+      "id": "0x0098",
+      "cluster": "Device Energy Management",
+      "element": "Feature",
+      "name": "ForecastAdjustment",
+      "constraint": "",
+      "access": "",
+      "conformance": "[ControllableESA].a+",
+      "section": "2.7.5",
+      "device": "Device Energy Management",
+      "device_id": "0x050D"
+    },
+    {
+      "id": "0x0098",
+      "cluster": "Device Energy Management",
+      "element": "Feature",
+      "name": "ConstraintBasedAdjustment",
+      "constraint": "",
+      "access": "",
+      "conformance": "[ControllableESA].a+",
+      "section": "2.7.5",
+      "device": "Device Energy Management",
+      "device_id": "0x050D"
+    },
+    {
+      "id": "0x0003",
+      "cluster": "Identify",
+      "element": "Command",
+      "name": "TriggerEffect",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.1.5",
+      "device": "On/Off Light",
+      "device_id": "0x0100"
+    },
+    {
+      "id": "0x0006",
+      "cluster": "On/Off",
+      "element": "Feature",
+      "name": "Lighting",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.1.5",
+      "device": "On/Off Light",
+      "device_id": "0x0100"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Feature",
+      "name": "OnOff",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.1.5",
+      "device": "On/Off Light",
+      "device_id": "0x0100"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Feature",
+      "name": "Lighting",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.1.5",
+      "device": "On/Off Light",
+      "device_id": "0x0100"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "CurrentLevel",
+      "constraint": "1 to 254",
+      "access": "",
+      "conformance": "",
+      "section": "4.1.5",
+      "device": "On/Off Light",
+      "device_id": "0x0100"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MinLevel",
+      "constraint": "1",
+      "access": "",
+      "conformance": "",
+      "section": "4.1.5",
+      "device": "On/Off Light",
+      "device_id": "0x0100"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MaxLevel",
+      "constraint": "254",
+      "access": "",
+      "conformance": "",
+      "section": "4.1.5",
+      "device": "On/Off Light",
+      "device_id": "0x0100"
+    },
+    {
+      "id": "0x0062",
+      "cluster": "Scenes Man Comman agement",
+      "element": "d",
+      "name": "CopyScene",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.1.5",
+      "device": "On/Off Light",
+      "device_id": "0x0100"
+    },
+    {
+      "id": "0x0003",
+      "cluster": "Identify",
+      "element": "Command",
+      "name": "TriggerEffect",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.2.5",
+      "device": "Dimmable Light",
+      "device_id": "0x0101"
+    },
+    {
+      "id": "0x0006",
+      "cluster": "On/Off",
+      "element": "Feature",
+      "name": "Lighting",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.2.5",
+      "device": "Dimmable Light",
+      "device_id": "0x0101"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Feature",
+      "name": "Lighting",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.2.5",
+      "device": "Dimmable Light",
+      "device_id": "0x0101"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Feature",
+      "name": "OnOff",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.2.5",
+      "device": "Dimmable Light",
+      "device_id": "0x0101"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "CurrentLevel",
+      "constraint": "1 to 254",
+      "access": "",
+      "conformance": "",
+      "section": "4.2.5",
+      "device": "Dimmable Light",
+      "device_id": "0x0101"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MinLevel",
+      "constraint": "1",
+      "access": "",
+      "conformance": "",
+      "section": "4.2.5",
+      "device": "Dimmable Light",
+      "device_id": "0x0101"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MaxLevel",
+      "constraint": "254",
+      "access": "",
+      "conformance": "",
+      "section": "4.2.5",
+      "device": "Dimmable Light",
+      "device_id": "0x0101"
+    },
+    {
+      "id": "0x0062",
+      "cluster": "Scenes Man Comman agement",
+      "element": "d",
+      "name": "CopyScene",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.2.5",
+      "device": "Dimmable Light",
+      "device_id": "0x0101"
+    },
+    {
+      "id": "0x0003",
+      "cluster": "Identify",
+      "element": "Command",
+      "name": "TriggerEffect",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.3.5",
+      "device": "Color Temperature Light",
+      "device_id": "0x010C"
+    },
+    {
+      "id": "0x0006",
+      "cluster": "On/Off",
+      "element": "Feature",
+      "name": "Lighting",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.3.5",
+      "device": "Color Temperature Light",
+      "device_id": "0x010C"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Feature",
+      "name": "OnOff",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.3.5",
+      "device": "Color Temperature Light",
+      "device_id": "0x010C"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Feature",
+      "name": "Lighting",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.3.5",
+      "device": "Color Temperature Light",
+      "device_id": "0x010C"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "CurrentLevel",
+      "constraint": "1 to 254",
+      "access": "",
+      "conformance": "",
+      "section": "4.3.5",
+      "device": "Color Temperature Light",
+      "device_id": "0x010C"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MinLevel",
+      "constraint": "1",
+      "access": "",
+      "conformance": "",
+      "section": "4.3.5",
+      "device": "Color Temperature Light",
+      "device_id": "0x010C"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MaxLevel",
+      "constraint": "254",
+      "access": "",
+      "conformance": "",
+      "section": "4.3.5",
+      "device": "Color Temperature Light",
+      "device_id": "0x010C"
+    },
+    {
+      "id": "0x0062",
+      "cluster": "Scenes Man Comman agement",
+      "element": "d",
+      "name": "CopyScene",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.3.5",
+      "device": "Color Temperature Light",
+      "device_id": "0x010C"
+    },
+    {
+      "id": "0x0300",
+      "cluster": "Color Control",
+      "element": "Feature",
+      "name": "ColorTemperature",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.3.5",
+      "device": "Color Temperature Light",
+      "device_id": "0x010C"
+    },
+    {
+      "id": "0x0300",
+      "cluster": "Color Control",
+      "element": "Attribute",
+      "name": "RemainingTime",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.3.5",
+      "device": "Color Temperature Light",
+      "device_id": "0x010C"
+    },
+    {
+      "id": "0x0003",
+      "cluster": "Identify",
+      "element": "Command",
+      "name": "TriggerEffect",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.4.5",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    {
+      "id": "0x0006",
+      "cluster": "On/Off",
+      "element": "Feature",
+      "name": "Lighting",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.4.5",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Feature",
+      "name": "OnOff",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.4.5",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Feature",
+      "name": "Lighting",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.4.5",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "CurrentLevel",
+      "constraint": "1 to 254",
+      "access": "",
+      "conformance": "",
+      "section": "4.4.5",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MinLevel",
+      "constraint": "1",
+      "access": "",
+      "conformance": "",
+      "section": "4.4.5",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MaxLevel",
+      "constraint": "254",
+      "access": "",
+      "conformance": "",
+      "section": "4.4.5",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    {
+      "id": "0x0062",
+      "cluster": "Scenes Man Comman agement",
+      "element": "d",
+      "name": "CopyScene",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.4.5",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    {
+      "id": "0x0300",
+      "cluster": "Color Control",
+      "element": "Feature",
+      "name": "HueSaturation",
+      "constraint": "",
+      "access": "",
+      "conformance": "O",
+      "section": "4.4.5",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    {
+      "id": "0x0300",
+      "cluster": "Color Control",
+      "element": "Feature",
+      "name": "EnhancedHue",
+      "constraint": "",
+      "access": "",
+      "conformance": "O",
+      "section": "4.4.5",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    {
+      "id": "0x0300",
+      "cluster": "Color Control",
+      "element": "Feature",
+      "name": "ColorLoop",
+      "constraint": "",
+      "access": "",
+      "conformance": "O",
+      "section": "4.4.5",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    {
+      "id": "0x0300",
+      "cluster": "Color Control",
+      "element": "Feature",
+      "name": "XY",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.4.5",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    {
+      "id": "0x0300",
+      "cluster": "Color Control",
+      "element": "Feature",
+      "name": "ColorTemperature",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.4.5",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    {
+      "id": "0x0300",
+      "cluster": "Color Control",
+      "element": "Attribute",
+      "name": "RemainingTime",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "4.4.5",
+      "device": "Extended Color Light",
+      "device_id": "0x010D"
+    },
+    {
+      "id": "0x0003",
+      "cluster": "Identify",
+      "element": "Command",
+      "name": "TriggerEffect",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "5.1.5",
+      "device": "On/Off Plug-in Unit",
+      "device_id": "0x010A"
+    },
+    {
+      "id": "0x0006",
+      "cluster": "On/Off",
+      "element": "Feature",
+      "name": "Lighting",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "5.1.5",
+      "device": "On/Off Plug-in Unit",
+      "device_id": "0x010A"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Feature",
+      "name": "OnOff",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "5.1.5",
+      "device": "On/Off Plug-in Unit",
+      "device_id": "0x010A"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Feature",
+      "name": "Lighting",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "5.1.5",
+      "device": "On/Off Plug-in Unit",
+      "device_id": "0x010A"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "CurrentLevel",
+      "constraint": "1 to 254",
+      "access": "",
+      "conformance": "",
+      "section": "5.1.5",
+      "device": "On/Off Plug-in Unit",
+      "device_id": "0x010A"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MinLevel",
+      "constraint": "1",
+      "access": "",
+      "conformance": "",
+      "section": "5.1.5",
+      "device": "On/Off Plug-in Unit",
+      "device_id": "0x010A"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MaxLevel",
+      "constraint": "254",
+      "access": "",
+      "conformance": "",
+      "section": "5.1.5",
+      "device": "On/Off Plug-in Unit",
+      "device_id": "0x010A"
+    },
+    {
+      "id": "0x0062",
+      "cluster": "Scenes Man Comman agement",
+      "element": "d",
+      "name": "CopyScene",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "5.1.5",
+      "device": "On/Off Plug-in Unit",
+      "device_id": "0x010A"
+    },
+    {
+      "id": "0x0003",
+      "cluster": "Identify",
+      "element": "Command",
+      "name": "TriggerEffect",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "5.2.5",
+      "device": "Dimmable Plug-In Unit",
+      "device_id": "0x010B"
+    },
+    {
+      "id": "0x0006",
+      "cluster": "On/Off",
+      "element": "Feature",
+      "name": "Lighting",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "5.2.5",
+      "device": "Dimmable Plug-In Unit",
+      "device_id": "0x010B"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Feature",
+      "name": "OnOff",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "5.2.5",
+      "device": "Dimmable Plug-In Unit",
+      "device_id": "0x010B"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Feature",
+      "name": "Lighting",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "5.2.5",
+      "device": "Dimmable Plug-In Unit",
+      "device_id": "0x010B"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "CurrentLevel",
+      "constraint": "1 to 254",
+      "access": "",
+      "conformance": "",
+      "section": "5.2.5",
+      "device": "Dimmable Plug-In Unit",
+      "device_id": "0x010B"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MinLevel",
+      "constraint": "1",
+      "access": "",
+      "conformance": "",
+      "section": "5.2.5",
+      "device": "Dimmable Plug-In Unit",
+      "device_id": "0x010B"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MaxLevel",
+      "constraint": "254",
+      "access": "",
+      "conformance": "",
+      "section": "5.2.5",
+      "device": "Dimmable Plug-In Unit",
+      "device_id": "0x010B"
+    },
+    {
+      "id": "0x0062",
+      "cluster": "Scenes Man Comman agement",
+      "element": "d",
+      "name": "CopyScene",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "5.2.5",
+      "device": "Dimmable Plug-In Unit",
+      "device_id": "0x010B"
+    },
+    {
+      "id": "0x0003",
+      "cluster": "Identify",
+      "element": "Command",
+      "name": "TriggerEffect",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "5.3.5",
+      "device": "Mounted On/Off Control",
+      "device_id": "0x010F"
+    },
+    {
+      "id": "0x0006",
+      "cluster": "On/Off",
+      "element": "Feature",
+      "name": "Lighting",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "5.3.5",
+      "device": "Mounted On/Off Control",
+      "device_id": "0x010F"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Feature",
+      "name": "OnOff",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "5.3.5",
+      "device": "Mounted On/Off Control",
+      "device_id": "0x010F"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Feature",
+      "name": "Lighting",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "5.3.5",
+      "device": "Mounted On/Off Control",
+      "device_id": "0x010F"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "CurrentLevel",
+      "constraint": "1 to 254",
+      "access": "",
+      "conformance": "",
+      "section": "5.3.5",
+      "device": "Mounted On/Off Control",
+      "device_id": "0x010F"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MinLevel",
+      "constraint": "1",
+      "access": "",
+      "conformance": "",
+      "section": "5.3.5",
+      "device": "Mounted On/Off Control",
+      "device_id": "0x010F"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MaxLevel",
+      "constraint": "254",
+      "access": "",
+      "conformance": "",
+      "section": "5.3.5",
+      "device": "Mounted On/Off Control",
+      "device_id": "0x010F"
+    },
+    {
+      "id": "0x0062",
+      "cluster": "Scenes Man Comman agement",
+      "element": "d",
+      "name": "CopyScene",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "5.3.5",
+      "device": "Mounted On/Off Control",
+      "device_id": "0x010F"
+    },
+    {
+      "id": "0x0003",
+      "cluster": "Identify",
+      "element": "Command",
+      "name": "TriggerEffect",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "5.4.5",
+      "device": "Mounted Dimmable Load Control",
+      "device_id": "0x0110"
+    },
+    {
+      "id": "0x0006",
+      "cluster": "On/Off",
+      "element": "Feature",
+      "name": "Lighting",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "5.4.5",
+      "device": "Mounted Dimmable Load Control",
+      "device_id": "0x0110"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Feature",
+      "name": "OnOff",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "5.4.5",
+      "device": "Mounted Dimmable Load Control",
+      "device_id": "0x0110"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Feature",
+      "name": "Lighting",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "5.4.5",
+      "device": "Mounted Dimmable Load Control",
+      "device_id": "0x0110"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "CurrentLevel",
+      "constraint": "1 to 254",
+      "access": "",
+      "conformance": "",
+      "section": "5.4.5",
+      "device": "Mounted Dimmable Load Control",
+      "device_id": "0x0110"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MinLevel",
+      "constraint": "1",
+      "access": "",
+      "conformance": "",
+      "section": "5.4.5",
+      "device": "Mounted Dimmable Load Control",
+      "device_id": "0x0110"
+    },
+    {
+      "id": "0x0008",
+      "cluster": "Level Control",
+      "element": "Attribute",
+      "name": "MaxLevel",
+      "constraint": "254",
+      "access": "",
+      "conformance": "",
+      "section": "5.4.5",
+      "device": "Mounted Dimmable Load Control",
+      "device_id": "0x0110"
+    },
+    {
+      "id": "0x0062",
+      "cluster": "Scenes Man Comman agement",
+      "element": "d",
+      "name": "CopyScene",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "5.4.5",
+      "device": "Mounted Dimmable Load Control",
+      "device_id": "0x0110"
+    },
+    {
+      "id": "0x0204",
+      "cluster": "Thermostat User Interface Configuration",
+      "element": "Attribute",
+      "name": "KeypadLockout",
+      "constraint": "",
+      "access": "",
+      "conformance": "O",
+      "section": "7.4.5",
+      "device": "Temperature Sensor",
+      "device_id": "0x0302"
+    },
+    {
+      "id": "0x0045",
+      "cluster": "Boolean State",
+      "element": "Event",
+      "name": "StateChange",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "7.11.5",
+      "device": "Water Freeze Detector",
+      "device_id": "0x0041"
+    },
+    {
+      "id": "0x0045",
+      "cluster": "Boolean State",
+      "element": "Event",
+      "name": "StateChange",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "7.12.5",
+      "device": "Water Leak Detector",
+      "device_id": "0x0043"
+    },
+    {
+      "id": "0x0045",
+      "cluster": "Boolean State",
+      "element": "Event",
+      "name": "StateChange",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "7.13.5",
+      "device": "Rain Sensor",
+      "device_id": "0x0044"
+    },
+    {
+      "id": "0x0101",
+      "cluster": "Door Lock",
+      "element": "Feature",
+      "name": "User",
+      "constraint": "",
+      "access": "",
+      "conformance": "PIN | RID | FGP | FACE | ALIRO",
+      "section": "8.1.6",
+      "device": "Door Lock",
+      "device_id": "0x000A"
+    },
+    {
+      "id": "0x0101",
+      "cluster": "Door Lock",
+      "element": "Feature",
+      "name": "RFIDCredential",
+      "constraint": "",
+      "access": "",
+      "conformance": "P, O",
+      "section": "8.1.6",
+      "device": "Door Lock",
+      "device_id": "0x000A"
+    },
+    {
+      "id": "0x001D",
+      "cluster": "Descriptor",
+      "element": "Feature",
+      "name": "TagList",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "8.5.6",
+      "device": "Closure",
+      "device_id": "0x0230"
+    },
+    {
+      "id": "0x001D",
+      "cluster": "Descriptor",
+      "element": "Feature",
+      "name": "TagList",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "8.6.4",
+      "device": "Closure Panel",
+      "device_id": "0x0231"
+    },
+    {
+      "id": "0x0201",
+      "cluster": "Thermostat",
+      "element": "Feature",
+      "name": "ScheduleConfiguration",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "9.1.5",
+      "device": "Thermostat",
+      "device_id": "0x0301"
+    },
+    {
+      "id": "0x050C",
+      "cluster": "Application Launcher",
+      "element": "Feature",
+      "name": "ApplicationPlatform",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "10.3.5",
+      "device": "Casting Video Player",
+      "device_id": "0x0023"
+    },
+    {
+      "id": "0x050C",
+      "cluster": "Application Launcher",
+      "element": "Feature",
+      "name": "ApplicationPlatform",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "10.5.5",
+      "device": "Content App",
+      "device_id": "0x0024"
+    },
+    {
+      "id": "0x0061",
+      "cluster": "RVC Operational State",
+      "element": "Event",
+      "name": "OperationCompletion",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "12.1.5",
+      "device": "Robotic Vacuum Cleaner",
+      "device_id": "0x0074"
+    },
+    {
+      "id": "0x0006",
+      "cluster": "On/Off",
+      "element": "Feature",
+      "name": "DeadFrontBehavior",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "13.1.6",
+      "device": "Laundry Washer",
+      "device_id": "0x0073"
+    },
+    {
+      "id": "0x0051",
+      "cluster": "Laundry Washer Mode",
+      "element": "Feature",
+      "name": "OnOff",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.1.6",
+      "device": "Laundry Washer",
+      "device_id": "0x0073"
+    },
+    {
+      "id": "0x0051",
+      "cluster": "Laundry Washer Mode",
+      "element": "Attribute",
+      "name": "StartUpMode",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.1.6",
+      "device": "Laundry Washer",
+      "device_id": "0x0073"
+    },
+    {
+      "id": "0x0060",
+      "cluster": "Operational State",
+      "element": "Event",
+      "name": "OperationCompletion",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "13.1.6",
+      "device": "Laundry Washer",
+      "device_id": "0x0073"
+    },
+    {
+      "id": "0x0052",
+      "cluster": "Refrigerator Featur And Temperature Controlled Cabinet Mode",
+      "element": "e",
+      "name": "OnOff",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.2.8",
+      "device": "Refrigerator",
+      "device_id": "0x0070"
+    },
+    {
+      "id": "0x0052",
+      "cluster": "Refrigerator Attr And Temperature Controlled Cabinet Mode",
+      "element": "ibute",
+      "name": "StartUpMode",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.2.8",
+      "device": "Refrigerator",
+      "device_id": "0x0070"
+    },
+    {
+      "id": "0x0006",
+      "cluster": "On/Off",
+      "element": "Feature",
+      "name": "DeadFrontBehavior",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "13.3.8",
+      "device": "Room Air Conditioner",
+      "device_id": "0x0072"
+    },
+    {
+      "id": "0x0204",
+      "cluster": "Thermostat User Interface Configuration",
+      "element": "Attribute",
+      "name": "KeypadLockout",
+      "constraint": "",
+      "access": "",
+      "conformance": "O",
+      "section": "13.3.8",
+      "device": "Room Air Conditioner",
+      "device_id": "0x0072"
+    },
+    {
+      "id": "0x0052",
+      "cluster": "Refrigerator Attr And Temperature Controlled Cabinet Mode",
+      "element": "ibute",
+      "name": "StartUpMode",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.4.5",
+      "device": "Temperature Controlled Cabinet",
+      "device_id": "0x0071"
+    },
+    {
+      "id": "0x0052",
+      "cluster": "Refrigerator Feat And Temperature Controlled Cabinet Mode",
+      "element": "ure",
+      "name": "OnOff",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.4.5",
+      "device": "Temperature Controlled Cabinet",
+      "device_id": "0x0071"
+    },
+    {
+      "id": "0x0049",
+      "cluster": "Oven Mode",
+      "element": "Attribute",
+      "name": "StartUpMode",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.4.5",
+      "device": "Temperature Controlled Cabinet",
+      "device_id": "0x0071"
+    },
+    {
+      "id": "0x0049",
+      "cluster": "Oven Mode",
+      "element": "Feature",
+      "name": "OnOff",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.4.5",
+      "device": "Temperature Controlled Cabinet",
+      "device_id": "0x0071"
+    },
+    {
+      "id": "0x0048",
+      "cluster": "Oven Cavity Operational State",
+      "element": "Command",
+      "name": "Pause",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.4.5",
+      "device": "Temperature Controlled Cabinet",
+      "device_id": "0x0071"
+    },
+    {
+      "id": "0x0048",
+      "cluster": "Oven Cavity Operational State",
+      "element": "Command",
+      "name": "Resume",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.4.5",
+      "device": "Temperature Controlled Cabinet",
+      "device_id": "0x0071"
+    },
+    {
+      "id": "0x0048",
+      "cluster": "Oven Cavity Operational State",
+      "element": "Event",
+      "name": "OperationCompletion",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "13.4.5",
+      "device": "Temperature Controlled Cabinet",
+      "device_id": "0x0071"
+    },
+    {
+      "id": "0x0056",
+      "cluster": "Temperature Featur Control",
+      "element": "e",
+      "name": "TemperatureNumber",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "13.4.5",
+      "device": "Temperature Controlled Cabinet",
+      "device_id": "0x0071"
+    },
+    {
+      "id": "0x0056",
+      "cluster": "Temperature Featur Control",
+      "element": "e",
+      "name": "TemperatureLevel",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.4.5",
+      "device": "Temperature Controlled Cabinet",
+      "device_id": "0x0071"
+    },
+    {
+      "id": "0x0006",
+      "cluster": "On/Off",
+      "element": "Feature",
+      "name": "DeadFrontBehavior",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "13.6.6",
+      "device": "Laundry Dryer",
+      "device_id": "0x007C"
+    },
+    {
+      "id": "0x0051",
+      "cluster": "Laundry Washer Mode",
+      "element": "Feature",
+      "name": "OnOff",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.6.6",
+      "device": "Laundry Dryer",
+      "device_id": "0x007C"
+    },
+    {
+      "id": "0x0051",
+      "cluster": "Laundry Washer Mode",
+      "element": "Attribute",
+      "name": "StartUpMode",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.6.6",
+      "device": "Laundry Dryer",
+      "device_id": "0x007C"
+    },
+    {
+      "id": "0x0060",
+      "cluster": "Operational State",
+      "element": "Event",
+      "name": "OperationCompletion",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "13.6.6",
+      "device": "Laundry Dryer",
+      "device_id": "0x007C"
+    },
+    {
+      "id": "0x0006",
+      "cluster": "On/Off",
+      "element": "Feature",
+      "name": "OffOnly",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "13.7.6",
+      "device": "Cook Surface",
+      "device_id": "0x0077"
+    },
+    {
+      "id": "0x0056",
+      "cluster": "Temperature Featur Control",
+      "element": "e",
+      "name": "TemperatureLevel",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "13.7.6",
+      "device": "Cook Surface",
+      "device_id": "0x0077"
+    },
+    {
+      "id": "0x0056",
+      "cluster": "Temperature Featur Control",
+      "element": "e",
+      "name": "TemperatureNumber",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.7.6",
+      "device": "Cook Surface",
+      "device_id": "0x0077"
+    },
+    {
+      "id": "0x0006",
+      "cluster": "On/Off",
+      "element": "Feature",
+      "name": "OffOnly",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "13.8.7",
+      "device": "Cooktop",
+      "device_id": "0x0078"
+    },
+    {
+      "id": "0x0202",
+      "cluster": "Fan Control",
+      "element": "Feature",
+      "name": "Rocking",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.10.6",
+      "device": "Extractor Hood",
+      "device_id": "0x007A"
+    },
+    {
+      "id": "0x0202",
+      "cluster": "Fan Control",
+      "element": "Feature",
+      "name": "Wind",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.10.6",
+      "device": "Extractor Hood",
+      "device_id": "0x007A"
+    },
+    {
+      "id": "0x0202",
+      "cluster": "Fan Control",
+      "element": "Feature",
+      "name": "AirflowDirection",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.10.6",
+      "device": "Extractor Hood",
+      "device_id": "0x007A"
+    },
+    {
+      "id": "0x0060",
+      "cluster": "Operational State",
+      "element": "Attribute",
+      "name": "CountdownTime",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "13.11.7",
+      "device": "Microwave Oven",
+      "device_id": "0x0079"
+    },
+    {
+      "id": "0x0060",
+      "cluster": "Operational State",
+      "element": "Event",
+      "name": "OperationCompletion",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "13.11.7",
+      "device": "Microwave Oven",
+      "device_id": "0x0079"
+    },
+    {
+      "id": "0x0202",
+      "cluster": "Fan Control",
+      "element": "Feature",
+      "name": "Wind",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.11.7",
+      "device": "Microwave Oven",
+      "device_id": "0x0079"
+    },
+    {
+      "id": "0x0202",
+      "cluster": "Fan Control",
+      "element": "Feature",
+      "name": "AirflowDirection",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "13.11.7",
+      "device": "Microwave Oven",
+      "device_id": "0x0079"
+    },
+    {
+      "id": "0x0201",
+      "cluster": "Thermostat",
+      "element": "Feature",
+      "name": "Heating",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "14.2.6",
+      "device": "Water Heater",
+      "device_id": "0x050F"
+    },
+    {
+      "id": "0x001D",
+      "cluster": "Descriptor",
+      "element": "Feature",
+      "name": "TagList",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "14.7.5",
+      "device": "Electrical Energy Tariff",
+      "device_id": "0x0513"
+    },
+    {
+      "id": "0x0550",
+      "cluster": "Zone Management",
+      "element": "Feature",
+      "name": "TwoDimensionalCartesianZone",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "16.1.7",
+      "device": "Camera",
+      "device_id": "0x0142"
+    },
+    {
+      "id": "0x0551",
+      "cluster": "Camera AV Stream Management",
+      "element": "Feature",
+      "name": "Video",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "16.1.7",
+      "device": "Camera",
+      "device_id": "0x0142"
+    },
+    {
+      "id": "0x0551",
+      "cluster": "Camera AV Stream Management",
+      "element": "Feature",
+      "name": "Audio",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "16.1.7",
+      "device": "Camera",
+      "device_id": "0x0142"
+    },
+    {
+      "id": "0x0551",
+      "cluster": "Camera AV Stream Management",
+      "element": "Feature",
+      "name": "Snapshot",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "16.1.7",
+      "device": "Camera",
+      "device_id": "0x0142"
+    },
+    {
+      "id": "0x0551",
+      "cluster": "Camera AV Stream Management",
+      "element": "Feature",
+      "name": "Audio",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "16.4.6",
+      "device": "Intercom",
+      "device_id": "0x0140"
+    },
+    {
+      "id": "0x0551",
+      "cluster": "Camera AV Stream Management",
+      "element": "Feature",
+      "name": "Video",
+      "constraint": "",
+      "access": "",
+      "conformance": "O",
+      "section": "16.4.6",
+      "device": "Intercom",
+      "device_id": "0x0140"
+    },
+    {
+      "id": "0x0551",
+      "cluster": "Camera AV Stream Management",
+      "element": "Feature",
+      "name": "Snapshot",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "16.4.6",
+      "device": "Intercom",
+      "device_id": "0x0140"
+    },
+    {
+      "id": "0x0551",
+      "cluster": "Camera AV Stream Management",
+      "element": "Feature",
+      "name": "Audio",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "16.5.5",
+      "device": "Audio Doorbell",
+      "device_id": "0x0141"
+    },
+    {
+      "id": "0x0551",
+      "cluster": "Camera AV Stream Management",
+      "element": "Feature",
+      "name": "Snapshot",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "16.5.5",
+      "device": "Audio Doorbell",
+      "device_id": "0x0141"
+    },
+    {
+      "id": "0x0551",
+      "cluster": "Camera AV Stream Management",
+      "element": "Feature",
+      "name": "Video",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "16.5.5",
+      "device": "Audio Doorbell",
+      "device_id": "0x0141"
+    },
+    {
+      "id": "0x0550",
+      "cluster": "Zone Management",
+      "element": "Feature",
+      "name": "TwoDimensionalCartesianZone",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "16.6.7",
+      "device": "Snapshot Camera",
+      "device_id": "0x0145"
+    },
+    {
+      "id": "0x0551",
+      "cluster": "Camera AV Stream Management",
+      "element": "Feature",
+      "name": "Snapshot",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "16.6.7",
+      "device": "Snapshot Camera",
+      "device_id": "0x0145"
+    },
+    {
+      "id": "0x0551",
+      "cluster": "Camera AV Stream Management",
+      "element": "Feature",
+      "name": "Video",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "16.6.7",
+      "device": "Snapshot Camera",
+      "device_id": "0x0145"
+    },
+    {
+      "id": "0x0551",
+      "cluster": "Camera AV Stream Management",
+      "element": "Feature",
+      "name": "Audio",
+      "constraint": "",
+      "access": "",
+      "conformance": "X",
+      "section": "16.6.7",
+      "device": "Snapshot Camera",
+      "device_id": "0x0145"
+    },
+    {
+      "id": "0x003B",
+      "cluster": "Switch",
+      "element": "Feature",
+      "name": "MomentarySwitch",
+      "constraint": "",
+      "access": "",
+      "conformance": "M",
+      "section": "16.9.2.2",
+      "device": "Doorbell",
+      "device_id": "0x0148"
+    }
+  ],
+  "relations": [
+    {
+      "section": "2.1.4",
+      "title": "Device Type Requirements",
+      "device": "Root Node"
+    },
+    {
+      "section": "2.1.7",
+      "title": "Endpoint Composition",
+      "device": "Root Node"
+    },
+    {
+      "section": "2.5.4",
+      "title": "Device Type Requirements",
+      "device": "Bridged Node"
+    },
+    {
+      "section": "2.5.6",
+      "title": "Endpoint Composition",
+      "device": "Bridged Node"
+    },
+    {
+      "section": "5.7.5",
+      "title": "Device Type Requirements",
+      "device": "Irrigation System"
+    },
+    {
+      "section": "7.9.4",
+      "title": "Device Type Requirements",
+      "device": "Smoke CO Alarm"
+    },
+    {
+      "section": "8.1.4",
+      "title": "Condition Requirements",
+      "device": "Door Lock"
+    },
+    {
+      "section": "8.2.4",
+      "title": "Condition Requirements",
+      "device": "Door Lock Controller"
+    },
+    {
+      "section": "8.5.4",
+      "title": "Device Type Requirements",
+      "device": "Closure"
+    },
+    {
+      "section": "9.2.4",
+      "title": "Device Type Requirements",
+      "device": "Fan"
+    },
+    {
+      "section": "9.3.4",
+      "title": "Device Type Requirements",
+      "device": "Air Purifier"
+    },
+    {
+      "section": "10.1.3",
+      "title": "Endpoint Composition for Content Apps of a Casting Video Player",
+      "device": null
+    },
+    {
+      "section": "10.5.6",
+      "title": "Endpoint Composition",
+      "device": "Content App"
+    },
+    {
+      "section": "11.2.5",
+      "title": "Endpoint Composition",
+      "device": "Aggregator"
+    },
+    {
+      "section": "13.2.5",
+      "title": "Condition Requirements",
+      "device": "Refrigerator"
+    },
+    {
+      "section": "13.2.6",
+      "title": "Device Type Requirements",
+      "device": "Refrigerator"
+    },
+    {
+      "section": "13.3.5",
+      "title": "Device Type Requirements",
+      "device": "Room Air Conditioner"
+    },
+    {
+      "section": "13.8.4",
+      "title": "Device Type Requirements",
+      "device": "Cooktop"
+    },
+    {
+      "section": "13.9.5",
+      "title": "Condition Requirements",
+      "device": "Oven"
+    },
+    {
+      "section": "13.9.6",
+      "title": "Device Type Requirements",
+      "device": "Oven"
+    },
+    {
+      "section": "13.10.4",
+      "title": "Device Type Requirements",
+      "device": "Extractor Hood"
+    },
+    {
+      "section": "13.11.5",
+      "title": "Device Type Requirements",
+      "device": "Microwave Oven"
+    },
+    {
+      "section": "14.1.6",
+      "title": "Device Type Requirements",
+      "device": "EVSE"
+    },
+    {
+      "section": "14.1.6.1",
+      "title": "Cluster Requirements on Component Device Types",
+      "device": "EVSE"
+    },
+    {
+      "section": "14.1.6.2",
+      "title": "Element Requirements on Component Device Types",
+      "device": "EVSE"
+    },
+    {
+      "section": "14.2.7",
+      "title": "Device Type Requirements",
+      "device": "Water Heater"
+    },
+    {
+      "section": "14.2.7.2",
+      "title": "Cluster Requirements on Component Device Types",
+      "device": "Water Heater"
+    },
+    {
+      "section": "14.2.7.3",
+      "title": "Element Requirements on Component Device Types",
+      "device": "Water Heater"
+    },
+    {
+      "section": "14.3.6",
+      "title": "Device Type Requirements",
+      "device": "Solar Power"
+    },
+    {
+      "section": "14.3.6.2",
+      "title": "Cluster Requirements on Component Device Types",
+      "device": "Solar Power"
+    },
+    {
+      "section": "14.3.6.3",
+      "title": "Element Requirements on Component Device Types",
+      "device": "Solar Power"
+    },
+    {
+      "section": "14.3.6.4",
+      "title": "Semantic Tag Requirements on Component Device Types",
+      "device": "Solar Power"
+    },
+    {
+      "section": "14.4.6",
+      "title": "Device Type Requirements",
+      "device": "Battery Storage"
+    },
+    {
+      "section": "14.4.6.1",
+      "title": "Cluster Requirements on Component Device Types",
+      "device": "Battery Storage"
+    },
+    {
+      "section": "14.4.6.2",
+      "title": "Element Requirements on Component Device Types",
+      "device": "Battery Storage"
+    },
+    {
+      "section": "14.4.6.3",
+      "title": "Semantic Tag Requirements on Component Device Types",
+      "device": "Battery Storage"
+    },
+    {
+      "section": "14.5.6",
+      "title": "Device Type Requirements",
+      "device": "Heat Pump"
+    },
+    {
+      "section": "14.5.6.1",
+      "title": "Cluster Requirements on Component Device Types",
+      "device": "Heat Pump"
+    },
+    {
+      "section": "14.5.6.2",
+      "title": "Element Requirements on Component Device Types",
+      "device": "Heat Pump"
+    },
+    {
+      "section": "14.5.6.3",
+      "title": "Semantic Tag Requirements on Component Device Types",
+      "device": "Heat Pump"
+    },
+    {
+      "section": "14.6.4",
+      "title": "Condition Requirements",
+      "device": "Meter Reference Point"
+    },
+    {
+      "section": "14.6.6",
+      "title": "Device Type Requirements",
+      "device": "Meter Reference Point"
+    },
+    {
+      "section": "14.6.6.1",
+      "title": "Element Requirements on Component Device Types",
+      "device": "Meter Reference Point"
+    },
+    {
+      "section": "14.7.6",
+      "title": "Semantic Tag Requirements",
+      "device": "Electrical Energy Tariff"
+    },
+    {
+      "section": "14.8.3",
+      "title": "Device Type Requirements",
+      "device": "Electrical Meter"
+    },
+    {
+      "section": "14.9.4",
+      "title": "Condition Requirements",
+      "device": "Electrical Utility Meter"
+    },
+    {
+      "section": "15.3.5",
+      "title": "Condition Requirements",
+      "device": "Network Infrastructure Manager"
+    },
+    {
+      "section": "15.4.4",
+      "title": "Device Type Requirements",
+      "device": "Thread Border Router"
+    },
+    {
+      "section": "16.1.4",
+      "title": "Device Type Requirements",
+      "device": "Camera"
+    },
+    {
+      "section": "16.1.5",
+      "title": "Condition Requirements",
+      "device": "Camera"
+    },
+    {
+      "section": "16.2.4",
+      "title": "Device Type Requirements",
+      "device": "Floodlight Camera"
+    },
+    {
+      "section": "16.3.3",
+      "title": "Device Type Requirements",
+      "device": "Video Doorbell"
+    },
+    {
+      "section": "16.4.4",
+      "title": "Condition Requirements",
+      "device": "Intercom"
+    },
+    {
+      "section": "16.5.3",
+      "title": "Condition Requirements",
+      "device": "Audio Doorbell"
+    },
+    {
+      "section": "16.6.4",
+      "title": "Device Type Requirements",
+      "device": "Snapshot Camera"
+    },
+    {
+      "section": "16.6.5",
+      "title": "Condition Requirements",
+      "device": "Snapshot Camera"
+    }
+  ],
+  "cluster_differences": [
+    {
+      "kind": "conformance",
+      "id": "0x002E",
+      "name": "Power Source Configuration",
+      "role": "Server",
+      "conformance": "O, D",
+      "section": "2.1.5",
+      "device": "Root Node",
+      "device_id": "0x0016",
+      "displayed": "O"
+    },
+    {
+      "kind": "missing",
+      "id": "0x002E",
+      "name": "Power Source Configuration",
+      "role": "Server",
+      "conformance": "BridgedPowerSourceInfo, D",
+      "section": "2.5.5",
+      "device": "Bridged Node",
+      "device_id": "0x0013",
+      "displayed": null
+    },
+    {
+      "kind": "conformance",
+      "id": "0x0090",
+      "name": "Electrical Power Measurement",
+      "role": "Server",
+      "conformance": "O.a+",
+      "section": "2.6.3",
+      "device": "Electrical Sensor",
+      "device_id": "0x0510",
+      "displayed": "O"
+    },
+    {
+      "kind": "conformance",
+      "id": "0x0091",
+      "name": "Electrical Energy Measurement",
+      "role": "Server",
+      "conformance": "O.a+",
+      "section": "2.6.3",
+      "device": "Electrical Sensor",
+      "device_id": "0x0510",
+      "displayed": "O"
+    },
+    {
+      "kind": "missing",
+      "id": "0x0098",
+      "name": "Device Energy Management",
+      "role": "Server",
+      "conformance": "M",
+      "section": "2.7.4",
+      "device": "Device Energy Management",
+      "device_id": "0x050D",
+      "displayed": null
+    },
+    {
+      "kind": "missing",
+      "id": "0x009F",
+      "name": "Device Energy Management Mode",
+      "role": "Server",
+      "conformance": "ControllableESA, O",
+      "section": "2.7.4",
+      "device": "Device Energy Management",
+      "device_id": "0x050D",
+      "displayed": null
+    },
+    {
+      "kind": "missing",
+      "id": "0x00A0",
+      "name": "Electrical Grid Conditions",
+      "role": "Client",
+      "conformance": "O",
+      "section": "2.7.4",
+      "device": "Device Energy Management",
+      "device_id": "0x050D",
+      "displayed": null
+    },
+    {
+      "kind": "missing",
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Server",
+      "conformance": "M",
+      "section": "6.1.4",
+      "device": "On/Off Light Switch",
+      "device_id": "0x0103",
+      "displayed": null
+    },
+    {
+      "kind": "missing",
+      "id": "0x0003",
+      "name": "Identify",
+      "role": "Client",
+      "conformance": "M",
+      "section": "6.1.4",
+      "device": "On/Off Light Switch",
+      "device_id": "0x0103",
+      "displayed": null
+    },
+    {
+      "kind": "missing",
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Client",
+      "conformance": "O",
+      "section": "6.1.4",
+      "device": "On/Off Light Switch",
+      "device_id": "0x0103",
+      "displayed": null
+    },
+    {
+      "kind": "missing",
+      "id": "0x0006",
+      "name": "On/Off",
+      "role": "Client",
+      "conformance": "M",
+      "section": "6.1.4",
+      "device": "On/Off Light Switch",
+      "device_id": "0x0103",
+      "displayed": null
+    },
+    {
+      "kind": "missing",
+      "id": "0x0062",
+      "name": "Scenes Manage ment",
+      "role": "Client",
+      "conformance": "O",
+      "section": "6.1.4",
+      "device": "On/Off Light Switch",
+      "device_id": "0x0103",
+      "displayed": null
+    },
+    {
+      "kind": "missing",
+      "id": "0x0062",
+      "name": "Scenes Manage ment",
+      "role": "Server",
+      "conformance": "X",
+      "section": "8.1.5",
+      "device": "Door Lock",
+      "device_id": "0x000A",
+      "displayed": null
+    },
+    {
+      "kind": "missing",
+      "id": "0x0004",
+      "name": "Groups",
+      "role": "Server",
+      "conformance": "X",
+      "section": "8.1.5",
+      "device": "Door Lock",
+      "device_id": "0x000A",
+      "displayed": null
+    },
+    {
+      "kind": "missing",
+      "id": "0x0104",
+      "name": "Closure Control",
+      "role": "Server",
+      "conformance": "X",
+      "section": "8.3.4",
+      "device": "Window Covering",
+      "device_id": "0x0202",
+      "displayed": null
+    },
+    {
+      "kind": "missing",
+      "id": "0x0105",
+      "name": "Closure Dimension",
+      "role": "Server",
+      "conformance": "X",
+      "section": "8.3.4",
+      "device": "Window Covering",
+      "device_id": "0x0202",
+      "displayed": null
+    },
+    {
+      "kind": "missing",
+      "id": "0x0102",
+      "name": "Window Covering",
+      "role": "Server",
+      "conformance": "X",
+      "section": "8.5.5",
+      "device": "Closure",
+      "device_id": "0x0230",
+      "displayed": null
+    },
+    {
+      "kind": "missing",
+      "id": "0x0105",
+      "name": "Closure Dimension",
+      "role": "Server",
+      "conformance": "X",
+      "section": "8.5.5",
+      "device": "Closure",
+      "device_id": "0x0230",
+      "displayed": null
+    },
+    {
+      "kind": "missing",
+      "id": "0x0102",
+      "name": "Window Covering",
+      "role": "Server",
+      "conformance": "X",
+      "section": "8.6.3",
+      "device": "Closure Panel",
+      "device_id": "0x0231",
+      "displayed": null
+    },
+    {
+      "kind": "missing",
+      "id": "0x0104",
+      "name": "Closure Control",
+      "role": "Server",
+      "conformance": "X",
+      "section": "8.6.3",
+      "device": "Closure Panel",
+      "device_id": "0x0231",
+      "displayed": null
+    },
+    {
+      "kind": "missing",
+      "id": "0x050F",
+      "name": "Content Control",
+      "role": "Server",
+      "conformance": "P, O",
+      "section": "10.2.4",
+      "device": "Basic Video Player",
+      "device_id": "0x0028",
+      "displayed": null
+    },
+    {
+      "kind": "missing",
+      "id": "0x050F",
+      "name": "Content Control",
+      "role": "Server",
+      "conformance": "P, O",
+      "section": "10.3.4",
+      "device": "Casting Video Player",
+      "device_id": "0x0023",
+      "displayed": null
+    },
+    {
+      "kind": "missing",
+      "id": "0x050F",
+      "name": "Content Control",
+      "role": "Client",
+      "conformance": "P, O",
+      "section": "10.6.4",
+      "device": "Casting Video Client",
+      "device_id": "0x0029",
+      "displayed": null
+    },
+    {
+      "kind": "missing",
+      "id": "0x050F",
+      "name": "Content Control",
+      "role": "Client",
+      "conformance": "P, O",
+      "section": "10.7.4",
+      "device": "Video Remote Control",
+      "device_id": "0x002A",
+      "displayed": null
+    },
+    {
+      "kind": "conformance",
+      "id": "0x0056",
+      "name": "Temperature Control",
+      "role": "Server",
+      "conformance": "O.a+",
+      "section": "13.7.4",
+      "device": "Cook Surface",
+      "device_id": "0x0077",
+      "displayed": "O"
+    },
+    {
+      "kind": "conformance",
+      "id": "0x0402",
+      "name": "Temperature Measurement",
+      "role": "Server",
+      "conformance": "O.a+",
+      "section": "13.7.4",
+      "device": "Cook Surface",
+      "device_id": "0x0077",
+      "displayed": "O"
+    },
+    {
+      "kind": "conformance",
+      "id": "0x0700",
+      "name": "Commodity Tariff",
+      "role": "Server",
+      "conformance": "O.a+",
+      "section": "14.7.4",
+      "device": "Electrical Energy Tariff",
+      "device_id": "0x0513",
+      "displayed": "O"
+    },
+    {
+      "kind": "missing",
+      "id": "0x0B07",
+      "name": "Commodity Metering",
+      "role": "Server",
+      "conformance": "P, M",
+      "section": "14.8.4",
+      "device": "Electrical Meter",
+      "device_id": "0x0514",
+      "displayed": null
+    },
+    {
+      "kind": "extra",
+      "device": "Root Node",
+      "section": "2.1",
+      "id": "0x0065",
+      "name": "Groupcast",
+      "role": "Server",
+      "displayed": "GroupcastListenerCond, GroupcastSenderCond, O"
+    },
+    {
+      "kind": "extra",
+      "device": "Electrical Sensor",
+      "section": "2.6",
+      "id": "0x0098",
+      "name": "Device Energy Management",
+      "role": "Server",
+      "displayed": "required"
+    },
+    {
+      "kind": "extra",
+      "device": "Electrical Sensor",
+      "section": "2.6",
+      "id": "0x00A0",
+      "name": "Electrical Grid Conditions",
+      "role": "Client",
+      "displayed": "optional"
+    },
+    {
+      "kind": "extra",
+      "device": "Refrigerator",
+      "section": "13.2",
+      "id": "0x0072",
+      "name": "Activated Carbon Filter Monitoring",
+      "role": "Server",
+      "displayed": "[Rev >= v3]"
+    }
+  ]
+}
